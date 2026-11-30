@@ -22,15 +22,15 @@ BLEU = (6, 24, 102)
 REGLAGES = {
     "restaurant": {
         "picto": (722, 620, 906, 832),
-        "phrase": "L'appli des conducteurs routiers : restaurants, parkings et GPS poids lourd, partout en Europe",
-        "encadre": (812, 728, 450),  # centre x, centre y, largeur (px du visuel 1080 × 1920)
+        "phrase": "Trouvez où manger sur votre route",
+        "encadre": (790, 726, "picto"),  # centre x, centre y (px du visuel 1080 × 1920) ; largeur None = ajustée au texte, sur une ligne
         "decalage_apple": 220,
     },
     "parking": {
         "picto": (292, 830, 510, 1075),
         "telephone": ("carte-parkings.png", 545, 1414, 790, 6.4),
-        "phrase": "L'appli des conducteurs routiers : parkings, restaurants et GPS poids lourd, partout en Europe",
-        "encadre": (380, 905, 450),
+        "phrase": "Trouvez où vous garer sur votre route",
+        "encadre": (440, 952, "picto"),
         "decalage_apple": 140,
     },
 }
@@ -43,6 +43,7 @@ def nettoyer(nom):
     m = np.zeros(a.shape[:2], np.uint8)
     x0, y0, x1, y1 = r["picto"]
     m[y0:y1, x0:x1] = 255
+    # Comblement simple : la phrase est posée par-dessus cette zone, qui ne se voit donc plus.
     propre = Image.fromarray(cv2.inpaint(a, m, 15, cv2.INPAINT_TELEA)).convert("RGBA")
     if "telephone" in r:
         cap, cx, cy, hauteur, angle = r["telephone"]
@@ -56,10 +57,14 @@ def nettoyer(nom):
 
 def poser(img, cx, cy, largeur, texte, echelle):
     """Encadré Michelin Blue arrondi, texte blanc centré sur plusieurs lignes."""
-    taille = round(30 * echelle)
+    taille = round(44 * echelle)
     police = ImageFont.truetype(str(POLICE), taille)
     pad = round(24 * echelle)
     d = ImageDraw.Draw(img)
+    if largeur is None:
+        largeur = round(d.textlength(texte, font=police) + 2 * pad + 4)
+    elif largeur == "picto":
+        largeur = round(520 * echelle)
     mots, lignes, ligne = texte.split(), [], ""
     for mot in mots:
         essai = (ligne + " " + mot).strip()
@@ -93,7 +98,7 @@ def phrase(nom):
     s = 2778 / 1920  # la photo Apple est agrandie de ce facteur puis décalée
     ap = CPP / nom / "png" / "app-store" / f"{nom}-01-accueil.png"
     img = Image.open(ap).convert("RGBA")
-    poser(img, cx * s - r["decalage_apple"], cy * s, largeur * s, r["phrase"], s)
+    poser(img, cx * s - r["decalage_apple"], cy * s, largeur if not isinstance(largeur, (int, float)) else largeur * s, r["phrase"], s)  # centré aussi en Apple
     img.convert("RGB").save(ap)
     print(nom, ": phrase posée (Google Play et App Store)")
 

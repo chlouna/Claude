@@ -195,7 +195,7 @@ def page(titre_page, accueil, volets, fmt):
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 body {{ background: #F5F3F1; padding: 24px; display: flex; gap: 16px; flex-wrap: wrap; font-family: "Inter", sans-serif; }}
 body.capture {{ padding: 0; gap: 0; }}
-.shot {{ position: relative; overflow: hidden; background: #061866; color: #fff; flex: none; }}
+.shot {{ position: relative; overflow: hidden; background: #FFFFFF; color: #061866; flex: none; }}
 .decale, .pano, .deco {{ position: absolute; top: 0; }}
 .pano {{ left: 0; }}
 .fond-accueil {{ position: absolute; left: 0; top: 0; overflow: hidden;
@@ -208,11 +208,11 @@ body.capture {{ padding: 0; gap: 0; }}
   text-align: center; line-height: 1.25; padding: {5 * k:.1f}px {6 * k:.1f}px; }}
 .el {{ position: absolute; width: 0; height: 0; }}
 .el > svg, .el > .icone {{ position: absolute; transform: translate(-50%, -50%); max-width: none; }}
-.tel-pano {{ position: absolute; left: 0; top: 0; filter: drop-shadow(0 18px 28px rgba(0,0,0,.35)); }}
+.tel-pano {{ position: absolute; left: 0; top: 0; filter: drop-shadow(0 16px 26px rgba(6,24,102,.22)); }}
 .textes {{ position: absolute; top: {f["txt"]}px; left: 0; right: 0; padding: 0 30px; text-align: center; }}
 h1 {{ font-family: "Bib"; font-weight: 700; font-size: {f["t"]}px; line-height: 1.05; }}
 p {{ font-family: "Inter"; font-weight: 700; font-size: {f["st"]}px; line-height: 1.35; margin-top: 12px; }}
-.tel {{ position: absolute; left: 50%; top: {f["tel_haut"]}px; height: {f["tel_h"]}px; transform: translateX(-50%); filter: drop-shadow(0 18px 28px rgba(0,0,0,.35)); }}
+.tel {{ position: absolute; left: 50%; top: {f["tel_haut"]}px; height: {f["tel_h"]}px; transform: translateX(-50%); filter: drop-shadow(0 16px 26px rgba(6,24,102,.22)); }}
 """
     return f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>{titre_page}</title><style>{css}</style></head><body>{"".join(shots)}</body></html>'
 
