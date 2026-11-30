@@ -181,13 +181,13 @@ def page(titre_page, accueil, volets, fmt):
             f'<div class="decale" style="left:{-i * l}px">{pano}</div>{contenu}</section>'
         )
 
-    # Visuel de fin : Bibendum et logo (cpp/assets/fin-bibendum.png), calé en bas,
-    # sur le même bleu que l'image pour le format Google Play, plus court.
-    if (CPP / "assets" / "fin-bibendum.png").exists():
-        shots.append(
-            f'<section class="shot" id="{n + 1:02d}-fin" style="width:{l}px;height:{h}px;'
-            f'background:#061866 url(\'../../assets/fin-bibendum.png\') center bottom / 100% auto no-repeat"></section>'
-        )
+    # Visuel de fin : Michelin Man « Sprinter » (Full Outline bleu, fichier de la charte),
+    # entier et non recadré, centré sur fond blanc, sans logo.
+    shots.append(
+        f'<section class="shot" id="{n + 1:02d}-fin" style="width:{l}px;height:{h}px;background:#FFFFFF">'
+        f'<img src="../../assets/michelin-man/full-outline-blue.svg" alt="Michelin Man" '
+        f'style="position:absolute;left:50%;top:50%;height:{0.62 * h:.0f}px;transform:translate(-50%,-50%)"></section>'
+    )
 
     css = f"""
 @font-face {{ font-family: "Bib"; src: url("../../assets/fonts/BIB-Bold.woff2") format("woff2"); font-weight: 700; }}
