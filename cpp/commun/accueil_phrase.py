@@ -55,7 +55,27 @@ def nettoyer(nom):
             bord[ya:yb, xa:xb] = 255
         propre = Image.fromarray(cv2.inpaint(rempli, bord, 5, cv2.INPAINT_TELEA)).convert("RGBA")
     else:
-        propre = Image.fromarray(cv2.inpaint(a, m, 15, cv2.INPAINT_TELEA)).convert("RGBA")
+        # restaurant : le picto (et son ombre) est sur le ciel. Pour chaque ligne, on fond le ciel
+        # entre la colonne juste à gauche et celle juste à droite de la zone : dégradé régulier, sans raccord.
+        rempli = a.astype(float).copy()
+        X0, X1, Y0, Y1 = 708, 934, 610, 812
+        gauche = a[Y0:Y1, X0 - 6 : X0].mean(axis=1)
+        droite = a[Y0:Y1, X1 : X1 + 6].mean(axis=1)
+        w = np.linspace(0, 1, X1 - X0)[None, :, None]
+        rempli[Y0:Y1, X0:X1] = gauche[:, None, :] * (1 - w) + droite[:, None, :] * w
+        rempli = cv2.GaussianBlur(rempli.astype(np.uint8), (0, 0), 0.8)
+        rempli[: Y0 - 2] = a[: Y0 - 2]
+        rempli[Y1 + 2 :] = a[Y1 + 2 :]
+        rempli[:, : X0 - 2] = a[:, : X0 - 2]
+        rempli[:, X1 + 2 :] = a[:, X1 + 2 :]
+        # pointe du picto et ombre sous la zone (sur le toit et les arbres) : inpainting
+        z = a[Y1 - 4 : 850, X0:X1].astype(int)
+        r_, g_, b_ = z[..., 0], z[..., 1], z[..., 2]
+        reste = np.zeros(a.shape[:2], np.uint8)
+        reste[Y1 - 4 : 850, X0:X1] = (((r_ > 200) & (g_ < 150)) | (z.min(axis=2) > 200) | ((b_ > 180) & (r_ < 120))) * 255
+        reste[Y1 - 6 : Y1 + 4, X0:X1] = 255
+        reste[806:838, 798:848] = 255  # ombre grise sous la pointe
+        propre = Image.fromarray(cv2.inpaint(rempli, cv2.dilate(reste, np.ones((5, 5), np.uint8)), 6, cv2.INPAINT_TELEA)).convert("RGBA")
     if "telephone" in r:
         cap, cx, cy, hauteur, angle = r["telephone"]
         tel = Image.open(CPP / nom / "captures" / cap).convert("RGBA")
@@ -87,15 +107,15 @@ def poser(img, cx, cy, largeur, texte, echelle):
     lignes.append(ligne)
     interligne = round(taille * 1.3)
     h = interligne * len(lignes) + 2 * pad - (interligne - taille)
-    marge = round(20 * echelle)
-    cx = min(max(cx, largeur / 2 + marge), img.width - largeur / 2 - marge)  # le bloc reste dans le cadre
-    x0, y0 = round(cx - largeur / 2), round(cy - h / 2)
+    # Bloc collé au bord gauche (lecture en Z : accroche en haut à droite, phrase à gauche)
+    cx = largeur / 2
+    x0, y0 = 0, round(cy - h / 2)
     # ombre douce
     ombre = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    ImageDraw.Draw(ombre).rounded_rectangle((x0, y0 + 8, x0 + largeur, y0 + h + 8), radius=round(18 * echelle), fill=(0, 0, 0, 90))
+    ImageDraw.Draw(ombre).rounded_rectangle((x0 - 40, y0 + 8, x0 + largeur, y0 + h + 8), radius=round(18 * echelle), fill=(0, 0, 0, 90))
     img.alpha_composite(ombre.filter(ImageFilter.GaussianBlur(14 * echelle)))
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle((x0, y0, x0 + largeur, y0 + h), radius=round(18 * echelle), fill=BLEU + (240,))
+    d.rounded_rectangle((x0, y0, x0 + largeur, y0 + h), radius=round(18 * echelle), fill=BLEU + (240,), corners=(False, True, True, False))
     for i, l in enumerate(lignes):
         lw = d.textlength(l, font=police)
         d.text((cx - lw / 2, y0 + pad + i * interligne - round(taille * 0.12)), l, font=police, fill="white")
