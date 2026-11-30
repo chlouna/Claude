@@ -30,7 +30,7 @@ REGLAGES = {
         "picto": (292, 830, 510, 1075),
         "telephone": ("carte-parkings.png", 545, 1414, 790, 6.4),
         "phrase": "Trouvez où vous garer sur votre route",
-        "encadre": (440, 952, "picto"),
+        "encadre": (790, 726, "picto"),
         "decalage_apple": 140,
     },
 }
@@ -44,7 +44,18 @@ def nettoyer(nom):
     x0, y0, x1, y1 = r["picto"]
     m[y0:y1, x0:x1] = 255
     # Comblement simple : la phrase est posée par-dessus cette zone, qui ne se voit donc plus.
-    propre = Image.fromarray(cv2.inpaint(a, m, 15, cv2.INPAINT_TELEA)).convert("RGBA")
+    if nom == "parking":
+        # la zone n'est plus cachée par la phrase : on y recopie la rangée de camions juste à gauche,
+        # puis on fond les bords
+        largeur = x1 - x0
+        rempli = a.copy()
+        rempli[y0:y1, x0:x1] = a[y0:y1, x0 - largeur : x0]
+        bord = np.zeros(a.shape[:2], np.uint8)
+        for (ya, yb, xa, xb) in ((y0 - 4, y1 + 4, x0 - 5, x0 + 5), (y0 - 4, y1 + 4, x1 - 5, x1 + 5), (y0 - 5, y0 + 5, x0, x1), (y1 - 5, y1 + 5, x0, x1)):
+            bord[ya:yb, xa:xb] = 255
+        propre = Image.fromarray(cv2.inpaint(rempli, bord, 5, cv2.INPAINT_TELEA)).convert("RGBA")
+    else:
+        propre = Image.fromarray(cv2.inpaint(a, m, 15, cv2.INPAINT_TELEA)).convert("RGBA")
     if "telephone" in r:
         cap, cx, cy, hauteur, angle = r["telephone"]
         tel = Image.open(CPP / nom / "captures" / cap).convert("RGBA")
@@ -76,6 +87,8 @@ def poser(img, cx, cy, largeur, texte, echelle):
     lignes.append(ligne)
     interligne = round(taille * 1.3)
     h = interligne * len(lignes) + 2 * pad - (interligne - taille)
+    marge = round(20 * echelle)
+    cx = min(max(cx, largeur / 2 + marge), img.width - largeur / 2 - marge)  # le bloc reste dans le cadre
     x0, y0 = round(cx - largeur / 2), round(cy - h / 2)
     # ombre douce
     ombre = Image.new("RGBA", img.size, (0, 0, 0, 0))
