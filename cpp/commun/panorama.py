@@ -101,8 +101,7 @@ def page(titre_page, accueil, volets, fmt):
     )
     decor = (
         f'<svg class="deco" viewBox="0 0 {n * l} {h}" width="{n * l}" height="{h}">'
-        f'<path d="{trait}" fill="none" stroke="#FFFF1A" stroke-width="{14 * k:.0f}" stroke-linecap="round"/>'
-        f'<circle cx="{x0 + 2 * l:.0f}" cy="{0.58 * h:.0f}" r="{0.336 * h:.0f}" fill="#fff"/>'
+        # retours de la marque : ni vague jaune ni rond blanc
         "</svg>"
     )
 
