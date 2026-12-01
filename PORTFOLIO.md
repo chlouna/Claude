@@ -23,6 +23,7 @@ Chaque dossier contient aussi les sources pour régénérer les fichiers.
 - **Brief :** pour les fêtes, offrir 2 mois de GPS aux 1000 premiers conducteurs qui répondent à un quiz sur le corridor de sécurité, en partenariat avec VINCI Autoroutes.
 - **Ce que j'ai fait :** pistes créatives d'interstitiel, illustrations (patrouilleurs, fourgon de patrouille, corridor de sécurité), quiz Tally en 3 questions, parcours en 4 écrans, code de l'in-app message OneSignal, présentation client, vidéo de simulation du parcours.
 - **Itérations :** brief VINCI intégré (pictogramme corridor, amende de 135 €, règles de sécurité), textes non genrés, patrouilleurs mis en avant, quiz allégé.
+- **Version finale (retours VINCI) :** le schéma du corridor de sécurité devient le visuel central, sans personnages ; accroche valable toute l'année. Visuel : `interstitiels/vinci-fetes/png/vfin-finale-corridor.png`
 - **Livrables :**
   - Présentation client : `interstitiels/vinci-fetes/presentation/Truckfly-VINCI-operation-fetes.pdf`
   - Propositions d'interstitiel : `interstitiels/vinci-fetes/creatives/Truckfly-VINCI-nouvelles-pistes.pdf`

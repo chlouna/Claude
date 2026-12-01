@@ -5,6 +5,12 @@
 **Budget** : opération cofinancée. Michelin Truckfly 6 922 €, VINCI Autoroutes 4 710 €.
 **Couleurs** : charte Michelin Truckfly (bleu, jaune) + rouge VINCI Autoroutes `#E20025` (bandeau du haut, badge, écharpes des anges, guirlande, bande du fourgon). Logo officiel : `assets/vinci-autoroutes.png`.
 
+## Version finale (retours VINCI du 01/12)
+
+- Visuel : le schéma du corridor de sécurité en grand, au centre ; plus de personnages ni de fourgon (`png/vfin-finale-corridor.png`, code OneSignal `onesignal/noel-finale-corridor.html`).
+- Accroche : « Pour leur sécurité et la tienne, protège les équipes de patrouille. » (sans « pendant les fêtes » : la vigilance vaut toute l'année).
+- Titre : « Pour les fêtes, 2 mois de GPS offerts ». Texte : « Respecter le corridor de sécurité, c'est le plus beau cadeau à faire aux patrouilleuses et patrouilleurs. Réponds à 3 questions : les 1 000 premiers gagnent 2 mois de GPS. » Bouton : « Je participe au quiz ».
+
 ## Retours du rendez-vous VINCI (18/11)
 
 - **Choix 1** retenu (proposition A). Deux versions : avec ailes et auréoles, ou patrouilleurs sans ailes ni auréole (`va2`, « A bis »).
