@@ -3,60 +3,64 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap">
 <style>
 @font-face{font-family:'Bib';font-weight:700;src:url(charte/kit/fonts/BIB-Bold.woff2) format('woff2')}
-:root{--blue:#061866;--off:#F5F3F1;--white:#fff;--yellow:#FFFF1A;--ice:#E4EAF2;--electric:#1953FF;--space:#000E38}
+:root{--blue:#061866;--off:#F5F3F1;--yellow:#FFFF1A;--ice:#E4EAF2;--electric:#1953FF}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Noto Sans',sans-serif;background:#999;padding:20px;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
 .frame{position:relative;overflow:hidden}
 .blue{background:var(--blue);color:#fff}
 .off{background:var(--off);color:var(--blue)}
-.bib{font-family:'Bib',sans-serif;font-weight:700}
-h1,h2{font-family:'Bib',sans-serif;font-weight:700;letter-spacing:-.005em}
+.bib,h1,h2{font-family:'Bib',sans-serif;font-weight:700}
 .hl{color:var(--yellow)}
 .off .hl{color:var(--electric)}
 .cta{display:inline-block;background:var(--yellow);color:var(--blue);font-weight:700;border-radius:999px;white-space:nowrap}
 img{display:block}
 .shot{border-radius:22px;box-shadow:0 18px 40px rgba(0,14,56,.28)}
+.phone{filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
 
 /* ---------- 300x250 ---------- */
 #b300{width:300px;height:250px}
-#b300 .logo{position:absolute;left:16px;top:16px;width:96px}
-#b300 .prod{position:absolute;left:16px;top:47px;font-size:13px;color:#fff}
-#b300 h1{position:absolute;left:16px;top:76px;width:160px;font-size:23px;line-height:1.08}
-#b300 p{position:absolute;left:16px;top:154px;width:150px;font-size:11px;line-height:1.35;color:#d6ddf5}
-#b300 .cta{position:absolute;left:16px;bottom:14px;font-size:12px;padding:8px 14px}
-#b300 .shot{position:absolute;right:-6px;top:58px;width:118px;border-radius:10px}
-#b300 .man{position:absolute;right:16px;top:10px;height:42px}
+#b300 .logo{position:absolute;left:14px;top:14px;width:92px}
+#b300 .prod{position:absolute;left:14px;top:44px;font-size:13px}
+#b300 h1{position:absolute;left:14px;top:72px;width:160px;font-size:19.5px;line-height:1.08}
+#b300 ul{position:absolute;left:14px;top:146px;list-style:none;font-size:10.5px;line-height:1.55;color:#d6ddf5}
+#b300 li::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--yellow);margin:0 6px 1px 0}
+#b300 .cta{position:absolute;left:14px;bottom:12px;font-size:12px;padding:7px 14px}
+#b300 .phone{position:absolute;right:6px;top:52px;width:100px}
+#b300 .man{position:absolute;right:16px;top:8px;height:38px}
 
 /* ---------- 728x90 ---------- */
 #b728{width:728px;height:90px}
 #b728 .logo{position:absolute;left:16px;top:20px;width:110px}
 #b728 .prod{position:absolute;left:16px;top:56px;font-size:14px}
 #b728 .sep{position:absolute;left:146px;top:18px;width:1px;height:54px;background:rgba(255,255,255,.3)}
-#b728 h1{position:absolute;left:164px;top:22px;width:280px;font-size:19px;line-height:1.1}
-#b728 .shot{position:absolute;left:510px;top:12px;width:82px;border-radius:8px}
-#b728 .man{position:absolute;left:458px;top:14px;height:62px}
+#b728 h1{position:absolute;left:164px;top:22px;width:290px;font-size:19px;line-height:1.1}
+#b728 .man{position:absolute;left:462px;top:14px;height:62px}
+#b728 .phone{position:absolute;left:510px;top:8px;width:70px}
 #b728 .cta{position:absolute;right:16px;top:27px;font-size:14px;padding:10px 18px}
 
 /* ---------- carousel 1080x1350 ---------- */
 .slide{width:1080px;height:1350px}
 .slide .struct{position:absolute;inset:0;width:100%;height:100%}
-.slide h2{position:absolute;left:150px;width:780px;font-size:84px;line-height:1.08}
-.slide p{position:absolute;left:150px;width:780px;font-size:38px;line-height:1.4}
+.slide h2{position:absolute;left:150px;width:780px;font-size:80px;line-height:1.08}
+.slide p{position:absolute;left:150px;width:780px;font-size:36px;line-height:1.4}
 .blue p{color:#d6ddf5}
 .slide .tab{position:absolute;left:150px;top:80px;font-size:26px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
 .slide .man{position:absolute;right:80px;bottom:70px;height:130px}
 .slide .logo{position:absolute;left:140px;bottom:70px;width:330px}
 .pill{position:absolute;background:#fff;color:var(--blue);font-weight:700;font-size:30px;padding:18px 30px;border-radius:999px;border:2px solid var(--ice);box-shadow:0 10px 24px rgba(0,14,56,.12)}
+.list{position:absolute;left:150px;list-style:none;display:flex;flex-direction:column;gap:26px}
+.list li{font-size:36px;font-weight:700;display:flex;align-items:center;gap:22px}
+.list li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:var(--yellow)}
 </style></head><body>
 
 <!-- 300x250 -->
 <div id="b300" class="frame blue">
   <img class="logo" src="charte/kit/logo/michelin-logo-horizontal-white.svg">
   <div class="prod bib">Truckfly</div>
-  <h1>Le tue soste, <span class="hl">senza stress</span></h1>
-  <p>Parcheggi, ristoranti e servizi per camionisti in tutta Europa.</p>
+  <h1>La soluzione completa per i <span class="hl">camionisti</span></h1>
+  <ul><li>Le migliori soste</li><li>Viaggi pianificati</li><li>Offerte di lavoro</li></ul>
   <span class="cta">Scarica gratis</span>
-  <img class="shot" src="it_route.png">
+  <img class="phone" src="it_map.png">
   <img class="man" src="charte/kit/michelin-man/michelin-man-outline-reverse-white.svg">
 </div>
 
@@ -65,40 +69,28 @@ img{display:block}
   <img class="logo" src="charte/kit/logo/michelin-logo-horizontal-white.svg">
   <div class="prod bib">Truckfly</div>
   <div class="sep"></div>
-  <h1>Parcheggi e servizi per <span class="hl">camionisti</span> in tutta Europa</h1>
+  <h1>La soluzione completa dedicata ai <span class="hl">camionisti</span></h1>
   <img class="man" src="charte/kit/michelin-man/michelin-man-outline-reverse-white.svg">
-  <img class="shot" src="it_route.png">
+  <img class="phone" src="it_map.png">
   <span class="cta">Scarica gratis</span>
 </div>
 
-<!-- Slide 1 : ouverture (structure) -->
+<!-- Slide 1 : ouverture -->
 <div id="s1" class="frame slide blue">
   <img class="struct" src="charte/kit/structure/structure-4x5-white.png">
   <div class="tab" style="left:auto;right:130px;top:150px">Michelin Truckfly</div>
-  <h2 style="top:330px;font-size:76px">L'app che accompagna <span class="hl">ogni camionista</span></h2>
-  <p style="top:600px;width:400px;font-size:34px">Navigazione, aree di sosta, avvisi e servizi: un'esperienza pensata per la strada.</p>
-  <img src="hero.png" style="position:absolute;right:115px;top:580px;width:380px">
+  <h2 style="top:330px;font-size:76px">La soluzione completa dedicata ai <span class="hl">camionisti</span></h2>
+  <ul class="list" style="top:640px"><li>Le migliori soste</li><li>Viaggi pianificati</li><li>Offerte di lavoro</li><li>La community</li></ul>
+  <img class="phone" src="it_map.png" style="position:absolute;right:140px;top:560px;width:300px">
   <img class="logo" src="charte/kit/logo/michelin-logo-horizontal-white.svg">
   <img class="man" src="charte/kit/michelin-man/michelin-man-outline-reverse-white.svg" style="right:150px">
 </div>
 
 <!-- Slide 2 -->
 <div id="s2" class="frame slide off">
-  <div class="tab">02 · Itinerario</div>
-  <h2 style="top:150px">Itinerari pensati per il tuo <span class="hl">camion</span></h2>
-  <p style="top:350px">Tempo di percorso, distanza e stima dei pedaggi, calcolati in base al tuo veicolo.</p>
-  <img class="shot" src="it_route.png" style="position:absolute;left:330px;top:540px;width:420px">
-  <div class="pill" style="left:110px;top:720px">Tempo</div>
-  <div class="pill" style="right:110px;top:880px">Pedaggi</div>
-  <div class="pill" style="left:110px;top:1040px">Distanza</div>
-  <img class="man" src="charte/kit/michelin-man/michelin-man-outline-blue.svg">
-</div>
-
-<!-- Slide 3 -->
-<div id="s3" class="frame slide off">
-  <div class="tab">03 · Servizi</div>
-  <h2 style="top:150px">Tutti i servizi lungo la <span class="hl">strada</span></h2>
-  <p style="top:350px">Parcheggi per camion, ristoranti, stazioni di servizio: trova la sosta giusta al momento giusto.</p>
+  <div class="tab">02 · Soste</div>
+  <h2 style="top:150px">Trova le migliori <span class="hl">soste</span></h2>
+  <p style="top:350px">Parcheggi per camion, ristoranti, stazioni di servizio: la sosta giusta, al momento giusto.</p>
   <img class="shot" src="phone_map.png" style="position:absolute;left:330px;top:560px;width:420px;box-shadow:none">
   <div class="pill" style="left:90px;top:720px">Parcheggi</div>
   <div class="pill" style="right:90px;top:880px">Ristoranti</div>
@@ -106,24 +98,35 @@ img{display:block}
   <img class="man" src="charte/kit/michelin-man/michelin-man-outline-blue.svg">
 </div>
 
+<!-- Slide 3 -->
+<div id="s3" class="frame slide off">
+  <div class="tab">03 · Itinerario</div>
+  <h2 style="top:150px;font-size:70px">Pianifica il tuo viaggio in tutta <span class="hl">tranquillità</span></h2>
+  <p style="top:420px">Tempo, distanza e stima dei pedaggi, calcolati in base al tuo camion.</p>
+  <img class="shot" src="it_route_fix.png" style="position:absolute;left:330px;top:540px;width:420px">
+  <div class="pill" style="left:110px;top:720px">Tempo</div>
+  <div class="pill" style="right:110px;top:880px">Pedaggi</div>
+  <div class="pill" style="left:110px;top:1040px">Distanza</div>
+  <img class="man" src="charte/kit/michelin-man/michelin-man-outline-blue.svg">
+</div>
+
 <!-- Slide 4 -->
 <div id="s4" class="frame slide off">
   <div class="tab">04 · Community</div>
-  <h2 style="top:150px">Le recensioni della <span class="hl">community</span></h2>
-  <p style="top:350px">Parcheggio, docce, servizi, ristorazione: scegli la tua sosta grazie ai consigli di altri camionisti.</p>
+  <h2 style="top:150px">Condividi la tua <span class="hl">esperienza</span></h2>
+  <p style="top:350px">Valuta le soste e scopri i consigli di migliaia di autisti sulla strada.</p>
   <img class="shot" src="phone_avis.png" style="position:absolute;left:330px;top:560px;width:420px;box-shadow:none">
   <div class="pill" style="right:90px;top:760px">Valutazioni</div>
   <div class="pill" style="left:90px;top:960px">Commenti</div>
   <img class="man" src="charte/kit/michelin-man/michelin-man-outline-blue.svg">
 </div>
 
-<!-- Slide 5 : fermeture (structure) -->
+<!-- Slide 5 : fermeture -->
 <div id="s5" class="frame slide blue">
   <img class="struct" src="charte/kit/structure/structure-4x5-centre-white.png">
-  <h2 style="top:330px;left:150px;width:780px;text-align:center">Mettiti in viaggio con <span class="hl">Truckfly</span></h2>
-  <p style="top:530px;text-align:center">Guida assistita, avvisi in tempo reale e servizi vicini a te.</p>
-  <div class="shot" style="position:absolute;left:390px;top:650px;width:300px;height:360px;overflow:hidden;border:5px solid #fff"><img src="nav.png" style="width:100%"></div>
-  <span class="cta" style="position:absolute;left:50%;transform:translateX(-50%);top:1060px;font-size:38px;padding:22px 48px">Scarica l'app gratis</span>
+  <h2 style="top:330px;text-align:center">E trova facilmente un <span class="hl">lavoro</span></h2>
+  <p style="top:540px;text-align:center">Offerte di lavoro nel trasporto, direttamente nell'app. Tutto questo gratis, in tutta Europa.</p>
+  <span class="cta" style="position:absolute;left:50%;transform:translateX(-50%);top:800px;font-size:40px;padding:24px 52px">Scarica l'app gratis</span>
   <img class="logo" src="charte/kit/logo/michelin-logo-horizontal-white.svg">
   <img class="man" src="charte/kit/michelin-man/michelin-man-outline-reverse-white.svg" style="right:150px">
 </div>
