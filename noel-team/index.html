@@ -51,7 +51,7 @@
       #sapin {
         position: absolute;
         left: 50%;
-        top: 390px;
+        top: 540px;
         width: 600px;
         height: 660px;
         margin-left: -300px;
@@ -70,11 +70,34 @@
       #etoile {
         fill: #ffff1a;
       }
+      .boule.rouge {
+        fill: #e30613;
+      }
+      #guirlande {
+        position: absolute;
+        left: 0;
+        top: 120px;
+        width: 1080px;
+        height: 360px;
+        overflow: visible;
+      }
+      #fil {
+        fill: none;
+        stroke: #2e8b3e;
+        stroke-width: 9;
+        stroke-linecap: round;
+      }
+      .ampoule {
+        stroke: none;
+      }
+      .ampoule.r { fill: #e30613; }
+      .ampoule.j { fill: #ffff1a; }
+      .ampoule.b { fill: #ffffff; }
       .scene {
         position: absolute;
         left: 60px;
         right: 60px;
-        top: 1130px;
+        top: 1280px;
         text-align: center;
       }
       .titre {
@@ -93,12 +116,6 @@
         line-height: 1.1;
         color: #ffff1a;
       }
-      #logo {
-        display: block;
-        width: 560px;
-        height: auto;
-        margin: 120px auto 0;
-      }
     </style>
   </head>
   <body>
@@ -115,6 +132,24 @@
       <div id="neige" class="plein clip" data-start="0" data-duration="10" data-track-index="1"></div>
 
       <div id="decor" class="plein clip" data-start="0" data-duration="10" data-track-index="2">
+        <svg id="guirlande" viewBox="0 0 1080 360">
+          <path id="fil" pathLength="1" d="M-20 60 Q170.0 360 360 60 Q540.0 360 720 60 Q910.0 360 1100 60" />
+          <g transform="translate(43 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(107 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(170 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(233 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(297 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(420 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(480 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(540 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(600 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(660 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(783 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(847 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(910 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(973 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(1037 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+        </svg>
         <svg id="sapin" viewBox="0 0 600 660">
           <path
             id="contour"
@@ -123,13 +158,13 @@
             d="M300 80 L190 230 L245 230 L140 385 L200 385 L80 545 L520 545 L400 385 L460 385 L355 230 L410 230 Z"
           />
           <path id="tronc" class="trait" pathLength="1" d="M270 548 L270 620 L330 620 L330 548" />
-          <circle class="boule" cx="290" cy="185" r="16" />
+          <circle class="boule rouge" cx="290" cy="185" r="16" />
           <circle class="boule" cx="245" cy="310" r="18" />
-          <circle class="boule" cx="360" cy="290" r="16" />
+          <circle class="boule rouge" cx="360" cy="290" r="16" />
           <circle class="boule" cx="300" cy="360" r="14" />
-          <circle class="boule" cx="185" cy="485" r="18" />
+          <circle class="boule rouge" cx="185" cy="485" r="18" />
           <circle class="boule" cx="310" cy="460" r="18" />
-          <circle class="boule" cx="415" cy="495" r="16" />
+          <circle class="boule rouge" cx="415" cy="495" r="16" />
           <g id="etoile-pos" transform="translate(300 52)">
             <polygon
               id="etoile"
@@ -146,7 +181,6 @@
         </div>
         <div id="s2" class="scene">
           <div class="titre">À bientôt !</div>
-          <img id="logo" src="assets/logos/truckfly-blanc-rogne.png" alt="Michelin Truckfly" />
         </div>
       </div>
     </div>
@@ -203,10 +237,15 @@
       tl.fromTo("#s1 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 1.6);
       tl.to("#s1", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 4.4);
 
-      // Scène 2 (4,6–10 s) : « À bientôt ! » et logo
+      // Scène 2 (4,6–10 s) : « À bientôt ! »
       tl.fromTo("#s2 .titre", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.55, ease: "back.out(1.8)" }, 4.75);
-      tl.fromTo("#logo", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "power2.out" }, 5.2);
       tl.to(".boule", { scale: 1.18, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1, stagger: 0.06 }, 5.0);
+
+      // Guirlande en haut : le fil se tend, les ampoules s'allument puis clignotent
+      tl.fromTo("#fil", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power1.out" }, 0);
+      tl.fromTo(".ampoule-g", { scale: 0, transformOrigin: "50% 0%" }, { scale: 1, duration: 0.3, ease: "back.out(3)", stagger: 0.04 }, 0.4);
+      tl.to(".ampoule.r", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 9 }, 1.5);
+      tl.to(".ampoule.j, .ampoule.b", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 9 }, 2.0);
 
       // L'étoile scintille doucement jusqu'à la fin
       tl.to("#etoile", { scale: 1.15, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 11 }, 2.6);
