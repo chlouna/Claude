@@ -94,6 +94,12 @@
       .ampoule.r { fill: #e30613; }
       .ampoule.j { fill: #ffff1a; }
       .ampoule.b { fill: #ffffff; }
+      #s1 .titre {
+        font-size: 122px;
+      }
+      .sous-titre.petit {
+        font-size: 92px;
+      }
       .scene {
         position: absolute;
         left: 60px;
@@ -124,15 +130,15 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="10"
+      data-duration="12"
       data-width="1080"
       data-height="1920"
     >
-      <div id="fond" class="plein clip" data-start="0" data-duration="10" data-track-index="0"></div>
+      <div id="fond" class="plein clip" data-start="0" data-duration="12" data-track-index="0"></div>
 
-      <div id="neige" class="plein clip" data-start="0" data-duration="10" data-track-index="1"></div>
+      <div id="neige" class="plein clip" data-start="0" data-duration="12" data-track-index="1"></div>
 
-      <div id="decor" class="plein clip" data-start="0" data-duration="10" data-track-index="2">
+      <div id="decor" class="plein clip" data-start="0" data-duration="12" data-track-index="2">
         <svg id="guirlande" viewBox="0 0 1080 360">
           <path id="fil" pathLength="1" d="M-20 60 Q170.0 360 360 60 Q540.0 360 720 60 Q910.0 360 1100 60" />
           <g transform="translate(43 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
@@ -155,12 +161,16 @@
         <div id="annee"><span class="chiffre">2</span><span class="chiffre">0</span><span class="chiffre">2</span><span class="chiffre">7</span></div>
       </div>
 
-      <div id="textes" class="plein clip" data-start="0" data-duration="10" data-track-index="3">
+      <div id="textes" class="plein clip" data-start="0" data-duration="12" data-track-index="3">
         <div id="s1" class="scene">
-          <div class="titre"><span class="mot">Bonne</span> <span class="mot">année</span></div>
+          <div class="titre"><span class="mot">Meilleurs</span> <span class="mot">vœux</span></div>
           <div class="sous-titre">la team !</div>
         </div>
         <div id="s2" class="scene">
+          <div class="titre"><span class="mot">Bonne</span> <span class="mot">santé</span></div>
+          <div class="sous-titre petit">bonheur et réussite !</div>
+        </div>
+        <div id="s3" class="scene">
           <div class="titre">À bientôt !</div>
         </div>
       </div>
@@ -168,7 +178,7 @@
 
     <script>
       window.__timelines = window.__timelines || {};
-      const DUREE = 10;
+      const DUREE = 12;
       const tl = gsap.timeline({ paused: true });
 
       // Neige : positions tirées d'une graine fixe, chute en boucle par modulo (sûr au seek).
@@ -199,7 +209,7 @@
         tl.fromTo(
           f,
           { x: -12 },
-          { x: 12, duration: 1.6 + alea() * 1.2, ease: "sine.inOut", yoyo: true, repeat: 7 },
+          { x: 12, duration: 1.6 + alea() * 1.2, ease: "sine.inOut", yoyo: true, repeat: 9 },
           0
         );
       }
@@ -231,25 +241,31 @@
         [210, 540, 110, 1, 2.2], [870, 540, 110, 0, 2.9], [230, 540, 110, 0, 4.3],
         [850, 540, 110, 1, 5.0], [220, 540, 110, 1, 6.2], [860, 540, 110, 0, 6.9],
         [230, 540, 110, 0, 8.1], [850, 540, 110, 1, 8.7],
+        [220, 540, 110, 1, 9.7], [860, 540, 110, 0, 10.4],
       ];
       tirs.filter((x) => x[2] > 0).forEach(([x, y, r, c, t]) => bouquet(x, y, r, COULEURS[c], t));
 
-      // Scène 1 (0–4,6 s) : « 2027 » chiffre par chiffre, « Bonne année la team ! »
+      // Scène 1 (0–3,8 s) : « 2027 » chiffre par chiffre, « Meilleurs vœux la team ! »
       tl.fromTo(".chiffre", { autoAlpha: 0, y: 80, scale: 0.7 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(2)", stagger: 0.12 }, 0.2);
       tl.to(".chiffre:last-child", { color: "#ffff1a", duration: 0.3 }, 0.9);
       tl.fromTo("#s1 .mot", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, 1.0);
       tl.fromTo("#s1 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 1.7);
-      tl.to("#s1", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 4.4);
+      tl.to("#s1", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 3.6);
 
-      // Scène 2 (4,6–10 s) : « À bientôt ! », l'année respire doucement
-      tl.fromTo("#s2 .titre", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.55, ease: "back.out(1.8)" }, 4.75);
-      tl.to("#annee", { scale: 1.05, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 5 }, 5.0);
+      // Scène 2 (3,8–7,8 s) : « Bonne santé, bonheur et réussite ! »
+      tl.fromTo("#s2 .mot", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, 3.95);
+      tl.fromTo("#s2 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 4.5);
+      tl.to("#s2", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 7.6);
+
+      // Scène 3 (7,8–12 s) : « À bientôt ! », l'année respire doucement
+      tl.fromTo("#s3 .titre", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.55, ease: "back.out(1.8)" }, 7.95);
+      tl.to("#annee", { scale: 1.05, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 7 }, 4.4);
 
       // Guirlande en haut : le fil se tend, les ampoules s'allument puis clignotent
       tl.fromTo("#fil", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power1.out" }, 0);
       tl.fromTo(".ampoule-g", { scale: 0, transformOrigin: "50% 0%" }, { scale: 1, duration: 0.3, ease: "back.out(3)", stagger: 0.04 }, 0.4);
-      tl.to(".ampoule.r", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 9 }, 1.5);
-      tl.to(".ampoule.j, .ampoule.b", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 9 }, 2.0);
+      tl.to(".ampoule.r", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 17 }, 1.5);
+      tl.to(".ampoule.j, .ampoule.b", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 17 }, 2.0);
 
       tl.set({}, {}, DUREE);
 
