@@ -2,11 +2,13 @@
 
     python3 scripts/generer_gps.py
 
+Chaque message est une feuille blanche en bas de l'écran, sur l'app assombrie (sans visuel).
+
 Écrit dans gps-reconnexion/ :
 - un fichier HTML autonome par segment, prêt à charger dans l'outil d'in-app (plein écran) ;
 - apercu.html, qui affiche les 9 messages côte à côte au format téléphone.
 
-Charte reprise de generer.py : Michelin Blue pour le visuel, Bib pour les titres, Inter pour
+Charte reprise de generer.py : Michelin Blue, Bib pour les titres, Inter pour
 l'interface. Le jaune n'apparaît que sur fond bleu ; sur la feuille blanche, le bouton est bleu.
 La police Bib est embarquée dans chaque fichier (base64) pour qu'il fonctionne seul.
 """
@@ -148,40 +150,35 @@ CSS = """
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { height: 100%; }
 body {
+  background: transparent;
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", sans-serif;
-  color: #000; background: var(--bleu-nuit);
+  color: #000;
   -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
 }
 .ecran {
-  position: relative; width: 100%; height: 100vh; height: 100dvh; overflow: hidden;
-  display: flex; flex-direction: column;
-  background: var(--bleu);
-}
-.fermer {
-  position: absolute; right: 18px; top: calc(20px + env(safe-area-inset-top)); z-index: 3;
-  width: 44px; height: 44px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  background: rgba(255, 255, 255, 0.16); color: #fff; text-decoration: none;
-}
-.fermer svg { width: 20px; height: 20px; }
-/* Visuel bleu : prend la place que la feuille blanche, ajustée au texte, laisse libre */
-.visuel {
-  position: relative; flex: 1; min-height: 0;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
-  padding: calc(64px + env(safe-area-inset-top)) 24px 52px;
-  background: radial-gradient(120% 70% at 50% 0%, #10287f 0%, var(--bleu) 55%, var(--bleu-nuit) 100%);
+  position: relative; width: 100%; height: 100vh; height: 100dvh;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  background: rgba(0, 14, 56, 0.55);
 }
 .feuille {
-  position: relative; margin-top: -28px; flex: none;
+  position: relative; width: 100%; max-width: 480px; margin: 0 auto;
   background: #fff; border-radius: 28px 28px 0 0;
   padding: 28px 26px calc(22px + env(safe-area-inset-bottom));
   display: flex; flex-direction: column;
+  box-shadow: 0 -10px 40px rgba(0, 14, 56, 0.25);
 }
+.fermer {
+  position: absolute; right: 14px; top: 14px;
+  width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gris); text-decoration: none;
+}
+.fermer svg { width: 20px; height: 20px; }
 .badge {
   align-self: flex-start; margin-bottom: 12px; padding: 5px 12px; border-radius: 999px;
   background: var(--bleu); color: #fff; font-weight: 700; font-size: 12.5px;
 }
-h1 { font-family: "Bib", sans-serif; font-weight: 700; font-size: 28px; line-height: 1.12; color: #000; }
+h1 { font-family: "Bib", sans-serif; font-weight: 700; font-size: 28px; padding-right: 36px; line-height: 1.12; color: #000; }
 .texte { font-size: 16.5px; line-height: 1.45; color: #3a3a3c; margin-top: 12px; }
 .cta {
   margin-top: 22px; min-height: 56px; padding: 12px 16px; border-radius: 14px;
@@ -195,41 +192,11 @@ h1 { font-family: "Bib", sans-serif; font-weight: 700; font-size: 28px; line-hei
   margin-top: 6px; min-height: 44px; display: flex; align-items: center; justify-content: center;
   color: var(--gris); font-size: 15px; font-weight: 600; text-decoration: none;
 }
-/* Éléments du visuel */
-.rond {
-  width: 104px; height: 104px; border-radius: 50%; background: var(--jaune);
-  display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 0 0 12px rgba(255, 255, 26, 0.14);
-}
-.rond svg { width: 50px; height: 50px; fill: none; stroke: var(--bleu-nuit); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.camion { width: 300px; max-width: 100%; height: auto; }
-.carte {
-  display: flex; align-items: center; gap: 12px; width: 100%; max-width: 320px;
-  background: #fff; border-radius: 16px; padding: 12px 14px; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
-}
-.c-ico { width: 44px; height: 44px; border-radius: 12px; background: var(--bleu-clair); flex: none; display: flex; align-items: center; justify-content: center; }
-.c-ico svg { width: 24px; height: 24px; fill: none; stroke: var(--bleu); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.c-txt { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
-.c-txt b { font-size: 15px; }
-.c-txt span { font-size: 13px; color: var(--gris); }
-.coche { width: 24px; height: 24px; flex: none; }
-.compte { width: 26px; height: 26px; border-radius: 50%; background: var(--jaune); color: #000; font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center; flex: none; }
-.puces { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-.puces span { display: flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); color: #fff; font-weight: 600; font-size: 13.5px; }
-.mini-ok { font-style: normal; color: var(--jaune); font-weight: 700; }
-.faux-btn { padding: 12px 22px; border-radius: 14px; background: var(--jaune); color: #000; font-weight: 700; font-size: 15px; }
-/* Petite taille d'écran : on réduit le visuel pour garder la feuille entière */
-@media (max-height: 700px) {
-  .rond { width: 80px; height: 80px; } .rond svg { width: 38px; height: 38px; }
-  .camion { width: 220px; }
-  .visuel { gap: 10px; padding-bottom: 44px; }
-  h1 { font-size: 25px; }
-}
 /* Animations d'entrée */
 .entre { animation: entre 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; animation-delay: calc(var(--d, 0s) + 0.25s); }
 .feuille { animation: monte 0.45s ease-out both; }
 @keyframes entre { from { opacity: 0; transform: translateY(14px) scale(0.96); } }
-@keyframes monte { from { transform: translateY(40px); } }
+@keyframes monte { from { transform: translateY(100%); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 """.replace("__BIB__", BIB)
 
@@ -258,11 +225,8 @@ def message(segment, visuel, badge, titre, texte, boutons, plus_tard):
 </head>
 <body>
   <main class="ecran" role="dialog" aria-modal="true" aria-labelledby="titre">
-    <a class="fermer" href="{LIENS["close"]}" aria-label="Fermer">{FERMER}</a>
-    <div class="visuel">
-      {visuel}
-    </div>
     <div class="feuille">
+      <a class="fermer" href="{LIENS["close"]}" aria-label="Fermer">{FERMER}</a>
       {bad}
       <h1 id="titre">{titre}</h1>
       <p class="texte">{texte}</p>
@@ -296,7 +260,7 @@ header p {{ color: #3a3a3c; margin: 6px 0 0; }}
 main {{ max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, 390px); gap: 32px 24px; justify-content: center; }}
 figure {{ margin: 0; }}
 figcaption {{ font-size: 13px; color: #3a3a3c; margin-bottom: 8px; font-weight: 600; }}
-iframe {{ width: 390px; height: 844px; border: 0; border-radius: 40px; display: block; box-shadow: 0 20px 50px rgba(6, 24, 102, 0.22); }}
+iframe {{ width: 390px; height: 844px; border: 0; border-radius: 40px; display: block; background: #c9d1dc; box-shadow: 0 20px 50px rgba(6, 24, 102, 0.22); }}
 </style>
 </head>
 <body>
