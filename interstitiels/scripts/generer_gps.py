@@ -238,13 +238,31 @@ def message(segment, visuel, badge, titre, texte, boutons, plus_tard):
 """
 
 
+# Rangement par population : les 3 segments prioritaires ont chacun leur dossier
+# (message in-app + fiche push / e-mail), les autres sont regroupés dans 2-autres/.
+DOSSIERS = {
+    "03-bloques": "1-prioritaires/1-bloques/in-app.html",
+    "01-invites": "1-prioritaires/2-invites/in-app.html",
+    "02-pas-rouverts": "1-prioritaires/3-pas-rouverts/in-app.html",
+}
+
+
+def chemin(fichier):
+    return DOSSIERS.get(fichier, f"2-autres/{fichier}.html")
+
+
 for fichier, segment, visuel, badge, titre, texte, boutons, plus_tard in MESSAGES:
-    (SORTIE / f"{fichier}.html").write_text(message(segment, visuel, badge, titre, texte, boutons, plus_tard))
+    cible = SORTIE / chemin(fichier)
+    cible.parent.mkdir(parents=True, exist_ok=True)
+    cible.write_text(message(segment, visuel, badge, titre, texte, boutons, plus_tard))
+
+# Aperçu : les prioritaires d'abord
+ORDRE = sorted(MESSAGES, key=lambda m: (m[0] not in DOSSIERS, chemin(m[0])))
 
 vignettes = "\n".join(
     f'<figure><figcaption>{i + 1:02d} · {html.escape(seg)}</figcaption>'
-    f'<iframe src="{f}.html" title="{html.escape(seg)}"></iframe></figure>'
-    for i, (f, seg, *_) in enumerate(MESSAGES))
+    f'<iframe src="{chemin(f)}" title="{html.escape(seg)}"></iframe></figure>'
+    for i, (f, seg, *_) in enumerate(ORDRE))
 (SORTIE / "apercu.html").write_text(f"""<!doctype html>
 <html lang="fr">
 <head>
