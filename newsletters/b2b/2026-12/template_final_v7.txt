@@ -7,7 +7,7 @@ firstLoadSocialIcons: false
 fonts: []
 id: ac7666d7-5f5c-4dc6-bec7-cdab4e14e7ed
 name: ''
-subject: '{% if "FR" in contact.LANG %}R-Pass, ADR 2027 et nouveautés GPS : ce qui change{% endif %} {% if ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) ) %}Austrian tolls, R-Pass and GPS updates for 2027{% endif %} {% if "ES" in contact.LANG %}ADR 2027, R-Pass y novedades GPS: lo que cambia{% endif %} {% if "IT" in contact.LANG %}R-Pass, ADR 2027 e novità GPS: cosa cambia{% endif %} {% if "NL" in contact.LANG %}Vrachtwagenheffing, R-Pass en gps: wat verandert{% endif %} '
+subject: '{% if "FR" in contact.LANG %}Avant les fêtes : ce qui change au 1er janvier 🎄{% endif %} {% if ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) ) %}Before the holidays: what changes on 1 January 🎄{% endif %} {% if "ES" in contact.LANG %}Antes de las fiestas: lo que cambia el 1 de enero 🎄{% endif %} {% if "IT" in contact.LANG %}Prima delle feste: cosa cambia dal 1° gennaio 🎄{% endif %} {% if "NL" in contact.LANG %}Voor de feestdagen: wat er op 1 januari verandert 🎄{% endif %} '
 ui:
   showDeleteOption: false
 user-hash: 0ef7dc2ac2a07cb264f87eeb888750c5
