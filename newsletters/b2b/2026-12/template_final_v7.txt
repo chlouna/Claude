@@ -7,7 +7,7 @@ firstLoadSocialIcons: false
 fonts: []
 id: ac7666d7-5f5c-4dc6-bec7-cdab4e14e7ed
 name: ''
-subject: '{% if "FR" in contact.LANG %}Avant les fêtes : ce qui change au 1er janvier 🎄{% endif %} {% if ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) ) %}Before the holidays: what changes on 1 January 🎄{% endif %} {% if "ES" in contact.LANG %}Antes de las fiestas: lo que cambia el 1 de enero 🎄{% endif %} {% if "IT" in contact.LANG %}Prima delle feste: cosa cambia dal 1° gennaio 🎄{% endif %} {% if "NL" in contact.LANG %}Voor de feestdagen: wat er op 1 januari verandert 🎄{% endif %} '
+subject: '{% if "FR" in contact.LANG %}Merci pour 2026, voici ce qui vous attend en 2027{% endif %} {% if ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) ) %}Thank you for 2026, here’s what’s coming in 2027{% endif %} {% if "ES" in contact.LANG %}Gracias por 2026, esto es lo que te espera en 2027{% endif %} {% if "IT" in contact.LANG %}Grazie per il 2026, ecco cosa La aspetta nel 2027{% endif %} {% if "NL" in contact.LANG %}Bedankt voor 2026, dit staat u te wachten in 2027{% endif %} '
 ui:
   showDeleteOption: false
 user-hash: 0ef7dc2ac2a07cb264f87eeb888750c5
