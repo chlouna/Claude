@@ -1,0 +1,184 @@
+<!-- INFOS MICHELIN TRUCKFLY · FR -->
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#FFFFFF;">
+  <tr>
+    <td style="padding:0;">
+      <h2 style="margin:0 0 16px 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:1.2; font-weight:700; color:#061866;">Ce qui change dans l’appli pour vos conducteurs</h2>
+      <p style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;">Les dernières mises à jour apportent plusieurs nouveautés pensées pour le quotidien de vos équipes.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">Dans l’appli, pour tous vos conducteurs</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Les amis en commun</strong>&nbsp;: vos conducteurs voient les amis qu’ils partagent avec leurs contacts, pour agrandir leur réseau sur la route.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Des profils plus lisibles</strong>&nbsp;: la photo du conducteur et celle de son camion s’affichent en grand.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">Avec le GPS Premium</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Street View à l’arrivée</strong>&nbsp;: vos conducteurs voient le site de livraison avant d’y arriver, pour repérer l’entrée et le quai.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Le nom de la voie toujours affiché</strong>, pratique pour vérifier l’itinéraire ou donner sa position.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Un recalcul d’itinéraire plus efficace</strong> après une sortie manquée.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Des alertes au choix</strong>&nbsp;: chaque conducteur garde seulement celles qui lui sont utiles.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:4px 0 24px 0;">
+        <tr><td style="background-color:#061866; border-radius:12px; padding:20px 22px;">
+          <p style="margin:0 0 8px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; line-height:1.3; font-weight:700; color:#FFFF1A;">Ce qui vous attend en 2027</p>
+          <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#FFFFFF;">Nous préparons une grande nouveauté pour l’année prochaine&nbsp;: <strong style="color:#FFFFFF;">le mirroring</strong>. Elle n’est pas encore disponible, mais nous vous en dirons plus très prochainement.</p>
+        </td></tr>
+      </table>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+        <tr><td style="background-color:#061866; border-radius:6px;">
+          <a href="https://www.truckfly.com/blog/fr/navigation-poids-lourds/nouveaut%C3%A9s-fonctionnalit%C3%A9s/nouveautes-michelin-truckfly-street-view-amis-en-commun-alertes/" target="_blank" style="display:inline-block; padding:12px 28px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; text-decoration:none;">En savoir plus</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<!-- INFOS MICHELIN TRUCKFLY · IT -->
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#FFFFFF;">
+  <tr>
+    <td style="padding:0;">
+      <h2 style="margin:0 0 16px 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:1.2; font-weight:700; color:#061866;">Cosa cambia nell’app per i Suoi autisti</h2>
+      <p style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;">Gli ultimi aggiornamenti portano diverse novità pensate per il lavoro quotidiano del Suo team.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">Nell’app, per tutti i Suoi autisti</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Gli amici in comune</strong>: i Suoi autisti vedono gli amici che hanno in comune con i loro contatti, per allargare la propria rete su strada.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Profili più leggibili</strong>: la foto dell’autista e quella del suo camion si aprono in grande.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">Con il GPS Premium</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Street View all’arrivo</strong>: i Suoi autisti vedono il luogo di consegna prima di arrivarci, per individuare l’ingresso e la banchina.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Il nome della strada sempre visibile</strong>, comodo per controllare il percorso o comunicare la propria posizione.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Un ricalcolo del percorso più efficace</strong> dopo un’uscita mancata.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Avvisi su misura</strong>: ogni autista tiene solo quelli che gli sono utili.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:4px 0 24px 0;">
+        <tr><td style="background-color:#061866; border-radius:12px; padding:20px 22px;">
+          <p style="margin:0 0 8px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; line-height:1.3; font-weight:700; color:#FFFF1A;">Cosa La aspetta nel 2027</p>
+          <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#FFFFFF;">Stiamo preparando una grande novità per il prossimo anno: <strong style="color:#FFFFFF;">il mirroring</strong>. Non è ancora disponibile, ma Le daremo maggiori dettagli molto presto.</p>
+        </td></tr>
+      </table>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+        <tr><td style="background-color:#061866; border-radius:6px;">
+          <a href="https://www.truckfly.com/blog/it/navigazione-per-veicoli-pesanti/unita-gps/novita-michelin-truckfly-street-view-amici-in-comune-avvisi/" target="_blank" style="display:inline-block; padding:12px 28px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; text-decoration:none;">Scopri di più</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<!-- INFOS MICHELIN TRUCKFLY · ES -->
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#FFFFFF;">
+  <tr>
+    <td style="padding:0;">
+      <h2 style="margin:0 0 16px 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:1.2; font-weight:700; color:#061866;">Lo que cambia en la app para tus conductores</h2>
+      <p style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;">Las últimas actualizaciones traen varias novedades pensadas para el día a día de tu equipo.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">En la app, para todos tus conductores</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Los amigos en común</strong>: tus conductores ven los amigos que tienen en común con sus contactos, para ampliar su red en la carretera.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Perfiles más claros</strong>: la foto del conductor y la de su camión se ven en grande.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">Con el GPS Premium</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Street View a la llegada</strong>: tus conductores ven el lugar de entrega antes de llegar, para localizar la entrada y el muelle.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>El nombre de la vía siempre visible</strong>, práctico para comprobar la ruta o dar su posición.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Un recálculo de ruta más eficaz</strong> tras una salida perdida.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Avisos a la carta</strong>: cada conductor conserva solo los que le resultan útiles.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:4px 0 24px 0;">
+        <tr><td style="background-color:#061866; border-radius:12px; padding:20px 22px;">
+          <p style="margin:0 0 8px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; line-height:1.3; font-weight:700; color:#FFFF1A;">Lo que te espera en 2027</p>
+          <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#FFFFFF;">Estamos preparando una gran novedad para el año que viene: <strong style="color:#FFFFFF;">el mirroring</strong>. Todavía no está disponible, pero muy pronto te daremos más detalles.</p>
+        </td></tr>
+      </table>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+        <tr><td style="background-color:#061866; border-radius:6px;">
+          <a href="https://www.truckfly.com/blog/es/navegacion-para-camiones/sistema-de-navegacion/street-view-amigos-en-com%C3%BAn-alertas-a-elegir-lo-que-cambia-en-michelin-truckfly/" target="_blank" style="display:inline-block; padding:12px 28px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; text-decoration:none;">Más información</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<!-- INFOS MICHELIN TRUCKFLY · EN -->
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#FFFFFF;">
+  <tr>
+    <td style="padding:0;">
+      <h2 style="margin:0 0 16px 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:1.2; font-weight:700; color:#061866;">What’s new in the app for your drivers</h2>
+      <p style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;">The latest updates bring several new features designed for your team’s day-to-day work.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">In the app, for all your drivers</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Mutual friends</strong>: your drivers can see the friends they share with their contacts, to grow their network on the road.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Clearer profiles</strong>: drivers’ profile and truck photos can now be viewed full size.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">With GPS Premium</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Street View on arrival</strong>: your drivers can see the delivery site before they get there, to spot the entrance and the loading bay.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>The road name always on screen</strong>, handy for checking the route or sharing their location.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Smarter rerouting</strong> after a missed exit.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Alerts their way</strong>: each driver keeps only the alerts that matter to them.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:4px 0 24px 0;">
+        <tr><td style="background-color:#061866; border-radius:12px; padding:20px 22px;">
+          <p style="margin:0 0 8px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; line-height:1.3; font-weight:700; color:#FFFF1A;">What’s coming in 2027</p>
+          <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#FFFFFF;">We are preparing a major new feature for next year: <strong style="color:#FFFFFF;">mirroring</strong>. It is not available yet, but we will share more details very soon.</p>
+        </td></tr>
+      </table>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+        <tr><td style="background-color:#061866; border-radius:6px;">
+          <a href="https://www.truckfly.com/blog/en/hgv-navigation/navigation-systems/michelin-truckfly-new-features-street-view-mutual-friends-alerts/" target="_blank" style="display:inline-block; padding:12px 28px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; text-decoration:none;">Find out more</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<!-- INFOS MICHELIN TRUCKFLY · NL -->
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#FFFFFF;">
+  <tr>
+    <td style="padding:0;">
+      <h2 style="margin:0 0 16px 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:1.2; font-weight:700; color:#061866;">Wat er verandert in de app voor uw chauffeurs</h2>
+      <p style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;">De laatste updates brengen verschillende nieuwigheden voor het dagelijkse werk van uw team.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">In de app, voor al uw chauffeurs</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Gemeenschappelijke vrienden</strong>: uw chauffeurs zien welke vrienden ze delen met hun contacten, om hun netwerk onderweg uit te breiden.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Duidelijkere profielen</strong>: de foto van de chauffeur en van zijn truck zijn nu groot te bekijken.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 12px 0;">
+        <tr><td style="background-color:#061866; border-radius:20px; padding:6px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:700; color:#FFFFFF;">Met GPS Premium</td></tr>
+      </table>
+      <ul style="margin:0 0 20px 0; padding:0 0 0 22px;">
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Street View bij aankomst</strong>: uw chauffeurs zien de losplaats al voordat ze er zijn, zodat ze de ingang en het laadperron snel vinden.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>De straatnaam altijd in beeld</strong>, handig om de route te controleren of de locatie door te geven.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Sneller een nieuwe route</strong> na een gemiste afslag.</li>
+        <li style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#000000;"><strong>Meldingen naar keuze</strong>: elke chauffeur houdt alleen de meldingen die voor hem nuttig zijn.</li>
+      </ul>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:4px 0 24px 0;">
+        <tr><td style="background-color:#061866; border-radius:12px; padding:20px 22px;">
+          <p style="margin:0 0 8px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; line-height:1.3; font-weight:700; color:#FFFF1A;">Wat u in 2027 te wachten staat</p>
+          <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; color:#FFFFFF;">We bereiden een grote nieuwigheid voor volgend jaar voor: <strong style="color:#FFFFFF;">mirroring</strong>. Het is nog niet beschikbaar, maar we vertellen u er binnenkort meer over.</p>
+        </td></tr>
+      </table>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+        <tr><td style="background-color:#061866; border-radius:6px;">
+          <a href="https://www.truckfly.com/blog/en/hgv-navigation/navigation-systems/michelin-truckfly-new-features-street-view-mutual-friends-alerts/" target="_blank" style="display:inline-block; padding:12px 28px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; text-decoration:none;">Meer weten</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
