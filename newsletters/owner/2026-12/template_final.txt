@@ -8,7 +8,7 @@ hasAIFeature: true
 id: cd91bac2-b268-462d-adeb-8f3d8bf49347
 name: ''
 original-campaign-ID: 390
-subject: Merci pour 2026, et un dernier conseil avant les fêtes
+subject: Plus que quelques jours pour les Michelin Truckfly Awards !
 ui:
   showDeleteOption: false
   showMoreOption: false
@@ -1275,7 +1275,7 @@ body:
               valign: top
               width: 96%
           content: '<p class="default"><span style="color: rgb(255, 255, 255);">Si vous fermez quelques jours pour les fêtes et que ce n’est pas encore fait, déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Les routiers verront tout de suite sur la carte que vous êtes fermé.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(255, 255, 255);"><strong>Comment faire&nbsp;:</strong> dans votre espace propriétaire, cliquez sur «&nbsp;Mes horaires d’ouverture&nbsp;», puis remplissez «&nbsp;Ma fermeture temporaire&nbsp;».</span></p>'
-        - id: 60ded607-be8b-4941-b270-d5f09b929f08
+        - id: 32a11e38-026e-4750-9e72-25d1b1346808
           label: Remplacer
           thumbnail: /assets/img/editor/element_image.svg
           title: Image

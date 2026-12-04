@@ -26,7 +26,7 @@ titles = [r.get("title") for r in R]
 assert titles[3:10] == ["Section", "Section", "Style 2", "Section", "section", "Section", "Séparateur"], titles
 
 # Objet
-src["subject"] = "Merci pour 2026, et un dernier conseil avant les fêtes"
+src["subject"] = "Plus que quelques jours pour les Michelin Truckfly Awards !"
 
 # Intro
 it(3)[1]["content"] = (P("L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.")
