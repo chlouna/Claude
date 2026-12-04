@@ -822,7 +822,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);">L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Chaque fiche tenue à jour aide un routier à <strong>choisir le bon arrêt</strong>, au bon moment. C’est grâce à vous que l’appli est utile au quotidien.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, deux nouveautés de l’appli qui concernent directement votre établissement, et un dernier rappel avant les fêtes.</span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);">L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Chaque fiche tenue à jour aide un routier à <strong>choisir le bon arrêt</strong>, au bon moment. C’est grâce à vous que l’appli est utile au quotidien.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, la dernière ligne droite des <strong>Michelin Truckfly Awards</strong>, deux nouveautés de l’appli qui concernent directement votre établissement et un dernier rappel avant les fêtes.</span></p>'
     - align: top
       dist: '12'
       gutter: 30px
@@ -879,7 +879,130 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(6, 24, 102);"><strong>Au programme&nbsp;:&nbsp;</strong></span></p><p><span {BL}><strong><br></strong></span></p><p><span style="color: rgb(6, 24, 102);"><strong>1.&nbsp;</strong><strong>Nouveau&nbsp;: les routiers voient votre entrée avant d’arriver</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>2.&nbsp;</strong><strong>Dernier rappel&nbsp;: fermé pendant les fêtes&nbsp;?</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>3.&nbsp;</strong><strong>Nouveau&nbsp;: les amis en commun</strong></span></p>'
+          content: '<p><span style="color: rgb(6, 24, 102);"><strong>Au programme&nbsp;:&nbsp;</strong></span></p><p><span {BL}><strong><br></strong></span></p><p><span style="color: rgb(6, 24, 102);"><strong>1.&nbsp;</strong><strong>Michelin Truckfly Awards 2026&nbsp;: plus que quelques jours</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>2.&nbsp;</strong><strong>Nouveau&nbsp;: les routiers voient votre entrée avant d’arriver</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>3.&nbsp;</strong><strong>Dernier rappel&nbsp;: fermé pendant les fêtes&nbsp;?</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>4.&nbsp;</strong><strong>Nouveau&nbsp;: les amis en commun</strong></span></p>'
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: f51c7805-4195-4441-85aa-3ba0bfdd94f5
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Section
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#f5f3f1'
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 566a0525-8b3e-4032-984b-edede6319aae
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: df504ddc-8175-4190-9556-e58ad34050ab
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-left: 15px
+              padding-right: 15px
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#061866'
+              border-radius: 20px
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 46%
+          content: '<p><span style="color: rgb(245, 243, 241);"><strong>Michelin Truckfly Awards</strong></span></p>'
+        - id: af1f4375-ed84-42c8-b9fc-91caee75ac3f
+          moduleName: text-title
+          thumbnail: /assets/img/editor/element-title.svg
+          title: Titre
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              padding-bottom: 15px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<h2 class="default-heading2"><span style="color:rgb(6, 24, 102);font-size:24px;">Michelin Truckfly Awards 2026&nbsp;: plus que quelques jours</span></h2>'
+        - id: dcb9b583-f16f-4f52-870d-fc4722f9d336
+          stylable: false
+          title: Paragraph
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 15px
+              padding-bottom: 0px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p class="default"><span style="color: rgb(0, 0, 0);">Chaque année, Michelin Truckfly récompense les établissements populaires auprès des routiers avec un <strong>certificat officiel «&nbsp;Michelin Truckfly Awards&nbsp;»</strong> et un <strong>autocollant</strong> à apposer sur votre porte d’entrée.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Pour le recevoir, votre établissement doit&nbsp;:</strong></span></p><ul><li style="color: rgb(0, 0, 0);">être un restaurant, une station-service ou une station de lavage</li><li style="color: rgb(0, 0, 0);">proposer au moins 1 douche aux routiers</li><li style="color: rgb(0, 0, 0);">disposer d’un parking poids lourds</li><li style="color: rgb(0, 0, 0);">avoir au moins <strong>30 commentaires</strong></li><li style="color: rgb(0, 0, 0);">avoir une note d’au moins <strong>4/5 le 31 décembre à 23&nbsp;h&nbsp;59</strong></li></ul><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> il reste quelques jours avant le 31 décembre. Invitez vos clients routiers satisfaits à laisser un commentaire sur Michelin Truckfly.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);">Plus d’infos dans <a href="https://faq.truckfly.com/hc/fr/categories/360006219672-FAQ-pour-les-propri%C3%A9taires-d-%C3%A9tablissement" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">notre FAQ propriétaires</a>.</span></p>'
+        - id: cc253ac9-418f-460d-85c8-18ac547d8f25
+          text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je consulte ma fiche</strong></span></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: center
+              background-color: '#061866'
+              data-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              data-placeholder-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              item-height: 42px
+              margin-bottom: 9px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+            text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je consulte ma fiche</strong></span></p>'
+            title: Espace Propriétaire Michelin Truckfly
     - align: top
       dist: '12'
       gutter: 30px
@@ -1152,7 +1275,7 @@ body:
               valign: top
               width: 96%
           content: '<p class="default"><span style="color: rgb(255, 255, 255);">Si vous fermez quelques jours pour les fêtes et que ce n’est pas encore fait, déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Les routiers verront tout de suite sur la carte que vous êtes fermé.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(255, 255, 255);"><strong>Comment faire&nbsp;:</strong> dans votre espace propriétaire, cliquez sur «&nbsp;Mes horaires d’ouverture&nbsp;», puis remplissez «&nbsp;Ma fermeture temporaire&nbsp;».</span></p>'
-        - id: b3d81fc4-dcc0-495c-adab-f72bf960cd3d
+        - id: 60ded607-be8b-4941-b270-d5f09b929f08
           label: Remplacer
           thumbnail: /assets/img/editor/element_image.svg
           title: Image

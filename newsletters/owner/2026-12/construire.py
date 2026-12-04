@@ -31,10 +31,11 @@ src["subject"] = "Merci pour 2026, et un dernier conseil avant les fêtes"
 # Intro
 it(3)[1]["content"] = (P("L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.")
     + BR + P("Chaque fiche tenue à jour aide un routier à <strong>choisir le bon arrêt</strong>, au bon moment. C’est grâce à vous que l’appli est utile au quotidien.")
-    + BR + P("Ce mois-ci, deux nouveautés de l’appli qui concernent directement votre établissement, et un dernier rappel avant les fêtes."))
+    + BR + P("Ce mois-ci, la dernière ligne droite des <strong>Michelin Truckfly Awards</strong>, deux nouveautés de l’appli qui concernent directement votre établissement et un dernier rappel avant les fêtes."))
 
 # Au programme
-items = ["Nouveau" + NB + ": les routiers voient votre entrée avant d’arriver",
+items = ["Michelin Truckfly Awards 2026" + NB + ": plus que quelques jours",
+         "Nouveau" + NB + ": les routiers voient votre entrée avant d’arriver",
          "Dernier rappel" + NB + ": fermé pendant les fêtes" + NB + "?",
          "Nouveau" + NB + ": les amis en commun"]
 h = f'<p><span {BL}><strong>Au programme' + NB + ':' + NB + '</strong></span></p><p><span {BL}><strong><br></strong></span></p>'
@@ -86,8 +87,26 @@ it(9)[1]["content"] = (BR + P("Toute l’équipe Michelin Truckfly vous souhaite
     + BR + P(f'Une question sur votre fiche ou votre espace propriétaire' + NB + f'? <a href="{FAQ}" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">Notre FAQ propriétaires</a> est faite pour ça. Et si vous ne trouvez pas votre réponse, on est là' + NB + ': répondez simplement à cet e-mail.')
     + BR + P("À très vite,") + P("<br><strong>La Team Michelin Truckfly</strong>"))
 
-# Retirer « Votre fiche aux couleurs de Noël » (déjà envoyé en novembre)
-del R[8]
+# Michelin Truckfly Awards (ex-section « Votre fiche », fond beige), placée en premier
+s = it(8)
+s[0]["content"] = '<p><span style="color: rgb(245, 243, 241);"><strong>Michelin Truckfly Awards</strong></span></p>'
+s[0]["layout"]["default"]["width"] = "46%"
+s[1]["content"] = '<h2 class="default-heading2"><span style="color:rgb(6, 24, 102);font-size:24px;">Michelin Truckfly Awards 2026' + NB + ': plus que quelques jours</span></h2>'
+LI = lambda t: f'<li {BLK}>{t}</li>'
+s[2]["content"] = ('<p class="default"><span ' + BLK + '>Chaque année, Michelin Truckfly récompense les établissements populaires auprès des routiers avec un <strong>certificat officiel «' + NB + 'Michelin Truckfly Awards' + NB + '»</strong> et un <strong>autocollant</strong> à apposer sur votre porte d’entrée.</span></p>'
+    + '<p class="default"><br></p>'
+    + '<p class="default"><span ' + BLK + '><strong>Pour le recevoir, votre établissement doit' + NB + ':</strong></span></p>'
+    + '<ul>' + LI("être un restaurant, une station-service ou une station de lavage")
+    + LI("proposer au moins 1 douche aux routiers") + LI("disposer d’un parking poids lourds")
+    + LI("avoir au moins <strong>30 commentaires</strong>")
+    + LI("avoir une note d’au moins <strong>4/5 le 31 décembre à 23" + NB + "h" + NB + "59</strong>") + '</ul>'
+    + '<p class="default"><br></p>'
+    + '<p class="default"><span ' + BLK + '><strong>Votre levier' + NB + ':</strong> il reste quelques jours avant le 31 décembre. Invitez vos clients routiers satisfaits à laisser un commentaire sur Michelin Truckfly.</span></p>'
+    + '<p class="default"><br></p>'
+    + f'<p class="default"><span {BLK}>Plus d’infos dans <a href="{FAQ}" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">notre FAQ propriétaires</a>.</span></p>')
+del s[3]  # pas de visuel Awards pour l'instant
+btn(s[3], "Je consulte ma fiche", LOGIN, "rgb(255, 255, 255)")
+aw = R.pop(8); R.insert(5, aw)
 
 out = yaml.safe_dump(src, allow_unicode=True, sort_keys=False, width=10**9)
 ids = re.findall(r"^\s*id: (\S+)", out, re.M); assert len(ids) == len(set(ids))
