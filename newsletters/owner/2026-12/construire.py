@@ -26,7 +26,7 @@ titles = [r.get("title") for r in R]
 assert titles[3:10] == ["Section", "Section", "Style 2", "Section", "section", "Section", "Séparateur"], titles
 
 # Objet
-src["subject"] = "Plus que quelques jours pour les Michelin Truckfly Awards !"
+src["subject"] = "Plus que quelques jours pour avoir le Michelin Truckfly Awards !"
 
 # Intro
 it(3)[1]["content"] = (P("L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.")
@@ -104,8 +104,9 @@ s[2]["content"] = ('<p class="default"><span ' + BLK + '>Chaque année, Michelin
     + '<p class="default"><span ' + BLK + '><strong>Votre levier' + NB + ':</strong> il reste quelques jours avant le 31 décembre. Invitez vos clients routiers satisfaits à laisser un commentaire sur Michelin Truckfly.</span></p>'
     + '<p class="default"><br></p>'
     + f'<p class="default"><span {BLK}>Plus d’infos dans <a href="{FAQ}" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">notre FAQ propriétaires</a>.</span></p>')
-del s[3]  # pas de visuel Awards pour l'instant
-btn(s[3], "Je consulte ma fiche", LOGIN, "rgb(255, 255, 255)")
+s[3]["content"] = {"href": LOGIN, "src": "https://creative-assets.mailinblue.com/react-editor/placeholder-images/defaultproduct.png"}  # Louna remplace par la photo Awards
+s[3]["layout"]["default"].update({"canvas-height": "300px", "width": "100%"})
+btn(s[4], "Je consulte ma fiche", LOGIN, "rgb(255, 255, 255)")
 aw = R.pop(8); R.insert(5, aw)
 
 out = yaml.safe_dump(src, allow_unicode=True, sort_keys=False, width=10**9)

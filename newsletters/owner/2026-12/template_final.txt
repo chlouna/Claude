@@ -8,7 +8,7 @@ hasAIFeature: true
 id: cd91bac2-b268-462d-adeb-8f3d8bf49347
 name: ''
 original-campaign-ID: 390
-subject: Plus que quelques jours pour les Michelin Truckfly Awards !
+subject: Plus que quelques jours pour avoir le Michelin Truckfly Awards !
 ui:
   showDeleteOption: false
   showMoreOption: false
@@ -976,6 +976,26 @@ body:
               valign: top
               width: 100%
           content: '<p class="default"><span style="color: rgb(0, 0, 0);">Chaque année, Michelin Truckfly récompense les établissements populaires auprès des routiers avec un <strong>certificat officiel «&nbsp;Michelin Truckfly Awards&nbsp;»</strong> et un <strong>autocollant</strong> à apposer sur votre porte d’entrée.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Pour le recevoir, votre établissement doit&nbsp;:</strong></span></p><ul><li style="color: rgb(0, 0, 0);">être un restaurant, une station-service ou une station de lavage</li><li style="color: rgb(0, 0, 0);">proposer au moins 1 douche aux routiers</li><li style="color: rgb(0, 0, 0);">disposer d’un parking poids lourds</li><li style="color: rgb(0, 0, 0);">avoir au moins <strong>30 commentaires</strong></li><li style="color: rgb(0, 0, 0);">avoir une note d’au moins <strong>4/5 le 31 décembre à 23&nbsp;h&nbsp;59</strong></li></ul><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> il reste quelques jours avant le 31 décembre. Invitez vos clients routiers satisfaits à laisser un commentaire sur Michelin Truckfly.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);">Plus d’infos dans <a href="https://faq.truckfly.com/hc/fr/categories/360006219672-FAQ-pour-les-propri%C3%A9taires-d-%C3%A9tablissement" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">notre FAQ propriétaires</a>.</span></p>'
+        - id: 05b80e57-cf79-4d3d-bd60-a3cdfdc931b0
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              canvas-height: 300px
+              padding-bottom: 15px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 15px
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+            src: https://creative-assets.mailinblue.com/react-editor/placeholder-images/defaultproduct.png
         - id: cc253ac9-418f-460d-85c8-18ac547d8f25
           text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je consulte ma fiche</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -1275,7 +1295,7 @@ body:
               valign: top
               width: 96%
           content: '<p class="default"><span style="color: rgb(255, 255, 255);">Si vous fermez quelques jours pour les fêtes et que ce n’est pas encore fait, déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Les routiers verront tout de suite sur la carte que vous êtes fermé.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(255, 255, 255);"><strong>Comment faire&nbsp;:</strong> dans votre espace propriétaire, cliquez sur «&nbsp;Mes horaires d’ouverture&nbsp;», puis remplissez «&nbsp;Ma fermeture temporaire&nbsp;».</span></p>'
-        - id: 32a11e38-026e-4750-9e72-25d1b1346808
+        - id: de29e45a-b865-48d4-9397-3ea3dffcaa85
           label: Remplacer
           thumbnail: /assets/img/editor/element_image.svg
           title: Image
