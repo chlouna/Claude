@@ -30,12 +30,12 @@ src["subject"] = "Merci pour 2026, et un dernier conseil avant les fêtes"
 
 # Intro
 it(3)[1]["content"] = (P("L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.")
-    + BR + P("Grâce à vos fiches, vos photos et vos horaires à jour, les routiers savent où ils pourront <strong>manger, se doucher et dormir</strong> avant même de prendre la route.")
+    + BR + P("Chaque fiche tenue à jour aide un routier à <strong>choisir le bon arrêt</strong>, au bon moment. C’est grâce à vous que l’appli est utile au quotidien.")
     + BR + P("Ce mois-ci, deux nouveautés de l’appli qui concernent directement votre établissement, et un dernier rappel avant les fêtes."))
 
 # Au programme
 items = ["Nouveau" + NB + ": les routiers voient votre entrée avant d’arriver",
-         "Dernier rappel" + NB + ": fermé ou ouvert pendant les fêtes" + NB + "?",
+         "Dernier rappel" + NB + ": fermé pendant les fêtes" + NB + "?",
          "Nouveau" + NB + ": les amis en commun"]
 h = f'<p><span {BL}><strong>Au programme' + NB + ':' + NB + '</strong></span></p><p><span {BL}><strong><br></strong></span></p>'
 for n, t in enumerate(items, 1):
@@ -60,16 +60,14 @@ btn(s[5], "Je vérifie ma fiche", LOGIN); s[5]["content"]["title"] = "Espace Pro
 s = it(6)
 s[0]["content"] = f'<p><span {WH}><strong>Dernier rappel</strong></span></p>'
 s[0]["layout"]["default"]["width"] = "30%"
-s[1]["content"] = f'<h2 class="default-heading2"><span style="color:rgb(255, 255, 255);font-size:24px">Fermé ou ouvert pendant les fêtes' + NB + '? Prévenez les routiers</span></h2>'
+s[1]["content"] = f'<h2 class="default-heading2"><span style="color:rgb(255, 255, 255);font-size:24px">Fermé pendant les fêtes' + NB + '? Il est encore temps de le dire</span></h2>'
 W = lambda t: f'<p class="default"><span {WH}>{t}</span></p>'
-s[2]["content"] = (W("<strong>Vous fermez" + NB + "?</strong> Déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Pendant votre fermeture, le marqueur de votre établissement devient transparent sur la carte et un message en rouge apparaît sur votre fiche.")
-    + '<p class="default"><br></p>'
-    + W("<strong>Vous restez ouvert" + NB + "?</strong> Indiquez vos horaires spéciaux dans votre description" + NB + ": c’est un vrai atout pour les routiers qui cherchent un repas chaud ou une douche le 24 ou le 31 décembre.")
+s[2]["content"] = (W("Si vous fermez quelques jours pour les fêtes et que ce n’est pas encore fait, déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Les routiers verront tout de suite sur la carte que vous êtes fermé.")
     + '<p class="default"><br></p>'
     + W("<strong>Comment faire" + NB + ":</strong> dans votre espace propriétaire, cliquez sur «" + NB + "Mes horaires d’ouverture" + NB + "», puis remplissez «" + NB + "Ma fermeture temporaire" + NB + "»."))
 fermeture_img["id"] = str(uuid.uuid4())
 s.insert(3, fermeture_img)
-btn(s[4], "Je mets à jour ma fiche", LOGIN)
+btn(s[4], "Je déclare ma fermeture", LOGIN)
 
 # 3. Amis en commun (section blanche)
 s = it(7)
@@ -78,14 +76,14 @@ s[2]["content"] = ('<p class="default"><span ' + BLK + '>Dans l’appli Michelin
     + '<p class="default"><br></p>'
     + '<p class="default"><span ' + BLK + '><strong>Pour vous, c’est plus de bouche-à-oreille' + NB + ':</strong> dans un réseau de routiers plus soudé, les bonnes adresses circulent plus facilement entre amis.</span></p>'
     + '<p class="default"><br></p>'
-    + '<p class="default"><span ' + BLK + '><strong>Votre levier' + NB + ':</strong> invitez vos clients routiers satisfaits à laisser un avis avec une photo. Une bonne expérience se partage.</span></p>')
+    + '<p class="default"><span ' + BLK + '><strong>Votre levier' + NB + ':</strong> soignez l’accueil de vos clients routiers. Une bonne expérience, c’est ce qu’ils racontent ensuite à leurs amis.</span></p>')
 s[3]["content"] = {"href": BLOG, "src": IMG + "6afec80b492ee872f8d11e02.png"}
 s[3]["layout"]["default"].update({"canvas-height": "491px", "width": "90%"})
 s[3]["layout"]["320px"].update({"width": "100%"})
 
 # Clôture
 it(9)[1]["content"] = (BR + P("Toute l’équipe Michelin Truckfly vous souhaite, à vous et à vos équipes, de très belles fêtes de fin d’année et une excellente année 2027" + NB + "!")
-    + BR + P(f'Une question sur votre fiche ou sur la fermeture temporaire' + NB + f'? <a href="{FAQ}" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">Notre FAQ propriétaires</a> est faite pour ça. Et si vous ne trouvez pas votre réponse, on est là' + NB + ': répondez simplement à cet e-mail.')
+    + BR + P(f'Une question sur votre fiche ou votre espace propriétaire' + NB + f'? <a href="{FAQ}" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">Notre FAQ propriétaires</a> est faite pour ça. Et si vous ne trouvez pas votre réponse, on est là' + NB + ': répondez simplement à cet e-mail.')
     + BR + P("À très vite,") + P("<br><strong>La Team Michelin Truckfly</strong>"))
 
 # Retirer « Votre fiche aux couleurs de Noël » (déjà envoyé en novembre)

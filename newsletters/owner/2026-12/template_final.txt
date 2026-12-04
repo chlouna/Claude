@@ -822,7 +822,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);">L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Grâce à vos fiches, vos photos et vos horaires à jour, les routiers savent où ils pourront <strong>manger, se doucher et dormir</strong> avant même de prendre la route.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, deux nouveautés de l’appli qui concernent directement votre établissement, et un dernier rappel avant les fêtes.</span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);">L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Chaque fiche tenue à jour aide un routier à <strong>choisir le bon arrêt</strong>, au bon moment. C’est grâce à vous que l’appli est utile au quotidien.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, deux nouveautés de l’appli qui concernent directement votre établissement, et un dernier rappel avant les fêtes.</span></p>'
     - align: top
       dist: '12'
       gutter: 30px
@@ -879,7 +879,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(6, 24, 102);"><strong>Au programme&nbsp;:&nbsp;</strong></span></p><p><span {BL}><strong><br></strong></span></p><p><span style="color: rgb(6, 24, 102);"><strong>1.&nbsp;</strong><strong>Nouveau&nbsp;: les routiers voient votre entrée avant d’arriver</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>2.&nbsp;</strong><strong>Dernier rappel&nbsp;: fermé ou ouvert pendant les fêtes&nbsp;?</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>3.&nbsp;</strong><strong>Nouveau&nbsp;: les amis en commun</strong></span></p>'
+          content: '<p><span style="color: rgb(6, 24, 102);"><strong>Au programme&nbsp;:&nbsp;</strong></span></p><p><span {BL}><strong><br></strong></span></p><p><span style="color: rgb(6, 24, 102);"><strong>1.&nbsp;</strong><strong>Nouveau&nbsp;: les routiers voient votre entrée avant d’arriver</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>2.&nbsp;</strong><strong>Dernier rappel&nbsp;: fermé pendant les fêtes&nbsp;?</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>3.&nbsp;</strong><strong>Nouveau&nbsp;: les amis en commun</strong></span></p>'
     - align: top
       dist: '12'
       gutter: 30px
@@ -1130,7 +1130,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h2 class="default-heading2"><span style="color:rgb(255, 255, 255);font-size:24px">Fermé ou ouvert pendant les fêtes&nbsp;? Prévenez les routiers</span></h2>
+          content: <h2 class="default-heading2"><span style="color:rgb(255, 255, 255);font-size:24px">Fermé pendant les fêtes&nbsp;? Il est encore temps de le dire</span></h2>
         - id: 64295d61-ee07-4249-bf76-1918e52d3a4f
           stylable: false
           title: Paragraph
@@ -1151,8 +1151,8 @@ body:
               text-valign: top
               valign: top
               width: 96%
-          content: '<p class="default"><span style="color: rgb(255, 255, 255);"><strong>Vous fermez&nbsp;?</strong> Déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Pendant votre fermeture, le marqueur de votre établissement devient transparent sur la carte et un message en rouge apparaît sur votre fiche.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(255, 255, 255);"><strong>Vous restez ouvert&nbsp;?</strong> Indiquez vos horaires spéciaux dans votre description&nbsp;: c’est un vrai atout pour les routiers qui cherchent un repas chaud ou une douche le 24 ou le 31 décembre.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(255, 255, 255);"><strong>Comment faire&nbsp;:</strong> dans votre espace propriétaire, cliquez sur «&nbsp;Mes horaires d’ouverture&nbsp;», puis remplissez «&nbsp;Ma fermeture temporaire&nbsp;».</span></p>'
-        - id: 5bec4481-89a0-43a8-8840-441cc4c8f5e1
+          content: '<p class="default"><span style="color: rgb(255, 255, 255);">Si vous fermez quelques jours pour les fêtes et que ce n’est pas encore fait, déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Les routiers verront tout de suite sur la carte que vous êtes fermé.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(255, 255, 255);"><strong>Comment faire&nbsp;:</strong> dans votre espace propriétaire, cliquez sur «&nbsp;Mes horaires d’ouverture&nbsp;», puis remplissez «&nbsp;Ma fermeture temporaire&nbsp;».</span></p>'
+        - id: b3d81fc4-dcc0-495c-adab-f72bf960cd3d
           label: Remplacer
           thumbnail: /assets/img/editor/element_image.svg
           title: Image
@@ -1181,7 +1181,7 @@ body:
             href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afada36edb4aa27211d3922.jpg
         - id: d60271e2-2863-4088-92c7-bfbfc36a907c
-          text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je mets à jour ma fiche</strong></span></p>'
+          text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je déclare ma fermeture</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
           type: text-button
@@ -1205,7 +1205,7 @@ body:
               width: 100%
           content:
             href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
-            text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je mets à jour ma fiche</strong></span></p>'
+            text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je déclare ma fermeture</strong></span></p>'
             title: Espace Propriétaire Michelin Truckfly
     - align: top
       dist: '12'
@@ -1304,7 +1304,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p class="default"><span style="color: rgb(0, 0, 0);">Dans l’appli Michelin Truckfly, les routiers voient maintenant les <strong>amis qu’ils ont en commun</strong> avec leurs contacts. Ils retrouvent plus facilement les chauffeurs qu’ils connaissent et agrandissent leur réseau sur la route.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Pour vous, c’est plus de bouche-à-oreille&nbsp;:</strong> dans un réseau de routiers plus soudé, les bonnes adresses circulent plus facilement entre amis.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> invitez vos clients routiers satisfaits à laisser un avis avec une photo. Une bonne expérience se partage.</span></p>'
+          content: '<p class="default"><span style="color: rgb(0, 0, 0);">Dans l’appli Michelin Truckfly, les routiers voient maintenant les <strong>amis qu’ils ont en commun</strong> avec leurs contacts. Ils retrouvent plus facilement les chauffeurs qu’ils connaissent et agrandissent leur réseau sur la route.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Pour vous, c’est plus de bouche-à-oreille&nbsp;:</strong> dans un réseau de routiers plus soudé, les bonnes adresses circulent plus facilement entre amis.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> soignez l’accueil de vos clients routiers. Une bonne expérience, c’est ce qu’ils racontent ensuite à leurs amis.</span></p>'
         - id: d07d4ae7-9cfc-48ab-b8e3-8b492117b2cc
           title: Image
           type: image
@@ -1387,7 +1387,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><br></p><p><span style="color: rgb(0, 0, 0);">Toute l’équipe Michelin Truckfly vous souhaite, à vous et à vos équipes, de très belles fêtes de fin d’année et une excellente année 2027&nbsp;!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Une question sur votre fiche ou sur la fermeture temporaire&nbsp;? <a href="https://faq.truckfly.com/hc/fr/categories/360006219672-FAQ-pour-les-propri%C3%A9taires-d-%C3%A9tablissement" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">Notre FAQ propriétaires</a> est faite pour ça. Et si vous ne trouvez pas votre réponse, on est là&nbsp;: répondez simplement à cet e-mail.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">À très vite,</span></p><p><span style="color: rgb(0, 0, 0);"><br><strong>La Team Michelin Truckfly</strong></span></p>'
+          content: '<p><br></p><p><span style="color: rgb(0, 0, 0);">Toute l’équipe Michelin Truckfly vous souhaite, à vous et à vos équipes, de très belles fêtes de fin d’année et une excellente année 2027&nbsp;!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Une question sur votre fiche ou votre espace propriétaire&nbsp;? <a href="https://faq.truckfly.com/hc/fr/categories/360006219672-FAQ-pour-les-propri%C3%A9taires-d-%C3%A9tablissement" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">Notre FAQ propriétaires</a> est faite pour ça. Et si vous ne trouvez pas votre réponse, on est là&nbsp;: répondez simplement à cet e-mail.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">À très vite,</span></p><p><span style="color: rgb(0, 0, 0);"><br><strong>La Team Michelin Truckfly</strong></span></p>'
     - align: top
       block_id: 157
       dist: '12'
