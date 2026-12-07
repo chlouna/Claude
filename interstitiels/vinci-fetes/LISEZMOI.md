@@ -7,7 +7,7 @@
 
 ## Parcours écran par écran (demande de Lola, 07/12)
 
-6 écrans, un par information : interstitiel, question 1, question 2, question 3 et validation, confirmation (activation le 1er janvier), offre terminée. Fichiers : `funnel/detail/` (un PNG par écran, `planche-parcours.png`, `Truckfly-VINCI-parcours-ecran-par-ecran.pdf`). Régénérer : `node interstitiels/vinci-fetes/funnel/ecrans-detail.mjs`.
+5 écrans, un par information : interstitiel, question 1, question 2, question 3 et validation, confirmation (activation le 1er janvier). Fichiers : `funnel/detail/` (un PNG par écran, `planche-parcours.png`, `Truckfly-VINCI-parcours-ecran-par-ecran.pdf`). Régénérer : `node interstitiels/vinci-fetes/funnel/ecrans-detail.mjs`.
 
 ## Version finale (retours VINCI du 01/12)
 
