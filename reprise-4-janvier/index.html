@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Bib";
+        src: url("assets/fonts/BIB-Bold.woff2") format("woff2");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "Bib";
+        src: url("assets/fonts/BIB-Light.woff2") format("woff2");
+        font-weight: 300;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #061866;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        font-family: "Bib", sans-serif;
+        color: #ffffff;
+      }
+      .plein {
+        position: absolute;
+        inset: 0;
+      }
+      #fond {
+        background: radial-gradient(circle at 50% 38%, #0b2385 0%, #061866 55%, #000e38 100%);
+      }
+      .flocon {
+        position: absolute;
+        top: 0;
+        border-radius: 50%;
+        background: #ffffff;
+      }
+      #feux {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: visible;
+      }
+      .rayon {
+        fill: none;
+        stroke-width: 9;
+        stroke-linecap: round;
+      }
+      #calendrier {
+        position: absolute;
+        left: 50%;
+        top: 600px;
+        width: 420px;
+        margin-left: -210px;
+        border-radius: 36px;
+        overflow: hidden;
+        background: #ffffff;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+        text-align: center;
+      }
+      .cal-haut {
+        background: #e30613;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 72px;
+        line-height: 1;
+        padding: 34px 0 26px;
+      }
+      .cal-corps {
+        padding: 6px 0 30px;
+        color: #061866;
+      }
+      .cal-jour {
+        font-weight: 700;
+        font-size: 250px;
+        line-height: 1;
+      }
+      .cal-nom {
+        font-weight: 300;
+        font-size: 64px;
+        line-height: 1;
+      }
+      .cal-anneaux {
+        position: absolute;
+        top: 12px;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: space-between;
+        padding: 0 96px;
+      }
+      .cal-anneaux span {
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: #061866;
+        opacity: 0.6;
+      }
+      #guirlande {
+        position: absolute;
+        left: 0;
+        top: 120px;
+        width: 1080px;
+        height: 360px;
+        overflow: visible;
+      }
+      #fil {
+        fill: none;
+        stroke: #2e8b3e;
+        stroke-width: 9;
+        stroke-linecap: round;
+      }
+      .ampoule {
+        stroke: none;
+      }
+      .ampoule.r { fill: #e30613; }
+      .ampoule.j { fill: #ffff1a; }
+      .ampoule.b { fill: #ffffff; }
+      .scene .titre {
+        font-size: 122px;
+      }
+      .sous-titre.petit {
+        font-size: 92px;
+      }
+      .scene {
+        position: absolute;
+        left: 60px;
+        right: 60px;
+        top: 1280px;
+        text-align: center;
+      }
+      .titre {
+        font-weight: 700;
+        font-size: 140px;
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+      }
+      .mot {
+        display: inline-block;
+      }
+      .sous-titre {
+        margin-top: 26px;
+        font-weight: 300;
+        font-size: 120px;
+        line-height: 1.1;
+        color: #ffff1a;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="12"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="fond" class="plein clip" data-start="0" data-duration="12" data-track-index="0"></div>
+
+      <div id="neige" class="plein clip" data-start="0" data-duration="12" data-track-index="1"></div>
+
+      <div id="decor" class="plein clip" data-start="0" data-duration="12" data-track-index="2">
+        <svg id="guirlande" viewBox="0 0 1080 360">
+          <path id="fil" pathLength="1" d="M-20 60 Q170.0 360 360 60 Q540.0 360 720 60 Q910.0 360 1100 60" />
+          <g transform="translate(43 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(107 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(170 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(233 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(297 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(420 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(480 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(540 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(600 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(660 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(783 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(847 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(910 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(973 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
+          <g transform="translate(1037 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
+        </svg>
+        <svg id="feux" viewBox="0 0 1080 1920"></svg>
+        <div id="calendrier">
+          <div class="cal-anneaux"><span></span><span></span></div>
+          <div class="cal-haut">Janvier</div>
+          <div class="cal-corps">
+            <div class="cal-jour">4</div>
+            <div class="cal-nom">lundi</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="textes" class="plein clip" data-start="0" data-duration="12" data-track-index="3">
+        <div id="s1" class="scene">
+          <div class="titre"><span class="mot">Bonne</span> <span class="mot">année</span></div>
+          <div class="sous-titre">la team !</div>
+        </div>
+        <div id="s2" class="scene">
+          <div class="titre"><span class="mot">Bonne</span> <span class="mot">reprise</span></div>
+          <div class="sous-titre">à tous !</div>
+        </div>
+        <div id="s3" class="scene">
+          <div class="titre">C’est parti</div>
+          <div class="sous-titre">pour 2027 !</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const DUREE = 12;
+      const tl = gsap.timeline({ paused: true });
+
+      // Neige : positions tirées d'une graine fixe, chute en boucle par modulo (sûr au seek).
+      let graine = 12;
+      const alea = () => ((graine = (graine * 16807) % 2147483647) / 2147483647);
+      const neige = document.getElementById("neige");
+      for (let i = 0; i < 46; i++) {
+        const f = document.createElement("div");
+        f.className = "flocon";
+        const taille = 6 + alea() * 12;
+        f.style.width = f.style.height = taille + "px";
+        f.style.left = alea() * 1080 + "px";
+        f.style.opacity = (0.3 + alea() * 0.5).toFixed(2);
+        neige.appendChild(f);
+        const depart = alea() * 2000;
+        const vitesse = 70 + taille * 9; // px par seconde : les gros flocons tombent plus vite
+        tl.fromTo(
+          f,
+          { y: depart },
+          {
+            y: depart + vitesse * DUREE,
+            duration: DUREE,
+            ease: "none",
+            modifiers: { y: (v) => ((parseFloat(v) % 2000) - 40) + "px" },
+          },
+          0
+        );
+        tl.fromTo(
+          f,
+          { x: -12 },
+          { x: 12, duration: 1.6 + alea() * 1.2, ease: "sine.inOut", yoyo: true, repeat: 9 },
+          0
+        );
+      }
+
+      // Feux d'artifice : rayons qui partent du centre, puis s'éteignent (positions fixes).
+      const NS = "http://www.w3.org/2000/svg";
+      const feux = document.getElementById("feux");
+      const COULEURS = ["#e30613", "#ffff1a", "#ffffff"];
+      function bouquet(cx, cy, rayon, couleur, t) {
+        const g = document.createElementNS(NS, "g");
+        feux.appendChild(g);
+        for (let i = 0; i < 12; i++) {
+          const a = (i / 12) * Math.PI * 2 + 0.13;
+          const l = document.createElementNS(NS, "path");
+          const r0 = rayon * 0.22;
+          l.setAttribute("d", `M${cx + Math.cos(a) * r0} ${cy + Math.sin(a) * r0} L${cx + Math.cos(a) * rayon} ${cy + Math.sin(a) * rayon}`);
+          l.setAttribute("pathLength", "1");
+          l.setAttribute("class", "rayon");
+          l.setAttribute("stroke", i % 2 ? couleur : "#ffffff");
+          g.appendChild(l);
+        }
+        const rayons = g.querySelectorAll("path");
+        tl.set(g, { autoAlpha: 1 }, t);
+        tl.fromTo(rayons, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power3.out", immediateRender: true }, t);
+        tl.to(g, { autoAlpha: 0, duration: 0.6, ease: "power1.in" }, t + 0.55);
+      }
+      const tirs = [
+        [220, 540, 110, 0, 0.5], [860, 540, 110, 1, 1.0], [540, 1150, 0, 2, 99],
+        [210, 540, 110, 1, 2.2], [870, 540, 110, 0, 2.9], [230, 540, 110, 0, 4.3],
+        [850, 540, 110, 1, 5.0], [220, 540, 110, 1, 6.2], [860, 540, 110, 0, 6.9],
+        [230, 540, 110, 0, 8.1], [850, 540, 110, 1, 8.7],
+        [220, 540, 110, 1, 9.7], [860, 540, 110, 0, 10.4],
+      ];
+      tirs.filter((x) => x[2] > 0).forEach(([x, y, r, c, t]) => bouquet(x, y, r, COULEURS[c], t));
+
+      // Scène 1 (0–3,8 s) : le calendrier du lundi 4 janvier tombe, « Bonne année la team ! »
+      tl.fromTo("#calendrier", { autoAlpha: 0, y: -140, rotation: -8 }, { autoAlpha: 1, y: 0, rotation: 0, duration: 0.7, ease: "back.out(1.6)" }, 0.2);
+      tl.fromTo(".cal-jour", { scale: 0.4, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.45, ease: "back.out(2.5)" }, 0.7);
+      tl.fromTo(".cal-nom", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.95);
+      tl.fromTo("#s1 .mot", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, 1.0);
+      tl.fromTo("#s1 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 1.7);
+      tl.to("#s1", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 3.6);
+
+      // Scène 2 (3,8–7,8 s) : « Bonne reprise à tous ! »
+      tl.fromTo("#s2 .mot", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, 3.95);
+      tl.fromTo("#s2 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 4.5);
+      tl.to("#s2", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 7.6);
+
+      // Scène 3 (7,8–12 s) : « C'est parti pour 2027 ! », le calendrier sautille
+      tl.fromTo("#s3 .titre", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.55, ease: "back.out(1.8)" }, 7.95);
+      tl.fromTo("#s3 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 8.4);
+      tl.to("#calendrier", { y: -24, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1 }, 4.0);
+      tl.to("#calendrier", { y: -24, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1 }, 8.0);
+      tl.to("#calendrier", { y: -16, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1 }, 8.6);
+
+      // Guirlande en haut : le fil se tend, les ampoules s'allument puis clignotent
+      tl.fromTo("#fil", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power1.out" }, 0);
+      tl.fromTo(".ampoule-g", { scale: 0, transformOrigin: "50% 0%" }, { scale: 1, duration: 0.3, ease: "back.out(3)", stagger: 0.04 }, 0.4);
+      tl.to(".ampoule.r", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 17 }, 1.5);
+      tl.to(".ampoule.j, .ampoule.b", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 17 }, 2.0);
+
+      tl.set({}, {}, DUREE);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
