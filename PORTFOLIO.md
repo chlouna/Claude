@@ -29,6 +29,7 @@ Chaque dossier contient aussi les sources pour régénérer les fichiers.
   - Propositions d'interstitiel : `interstitiels/vinci-fetes/creatives/Truckfly-VINCI-nouvelles-pistes.pdf`
   - Parcours en 4 écrans : `interstitiels/vinci-fetes/funnel/Truckfly-VINCI-parcours-4-ecrans.pdf`
   - Vidéo de simulation : `interstitiels/vinci-fetes/funnel/Truckfly-VINCI-simulation-parcours.mp4`
+  - Parcours écran par écran : `interstitiels/vinci-fetes/funnel/detail/Truckfly-VINCI-parcours-ecran-par-ecran.pdf`
   - Toutes les pistes en image : `interstitiels/vinci-fetes/png/`
   - Détail du projet : `interstitiels/vinci-fetes/LISEZMOI.md`
 

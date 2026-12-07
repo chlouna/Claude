@@ -5,6 +5,10 @@
 **Budget** : opération cofinancée. Michelin Truckfly 6 922 €, VINCI Autoroutes 4 710 €.
 **Couleurs** : charte Michelin Truckfly (bleu, jaune) + rouge VINCI Autoroutes `#E20025` (bandeau du haut, badge, écharpes des anges, guirlande, bande du fourgon). Logo officiel : `assets/vinci-autoroutes.png`.
 
+## Parcours écran par écran (demande de Lola, 07/12)
+
+6 écrans, un par information : interstitiel, question 1, question 2, question 3 et validation, confirmation (activation le 1er janvier), offre terminée. Fichiers : `funnel/detail/` (un PNG par écran, `planche-parcours.png`, `Truckfly-VINCI-parcours-ecran-par-ecran.pdf`). Régénérer : `node interstitiels/vinci-fetes/funnel/ecrans-detail.mjs`.
+
 ## Version finale (retours VINCI du 01/12)
 
 - Visuel : le schéma du corridor de sécurité en grand, au centre ; plus de personnages ni de fourgon (`png/vfin-finale-corridor.png`, code OneSignal `onesignal/noel-finale-corridor.html`).
