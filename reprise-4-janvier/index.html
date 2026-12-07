@@ -60,55 +60,19 @@
         stroke-width: 9;
         stroke-linecap: round;
       }
-      #calendrier {
+      #annee {
         position: absolute;
-        left: 50%;
-        top: 600px;
-        width: 420px;
-        margin-left: -210px;
-        border-radius: 36px;
-        overflow: hidden;
-        background: #ffffff;
-        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
-        text-align: center;
-      }
-      .cal-haut {
-        background: #e30613;
-        color: #ffffff;
-        font-weight: 700;
-        font-size: 72px;
-        line-height: 1;
-        padding: 34px 0 26px;
-      }
-      .cal-corps {
-        padding: 6px 0 30px;
-        color: #061866;
-      }
-      .cal-jour {
-        font-weight: 700;
-        font-size: 250px;
-        line-height: 1;
-      }
-      .cal-nom {
-        font-weight: 300;
-        font-size: 64px;
-        line-height: 1;
-      }
-      .cal-anneaux {
-        position: absolute;
-        top: 12px;
         left: 0;
         right: 0;
-        display: flex;
-        justify-content: space-between;
-        padding: 0 96px;
+        top: 630px;
+        text-align: center;
+        font-weight: 700;
+        font-size: 330px;
+        line-height: 1;
+        letter-spacing: -0.02em;
       }
-      .cal-anneaux span {
-        width: 22px;
-        height: 22px;
-        border-radius: 50%;
-        background: #061866;
-        opacity: 0.6;
+      .chiffre {
+        display: inline-block;
       }
       #guirlande {
         position: absolute;
@@ -133,14 +97,35 @@
       .scene .titre {
         font-size: 122px;
       }
+      .puces {
+        display: flex;
+        justify-content: center;
+        gap: 36px;
+        margin-top: 44px;
+      }
+      .puce {
+        display: inline-block;
+        font-weight: 700;
+        font-size: 80px;
+        line-height: 1;
+        padding: 26px 44px 30px;
+        border: 6px solid #ffffff;
+        border-radius: 999px;
+      }
+      .encore {
+        margin-top: 44px;
+        font-weight: 300;
+        font-size: 84px;
+        color: #ffff1a;
+      }
       .sous-titre.petit {
-        font-size: 92px;
+        font-size: 80px;
       }
       .scene {
         position: absolute;
         left: 60px;
         right: 60px;
-        top: 1280px;
+        top: 1160px;
         text-align: center;
       }
       .titre {
@@ -166,15 +151,15 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="12"
+      data-duration="15"
       data-width="1080"
       data-height="1920"
     >
-      <div id="fond" class="plein clip" data-start="0" data-duration="12" data-track-index="0"></div>
+      <div id="fond" class="plein clip" data-start="0" data-duration="15" data-track-index="0"></div>
 
-      <div id="neige" class="plein clip" data-start="0" data-duration="12" data-track-index="1"></div>
+      <div id="neige" class="plein clip" data-start="0" data-duration="15" data-track-index="1"></div>
 
-      <div id="decor" class="plein clip" data-start="0" data-duration="12" data-track-index="2">
+      <div id="decor" class="plein clip" data-start="0" data-duration="15" data-track-index="2">
         <svg id="guirlande" viewBox="0 0 1080 360">
           <path id="fil" pathLength="1" d="M-20 60 Q170.0 360 360 60 Q540.0 360 720 60 Q910.0 360 1100 60" />
           <g transform="translate(43 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
@@ -194,17 +179,10 @@
           <g transform="translate(1037 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
         </svg>
         <svg id="feux" viewBox="0 0 1080 1920"></svg>
-        <div id="calendrier">
-          <div class="cal-anneaux"><span></span><span></span></div>
-          <div class="cal-haut">Janvier</div>
-          <div class="cal-corps">
-            <div class="cal-jour">4</div>
-            <div class="cal-nom">lundi</div>
-          </div>
-        </div>
+        <div id="annee"><span class="chiffre">2</span><span class="chiffre">0</span><span class="chiffre">2</span><span class="chiffre">7</span></div>
       </div>
 
-      <div id="textes" class="plein clip" data-start="0" data-duration="12" data-track-index="3">
+      <div id="textes" class="plein clip" data-start="0" data-duration="15" data-track-index="3">
         <div id="s1" class="scene">
           <div class="titre"><span class="mot">Bonne</span> <span class="mot">année</span></div>
           <div class="sous-titre">la team !</div>
@@ -214,15 +192,20 @@
           <div class="sous-titre">à tous !</div>
         </div>
         <div id="s3" class="scene">
-          <div class="titre">C’est parti</div>
-          <div class="sous-titre">pour 2027 !</div>
+          <div class="titre"><span class="mot">2027</span> <span class="mot">arrive</span></div>
+          <div class="sous-titre petit">avec de grosses surprises…</div>
+        </div>
+        <div id="s4" class="scene">
+          <div class="titre">Au programme</div>
+          <div class="puces"><span class="puce">CarPlay</span><span class="puce">Mirroring</span></div>
+          <div class="encore">et plein d’autres…</div>
         </div>
       </div>
     </div>
 
     <script>
       window.__timelines = window.__timelines || {};
-      const DUREE = 12;
+      const DUREE = 15;
       const tl = gsap.timeline({ paused: true });
 
       // Neige : positions tirées d'une graine fixe, chute en boucle par modulo (sûr au seek).
@@ -253,7 +236,7 @@
         tl.fromTo(
           f,
           { x: -12 },
-          { x: 12, duration: 1.6 + alea() * 1.2, ease: "sine.inOut", yoyo: true, repeat: 9 },
+          { x: 12, duration: 1.6 + alea() * 1.2, ease: "sine.inOut", yoyo: true, repeat: 12 },
           0
         );
       }
@@ -286,34 +269,44 @@
         [850, 540, 110, 1, 5.0], [220, 540, 110, 1, 6.2], [860, 540, 110, 0, 6.9],
         [230, 540, 110, 0, 8.1], [850, 540, 110, 1, 8.7],
         [220, 540, 110, 1, 9.7], [860, 540, 110, 0, 10.4],
+        [230, 540, 110, 0, 11.3], [850, 540, 110, 1, 12.0], [220, 540, 110, 1, 13.0],
       ];
       tirs.filter((x) => x[2] > 0).forEach(([x, y, r, c, t]) => bouquet(x, y, r, COULEURS[c], t));
 
-      // Scène 1 (0–3,8 s) : le calendrier du lundi 4 janvier tombe, « Bonne année la team ! »
-      tl.fromTo("#calendrier", { autoAlpha: 0, y: -140, rotation: -8 }, { autoAlpha: 1, y: 0, rotation: 0, duration: 0.7, ease: "back.out(1.6)" }, 0.2);
-      tl.fromTo(".cal-jour", { scale: 0.4, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.45, ease: "back.out(2.5)" }, 0.7);
-      tl.fromTo(".cal-nom", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.95);
-      tl.fromTo("#s1 .mot", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, 1.0);
-      tl.fromTo("#s1 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 1.7);
-      tl.to("#s1", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 3.6);
+      const entre = (sel, t) => tl.fromTo(sel, { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, t);
+      const sort = (sel, t) => tl.to(sel, { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, t);
 
-      // Scène 2 (3,8–7,8 s) : « Bonne reprise à tous ! »
-      tl.fromTo("#s2 .mot", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, 3.95);
-      tl.fromTo("#s2 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 4.5);
-      tl.to("#s2", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, 7.6);
+      // Scène 1 (0–3,6 s) : « 2027 » chiffre par chiffre, « Bonne année la team ! »
+      tl.fromTo(".chiffre", { autoAlpha: 0, y: 80, scale: 0.7 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(2)", stagger: 0.12 }, 0.2);
+      tl.to(".chiffre:last-child", { color: "#ffff1a", duration: 0.3 }, 0.9);
+      entre("#s1 .mot", 1.0);
+      entre("#s1 .sous-titre", 1.7);
+      sort("#s1", 3.4);
 
-      // Scène 3 (7,8–12 s) : « C'est parti pour 2027 ! », le calendrier sautille
-      tl.fromTo("#s3 .titre", { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.55, ease: "back.out(1.8)" }, 7.95);
-      tl.fromTo("#s3 .sous-titre", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 8.4);
-      tl.to("#calendrier", { y: -24, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1 }, 4.0);
-      tl.to("#calendrier", { y: -24, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1 }, 8.0);
-      tl.to("#calendrier", { y: -16, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1 }, 8.6);
+      // Scène 2 (3,6–6,9 s) : « Bonne reprise à tous ! »
+      entre("#s2 .mot", 3.75);
+      entre("#s2 .sous-titre", 4.3);
+      sort("#s2", 6.7);
+
+      // Scène 3 (6,9–10,4 s) : « 2027 arrive avec de grosses surprises… », l'année grossit
+      entre("#s3 .mot", 7.05);
+      entre("#s3 .sous-titre", 7.6);
+      tl.to("#annee", { scale: 1.12, duration: 0.35, ease: "back.out(2)", yoyo: true, repeat: 1 }, 7.1);
+      tl.to(".chiffre", { y: -18, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1, stagger: 0.07 }, 8.2);
+      sort("#s3", 10.2);
+
+      // Scène 4 (10,4–15 s) : le teasing, « Au programme : CarPlay, Mirroring et plein d'autres… »
+      entre("#s4 .titre", 10.5);
+      tl.fromTo(".puce", { autoAlpha: 0, scale: 0.5 }, { autoAlpha: 1, scale: 1, duration: 0.45, ease: "back.out(2.4)", stagger: 0.35 }, 11.0);
+      entre("#s4 .encore", 11.9);
+      tl.to(".puce", { scale: 1.06, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1, stagger: 0.2 }, 12.7);
+      tl.to("#annee", { scale: 1.05, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 1 }, 12.6);
 
       // Guirlande en haut : le fil se tend, les ampoules s'allument puis clignotent
       tl.fromTo("#fil", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power1.out" }, 0);
       tl.fromTo(".ampoule-g", { scale: 0, transformOrigin: "50% 0%" }, { scale: 1, duration: 0.3, ease: "back.out(3)", stagger: 0.04 }, 0.4);
-      tl.to(".ampoule.r", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 17 }, 1.5);
-      tl.to(".ampoule.j, .ampoule.b", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 17 }, 2.0);
+      tl.to(".ampoule.r", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 23 }, 1.5);
+      tl.to(".ampoule.j, .ampoule.b", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 23 }, 2.0);
 
       tl.set({}, {}, DUREE);
 
