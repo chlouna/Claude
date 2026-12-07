@@ -9,7 +9,7 @@ const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODUL
 const ici = path.dirname(fileURLToPath(import.meta.url));
 const tmp = process.env.IMAGES || path.join(ici, ".images");
 rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
-const duree = 21, ips = 30;
+const duree = 23, ips = 30;
 const nav = await chromium.launch();
 const page = await nav.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
 await page.goto("file://" + path.join(ici, "simulation.html"));

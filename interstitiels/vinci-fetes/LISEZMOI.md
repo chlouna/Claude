@@ -7,7 +7,7 @@
 
 ## Parcours écran par écran (demande de Lola, 07/12)
 
-3 écrans, comme dans le vrai formulaire : l'interstitiel, la page du quiz (les 3 questions sur une seule page, capture en hauteur) et l'écran de fin (activation le 1er janvier). Fichiers : `funnel/detail/` (un PNG par écran, `planche-parcours.png`, `Truckfly-VINCI-parcours-ecran-par-ecran.pdf`). Régénérer : `node interstitiels/vinci-fetes/funnel/ecrans-detail.mjs`.
+3 écrans, comme dans le vrai formulaire : l'interstitiel, la page du quiz (les 3 questions sur une seule page, capture en hauteur) et l'écran de fin (activation le 1er janvier). La page du quiz reprend le rendu en ligne (réponses en petits boutons, champ téléphone, bouton avec flèche). Vidéo de simulation (23 s) : `funnel/Truckfly-VINCI-simulation-parcours.mp4`, régénérer avec `python3 interstitiels/vinci-fetes/funnel/assembler-simulation.py` puis `node interstitiels/vinci-fetes/funnel/video.mjs`. Fichiers : `funnel/detail/` (un PNG par écran, `planche-parcours.png`, `Truckfly-VINCI-parcours-ecran-par-ecran.pdf`). Régénérer : `node interstitiels/vinci-fetes/funnel/ecrans-detail.mjs`.
 
 ## Version finale (retours VINCI du 01/12)
 

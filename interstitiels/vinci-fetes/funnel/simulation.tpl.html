@@ -32,55 +32,59 @@ body { margin: 0; padding: 0; width: 1920px; height: 1080px; overflow: hidden; b
 <div class="logos"><img src="../assets/truckfly-blanc-rogne.png" /><span>×</span><img src="../assets/vinci-autoroutes-blanc.png" /></div>
 <div class="legendes">
   <div class="leg" id="l1"><span class="n">1</span><h2>L'interstitiel s'affiche dans l'app</h2><p>À l'ouverture de Michelin Truckfly, pendant la période des fêtes.</p></div>
-  <div class="leg" id="l2"><span class="n">2</span><h2>Le quiz s'ouvre</h2><p>3 questions sur le corridor de sécurité, environ 1 minute.</p></div>
-  <div class="leg" id="l3"><span class="n">3</span><h2>Aucune saisie</h2><p>Le compte est reconnu automatiquement : une case à cocher et on valide.</p></div>
-  <div class="leg" id="l4"><span class="n">4</span><h2>Participation confirmée</h2><p>Les 1000 premiers profitent de 2 mois de GPS offerts, avec un rappel des bons réflexes.</p></div>
+  <div class="leg" id="l2"><span class="n">2</span><h2>Le quiz s'ouvre</h2><p>3 questions sur le corridor de sécurité, sur une seule page, environ 1 minute.</p></div>
+  <div class="leg" id="l3"><span class="n">3</span><h2>On valide</h2><p>Une case à cocher, le numéro de téléphone, et la participation est envoyée.</p></div>
+  <div class="leg" id="l4"><span class="n">4</span><h2>Participation confirmée</h2><p>Les 1 000 premiers profitent de 2 mois de GPS dès le 1er janvier, avec un rappel des bons réflexes.</p></div>
 </div>
 <div class="tel"><div class="ecran-tel" id="ecran">
   <div class="couche" style="background: radial-gradient(120% 80% at 50% 20%, #2a3a8f, #0b1150);"></div>
-  <div class="couche" id="inter"><img src="ecran-1-interstitiel.png" /></div>
-  <div class="couche" id="quiz"><div class="nav">🔒 <b>tally.so</b></div><div id="defile"><div class="page">__CONTENU__</div></div></div>
-  <div class="couche" id="conf"><img src="ecran-4-confirmation.png" /></div>
+  <div class="couche" id="inter"><img src="detail/ecran-1-interstitiel.png" /></div>
+  <div class="couche tally" id="quiz"><div class="nav">🔒 <b>tally.so</b></div><div id="defile"><div class="page">__CONTENU__</div></div></div>
+  <div class="couche" id="conf"><img src="detail/ecran-3-confirmation.png" /></div>
   <div class="doigt" id="doigt"></div>
 </div></div>
 <div class="fin" id="fin"><div class="logos"><img src="../assets/truckfly-blanc-rogne.png" /><span>×</span><img src="../assets/vinci-autoroutes-blanc.png" /></div>
-<h1>Pour les fêtes,<br /><b>2 mois de GPS offerts</b><br />aux 1000 premiers</h1><p>Pour leur sécurité et la tienne, protège les équipes de patrouille.</p></div>
+<h1>Pour les fêtes,<br /><b>2 mois de GPS offerts</b><br />aux 1 000 premiers</h1><p>Pour leur sécurité et la tienne, protège les équipes de patrouille.</p></div>
 <script>
 const $ = (id) => document.getElementById(id);
 const opts = [...document.querySelectorAll('.opt[data-ok]')];
 const qs = [...document.querySelectorAll('#defile .q')];
 const caseI = document.querySelector('#case i');
 const valider = $('valider');
+const tel = $('tel'), saisie = tel.querySelector('.saisie');
+const NUM = '06 12 34 56 78';
 const defile = $('defile');
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const ease = (x) => { x = clamp(x, 0, 1); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
 const prog = (t, a, b) => ease((t - a) / (b - a));
 let S, P;
-function haut(el) { let y = 0; while (el && el !== defile) { y += el.offsetTop; el = el.offsetParent; } return y; }
-function pos(el) { // centre de l'élément dans le contenu défilant (sans défilement)
+function pos(el) { // centre de l'élément dans le contenu défilant (sans défilement), en px de l'écran
   const r = el.getBoundingClientRect(), d = defile.getBoundingClientRect();
   const z = 1.12; return [(r.left - d.left + r.width / 2) / z, (r.top - d.top + r.height / 2) / z]; }
 function init() {
   defile.style.transform = 'none';
   const max = Math.max(0, defile.scrollHeight - (844 - 57));
-  const sp = (el) => clamp(pos(el)[1] - 120, 0, max);
+  const sp = (el) => clamp(pos(el)[1] - 110, 0, max);
   S = { q2: sp(qs[1]), q3: sp(qs[2]), bas: max };
-  P = { o1: pos(opts[0]), o2: pos(opts[1]), o3: pos(opts[2]), c: pos(caseI), v: pos(valider) };
+  P = { o1: pos(opts[0]), o2: pos(opts[1]), o3: pos(opts[2]), c: pos(caseI), tel: pos(tel), v: pos(valider) };
 }
+// temps des appuis : CTA, Q1, Q2, Q3, consentement, téléphone, valider
+const T = { cta: 3.6, q1: 5.6, q2: 7.9, q3: 10.0, c: 11.8, tel: 12.6, v: 14.4 };
 function rendu(t) {
   $('inter').style.transform = `translateY(${(1 - prog(t, .3, 1.1)) * 900}px)`;
   $('quiz').style.transform = `translateX(${(1 - prog(t, 4.0, 4.6)) * 420}px)`;
-  $('conf').style.transform = `translateX(${(1 - prog(t, 13.4, 14.0)) * 420}px)`;
-  let sc = S.q2 * prog(t, 6.3, 7.1) + (S.q3 - S.q2) * prog(t, 8.6, 9.5) + (S.bas - S.q3) * prog(t, 11.6, 12.2);
+  $('conf').style.transform = `translateX(${(1 - prog(t, 14.9, 15.5)) * 420}px)`;
+  const sc = S.q2 * prog(t, 6.4, 7.2) + (S.q3 - S.q2) * prog(t, 8.6, 9.4) + (S.bas - S.q3) * prog(t, 10.6, 11.3);
   defile.style.transform = `translateY(${-sc}px)`;
-  const taps = [3.6, 5.6, 7.8, 10.4, 11.4, 12.8];
-  opts.forEach((o, i) => o.classList.toggle('ok', t >= taps[i + 1]));
-  caseI.classList.toggle('vide', t < taps[4]);
-  valider.style.transform = (t >= 12.8 && t < 13.1) ? 'scale(.96)' : 'none';
-  // trajet du doigt, en coordonnées de l'écran du téléphone
+  [T.q1, T.q2, T.q3].forEach((k, i) => opts[i].classList.toggle('ok', t >= k));
+  caseI.classList.toggle('vide', t < T.c);
+  const n = Math.round(clamp((t - 12.9) / 1.0, 0, 1) * NUM.length);
+  saisie.textContent = NUM.slice(0, n);
+  tel.style.borderColor = (t >= T.tel && t < T.v) ? '#061866' : '';
+  valider.style.transform = (t >= T.v && t < T.v + .3) ? 'scale(.96)' : 'none';
   const enEcran = (p) => [p[0], p[1] + 57 - sc];
-  const pts = [[2.4, [200, 940]], [3.4, [195, 770]], [4.9, [320, 900]], [5.5, enEcran(P.o1)], [7.7, enEcran(P.o2)],
-               [10.3, enEcran(P.o3)], [11.3, enEcran(P.c)], [12.7, enEcran(P.v)]];
+  const pts = [[2.4, [200, 940]], [3.4, [195, 770]], [4.9, [320, 900]], [5.5, enEcran(P.o1)], [7.8, enEcran(P.o2)],
+               [9.9, enEcran(P.o3)], [11.7, enEcran(P.c)], [12.5, enEcran(P.tel)], [14.3, enEcran(P.v)]];
   let x = pts[0][1][0], y = pts[0][1][1];
   for (let i = 1; i < pts.length; i++) {
     const [t1, p1] = pts[i], [t0, p0] = pts[i - 1];
@@ -90,12 +94,12 @@ function rendu(t) {
   }
   const d = $('doigt');
   d.style.left = x + 'px'; d.style.top = y + 'px';
-  d.style.opacity = (t > 2.4 && t < 13.2) ? Math.min(1, (t - 2.4) / .3) : 0;
-  d.style.transform = taps.some(k => t >= k && t < k + .22) ? 'scale(.75)' : 'scale(1)';
-  for (const [id, a, b] of [['l1', 0.2, 4.0], ['l2', 4.0, 9.0], ['l3', 9.0, 13.4], ['l4', 13.4, 18.5]]) {
+  d.style.opacity = (t > 2.4 && t < 14.8) ? Math.min(1, (t - 2.4) / .3) : 0;
+  d.style.transform = Object.values(T).some(k => t >= k && t < k + .22) ? 'scale(.75)' : 'scale(1)';
+  for (const [id, a, b] of [['l1', 0.2, 4.0], ['l2', 4.0, 10.0], ['l3', 10.0, 15.0], ['l4', 15.0, 20.0]]) {
     const e = $(id); e.style.opacity = Math.min(prog(t, a, a + .5), 1 - prog(t, b - .3, b));
     e.style.transform = `translateY(${(1 - prog(t, a, a + .5)) * 20}px)`; }
-  $('fin').style.opacity = prog(t, 18.3, 19.0);
+  $('fin').style.opacity = prog(t, 19.8, 20.5);
 }
 window.rendu = rendu; window.init = init;
 </script></body></html>

@@ -22,33 +22,48 @@ body { background: #fff; padding: 30px; }
 .fin-reel .intro-fin { font-size: 16px; font-weight: 700; line-height: 1.5; color: #061866; margin-bottom: 22px; }
 .fin-reel .bloc-fin { font-size: 15.5px; line-height: 1.65; color: #061866; margin-bottom: 20px; }
 .fin-reel .rouge { color: #e20025; }
+
+/* Page du quiz, fidèle au formulaire Tally en ligne */
+.tally { background: #fff; color: #061866; }
+.leger .tally .nav, .tally .nav { border-bottom: 1px solid #e1e4ec; }
+.tally .page { padding: 26px 22px 0; }
+.tally .t-titre { font-family: "Inter", sans-serif; font-weight: 800; font-size: 29px; line-height: 1.2; margin: 0; }
+.tally .t-titre::after { content: ""; display: block; width: 48px; height: 4px; border-radius: 2px; background: #e20025; margin-top: 12px; }
+.tally .t-intro { font-size: 15px; line-height: 1.5; margin: 44px 0 0; }
+.tally .q { font-size: 16.5px; font-weight: 600; line-height: 1.35; margin: 22px 0 10px; }
+.tally .etoile { display: inline-flex; width: 17px; height: 17px; border-radius: 50%; background: #e6e9f0; color: #061866; font-size: 11px; align-items: center; justify-content: center; vertical-align: 2px; }
+.tally .opt { display: flex; width: max-content; max-width: 100%; gap: 10px; align-items: center; border: 1.5px solid #c9d1e0; border-radius: 10px; padding: 9px 13px; font-size: 15px; margin-bottom: 9px; background: #fff; font-weight: 400; }
+.tally .opt .l { width: 19px; height: 19px; border-radius: 4px; background: #061866; border: 0; color: #fff; font-size: 11px; font-weight: 800; }
+.tally .opt.ok { border-color: #061866; box-shadow: 0 0 0 1px #061866; background: #f1f5fd; }
+.tally .t-info { background: #eef2f9; border-left: 4px solid #e20025; border-radius: 10px; padding: 13px 15px; font-size: 14.5px; line-height: 1.5; margin: 14px 0 6px; }
+.tally .case { display: flex; gap: 11px; align-items: flex-start; font-size: 15px; line-height: 1.45; margin-top: 22px; }
+.tally .case i { width: 21px; height: 21px; flex: none; border-radius: 5px; background: #061866; color: #fff; font-style: normal; font-size: 13px; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+.tally .mention { font-size: 14px; font-style: italic; margin: 16px 0 0; color: #061866; }
+.tally .t-champ { width: 230px; height: 44px; border: 1.5px solid #c9d1e0; border-radius: 10px; display: flex; align-items: center; padding: 0 13px; font-size: 15px; }
+.tally .bouton { margin-top: 24px; height: 54px; border-radius: 14px; background: #ffff1a; font-size: 16.5px; font-weight: 700; color: #061866; }
 </style></head><body class="leger">
 <div class="grille">
 
 <div><section class="ecran" data-nom="1-interstitiel"><img src="../png/vfin-finale-corridor.png" alt="" /></section>
 <p class="legende">1 · L'interstitiel<span>dans l'app Michelin Truckfly</span></p></div>
 
-<div><section class="ecran leger reel long" data-nom="2-quiz">
+<div><section class="ecran tally long" data-nom="2-quiz">
   <div class="nav">🔒 <b>tally.so</b></div>
   <div class="page">
-    <p class="titre-form">Quiz sécurité · 2 mois de GPS offerts</p>
-    <p class="txt">3 questions, 1 minute : <b>les 1&nbsp;000 premiers gagnent 2 mois de GPS.</b></p>
-    <p class="q">1. Un véhicule d'intervention est arrêté sur la bande d'arrêt d'urgence. Que fais-tu ? <span class="req">*</span></p>
-    <div class="opt"><span class="l">A</span>Je garde ma voie</div>
-    <div class="opt ok"><span class="l">B</span>Je ralentis et je change de voie</div>
-    <div class="opt"><span class="l">C</span>Je klaxonne</div>
-    <p class="txt astuce">💡 <b>Le saviez-vous ?</b> 67 % des conducteurs n'appliquent pas toujours le corridor de sécurité.</p>
-    <p class="q">2. Que risques-tu si tu ne respectes pas le corridor de sécurité ? <span class="req">*</span></p>
-    <div class="opt"><span class="l">A</span>Rien</div>
-    <div class="opt ok"><span class="l">B</span>Une amende de 135 €</div>
-    <div class="opt"><span class="l">C</span>Un simple avertissement</div>
-    <p class="q">3. Ton camion tombe en panne sur l'autoroute. Le bon réflexe ? <span class="req">*</span></p>
-    <div class="opt"><span class="l">A</span>Je reste dans ma cabine</div>
-    <div class="opt ok"><span class="l">B</span>Gilet enfilé, je passe derrière la glissière</div>
-    <div class="opt"><span class="l">C</span>Je pose mon triangle</div>
-    <div class="case" style="margin-top: 22px;"><i>✓</i>J'accepte que Michelin Truckfly active mon offre sur mon compte.</div>
+    <h1 class="t-titre">Quiz sécurité · 2 mois de GPS offerts</h1>
+    <p class="t-intro">3 questions, 1 minute : <b>les 1&nbsp;000 premiers gagnent 2 mois de GPS.</b></p>
+    <p class="q">1. Un véhicule d'intervention est arrêté sur la bande d'arrêt d'urgence. Que fais-tu ? <span class="etoile">*</span></p>
+    <div class="opt"><span class="l">A</span>Je garde ma voie</div><div class="opt ok"><span class="l">B</span>Je ralentis et je change de voie</div><div class="opt"><span class="l">C</span>Je klaxonne</div>
+    <div class="t-info">💡 <b>Le saviez-vous ?</b> 67 % des conducteurs n'appliquent pas toujours le corridor de sécurité.</div>
+    <p class="q">2. Que risques-tu si tu ne respectes pas le corridor de sécurité ? <span class="etoile">*</span></p>
+    <div class="opt"><span class="l">A</span>Rien</div><div class="opt ok"><span class="l">B</span>Une amende de 135 €</div><div class="opt"><span class="l">C</span>Un simple avertissement</div>
+    <p class="q">3. Ton camion tombe en panne sur l'autoroute. Le bon réflexe ? <span class="etoile">*</span></p>
+    <div class="opt"><span class="l">A</span>Je reste dans ma cabine</div><div class="opt ok"><span class="l">B</span>Gilet enfilé, je passe derrière la glissière</div><div class="opt"><span class="l">C</span>Je pose mon triangle</div>
+    <div class="case"><i>✓</i><span>J'accepte que Michelin Truckfly active mon offre sur mon compte. <span class="etoile">*</span></span></div>
     <p class="mention">1&nbsp;000 premiers participants · une participation par compte.</p>
-    <div class="bouton">Je valide ma participation</div>
+    <p class="q">Numéro de téléphone <span class="etoile">*</span></p>
+    <div class="t-champ" id="tel"><span class="saisie">06 12 34 56 78</span></div>
+    <div class="bouton">Je valide ma participation&nbsp;&nbsp;→</div>
   </div>
 </section>
 <p class="legende">2 · Le quiz<span>les 3 questions sur une seule page</span></p></div>
