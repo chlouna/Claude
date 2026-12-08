@@ -1,6 +1,6 @@
 # Storyboard : Bonne reprise la team, version premium (18 s)
 
-Message : bonne année et bonne reprise à l'équipe pour le retour du lundi 4 janvier 2027, teasing d'une nouveauté « grand écran dans le camion » (sans la nommer) réservée aux membres Premium.
+Message : bonne année et bonne reprise à l'équipe pour le retour du lundi 4 janvier 2027, teasing d'une nouveauté « grand écran dans le camion » (sans la nommer) en exclusivité pour les utilisateurs du GPS.
 Diffusion : story (9:16, 1080 × 1920).
 
 ## Style premium
@@ -8,7 +8,7 @@ Diffusion : story (9:16, 1080 × 1920).
 - Fond Michelin Blue en dégradé profond vers Space Blue, halo lumineux derrière « 2027 ».
 - Fine poussière lumineuse (blanche et jaune) qui monte lentement à la place de la neige. Plus de guirlande ni de feux d'artifice.
 - « 2027 » en Bib Light, le 7 en jaune, encadré par deux filets jaunes. Reflet lumineux qui passe sur les chiffres.
-- Animations lentes : fondu, léger flou qui se résorbe, aucun rebond. Jaune réservé au 7, aux filets, à « sur grand écran… » et au badge Premium.
+- Animations lentes : fondu, léger flou qui se résorbe, aucun rebond. Jaune réservé au 7, aux filets, à « sur grand écran… » et au badge GPS.
 
 ## Déroulé
 
@@ -18,4 +18,4 @@ Diffusion : story (9:16, 1080 × 1920).
 | 2 | 3,4 → 6,6 s | **Bonne reprise** / à tous ! | Fondu flou. |
 | 3 | 6,6 → 10 s | **2027 arrive** / avec de grosses surprises… | « 2027 » respire, nouveau reflet. |
 | 4 | 10 → 14 s | Ça va se passer / **sur grand écran…** / dans le camion ! | Un cadre d'écran fin se dessine, les lignes arrivent une par une. |
-| 5 | 14 → 18 s | Réservé aux membres / badge **Premium** | Le badge jaune apparaît avec une lueur, deux reflets le traversent. Reste jusqu'à la fin. |
+| 5 | 14 → 18 s | En exclusivité pour / les utilisateurs du / badge **GPS** | Le badge jaune apparaît avec une lueur, deux reflets le traversent. Reste jusqu'à la fin. |

@@ -163,7 +163,7 @@
         position: relative;
         display: inline-block;
         margin-top: 40px;
-        padding: 26px 76px 32px;
+        padding: 26px 110px 32px;
         border-radius: 999px;
         background: #ffff1a;
         color: #061866;
@@ -230,8 +230,8 @@
           </div>
         </div>
         <div id="s5" class="scene">
-          <div class="sous-titre">Réservé aux membres</div>
-          <div class="badge"><span>Premium</span><div class="reflet"></div></div>
+          <div class="sous-titre">En exclusivité pour<br />les utilisateurs du</div>
+          <div class="badge"><span>GPS</span><div class="reflet"></div></div>
         </div>
       </div>
     </div>
@@ -306,11 +306,11 @@
       entre("#s4 .l3", 11.6);
       sort("#s4", 13.8);
 
-      // Scène 5 (14–18 s) : « Réservé aux membres Premium », reflet sur le badge
+      // Scène 5 (14–18 s) : « En exclusivité pour les utilisateurs du GPS », reflet sur le badge
       entre("#s5 .sous-titre", 14.1);
       tl.fromTo(".badge", { autoAlpha: 0, scale: 0.85, filter: "blur(10px)" }, { autoAlpha: 1, scale: 1, filter: "blur(0px)", duration: 1, ease: doux }, 14.5);
-      tl.fromTo(".reflet", { x: -240 }, { x: 760, duration: 1.1, ease: "power2.inOut" }, 15.3);
-      tl.fromTo(".reflet", { x: -240 }, { x: 760, duration: 1.1, ease: "power2.inOut", immediateRender: false }, 16.6);
+      tl.fromTo(".reflet", { x: -240 }, { x: 640, duration: 1.1, ease: "power2.inOut" }, 15.3);
+      tl.fromTo(".reflet", { x: -240 }, { x: 640, duration: 1.1, ease: "power2.inOut", immediateRender: false }, 16.6);
       reflet2027(15.0);
 
       tl.set({}, {}, DUREE);
