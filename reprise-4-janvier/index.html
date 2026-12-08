@@ -25,7 +25,7 @@
         width: 1080px;
         height: 1920px;
         overflow: hidden;
-        background: #061866;
+        background: #000e38;
       }
       #root {
         position: relative;
@@ -40,120 +40,66 @@
         inset: 0;
       }
       #fond {
-        background: radial-gradient(circle at 50% 38%, #0b2385 0%, #061866 55%, #000e38 100%);
+        background: radial-gradient(ellipse 90% 60% at 50% 42%, #0d2590 0%, #061866 45%, #000e38 100%);
       }
-      .flocon {
+      #halo {
+        position: absolute;
+        left: 50%;
+        top: 810px;
+        width: 1100px;
+        height: 700px;
+        margin: -350px 0 0 -550px;
+        background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0) 65%);
+      }
+      .grain {
         position: absolute;
         top: 0;
         border-radius: 50%;
-        background: #ffffff;
       }
-      #feux {
-        position: absolute;
-        inset: 0;
-        width: 1080px;
-        height: 1920px;
-        overflow: visible;
-      }
-      .rayon {
-        fill: none;
-        stroke-width: 9;
-        stroke-linecap: round;
-      }
+
+      /* 2027 */
       #annee {
         position: absolute;
         left: 0;
         right: 0;
-        top: 630px;
+        top: 650px;
         text-align: center;
-        font-weight: 700;
-        font-size: 330px;
+        font-weight: 300;
+        font-size: 300px;
         line-height: 1;
-        letter-spacing: -0.02em;
+        letter-spacing: 0.04em;
       }
       .chiffre {
         display: inline-block;
       }
-      #guirlande {
+      .brille {
+        background-image: linear-gradient(100deg, #ffffff 42%, #fff7b0 50%, #ffffff 58%);
+        background-size: 320% 100%;
+        background-position: 100% 0;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .brille.jaune {
+        background-image: linear-gradient(100deg, #ffff1a 42%, #ffffff 50%, #ffff1a 58%);
+      }
+      .filet {
         position: absolute;
-        left: 0;
-        top: 120px;
-        width: 1080px;
-        height: 360px;
-        overflow: visible;
+        left: 50%;
+        width: 160px;
+        height: 4px;
+        margin-left: -80px;
+        background: #ffff1a;
+        border-radius: 2px;
       }
-      #fil {
-        fill: none;
-        stroke: #2e8b3e;
-        stroke-width: 9;
-        stroke-linecap: round;
+      #filet-haut {
+        top: 570px;
       }
-      .ampoule {
-        stroke: none;
+      #filet-bas {
+        top: 1000px;
       }
-      .ampoule.r { fill: #e30613; }
-      .ampoule.j { fill: #ffff1a; }
-      .ampoule.b { fill: #ffffff; }
-      .scene .titre {
-        font-size: 122px;
-      }
-      .ecran {
-        position: relative;
-        width: 900px;
-        height: 420px;
-        margin: 0 auto;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        gap: 18px;
-      }
-      .cadre {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        overflow: visible;
-      }
-      .cadre rect {
-        fill: rgba(255, 255, 255, 0.06);
-        stroke: #ffffff;
-        stroke-width: 8;
-      }
-      .l-fine {
-        font-weight: 300;
-        font-size: 84px;
-        line-height: 1.05;
-      }
-      .l-forte {
-        font-weight: 700;
-        font-size: 86px;
-        line-height: 1.05;
-        color: #ffff1a;
-      }
-      .puces {
-        display: flex;
-        justify-content: center;
-        gap: 36px;
-        margin-top: 44px;
-      }
-      .puce {
-        display: inline-block;
-        font-weight: 700;
-        font-size: 80px;
-        line-height: 1;
-        padding: 26px 44px 30px;
-        border: 6px solid #ffffff;
-        border-radius: 999px;
-      }
-      .encore {
-        margin-top: 44px;
-        font-weight: 300;
-        font-size: 84px;
-        color: #ffff1a;
-      }
-      .sous-titre.petit {
-        font-size: 80px;
-      }
+
+      /* Textes */
       .scene {
         position: absolute;
         left: 60px;
@@ -163,19 +109,79 @@
       }
       .titre {
         font-weight: 700;
-        font-size: 140px;
+        font-size: 112px;
         line-height: 1.05;
-        letter-spacing: -0.01em;
-      }
-      .mot {
-        display: inline-block;
+        letter-spacing: 0.01em;
       }
       .sous-titre {
         margin-top: 26px;
         font-weight: 300;
-        font-size: 120px;
-        line-height: 1.1;
+        font-size: 84px;
+        line-height: 1.15;
+        letter-spacing: 0.02em;
+        color: rgba(255, 255, 255, 0.88);
+      }
+
+      /* Écran du teasing */
+      .ecran {
+        position: relative;
+        width: 900px;
+        height: 400px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 16px;
+      }
+      .cadre {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+      }
+      .cadre rect {
+        fill: rgba(255, 255, 255, 0.05);
+        stroke: rgba(255, 255, 255, 0.9);
+        stroke-width: 3;
+      }
+      .l-fine {
+        font-weight: 300;
+        font-size: 80px;
+        line-height: 1.05;
+        letter-spacing: 0.02em;
+      }
+      .l-forte {
+        font-weight: 700;
+        font-size: 86px;
+        line-height: 1.05;
         color: #ffff1a;
+      }
+
+      /* Badge Premium */
+      .badge {
+        position: relative;
+        display: inline-block;
+        margin-top: 40px;
+        padding: 26px 76px 32px;
+        border-radius: 999px;
+        background: #ffff1a;
+        color: #061866;
+        font-weight: 700;
+        font-size: 116px;
+        line-height: 1;
+        letter-spacing: 0.02em;
+        overflow: hidden;
+        box-shadow: 0 0 80px rgba(255, 255, 26, 0.35);
+      }
+      .reflet {
+        position: absolute;
+        top: -20%;
+        left: 0;
+        width: 160px;
+        height: 140%;
+        background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.75) 50%, rgba(255, 255, 255, 0) 100%);
+        transform: translateX(-240px) skewX(-18deg);
       }
     </style>
   </head>
@@ -184,169 +190,130 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="15"
+      data-duration="18"
       data-width="1080"
       data-height="1920"
     >
-      <div id="fond" class="plein clip" data-start="0" data-duration="15" data-track-index="0"></div>
-
-      <div id="neige" class="plein clip" data-start="0" data-duration="15" data-track-index="1"></div>
-
-      <div id="decor" class="plein clip" data-start="0" data-duration="15" data-track-index="2">
-        <svg id="guirlande" viewBox="0 0 1080 360">
-          <path id="fil" pathLength="1" d="M-20 60 Q170.0 360 360 60 Q540.0 360 720 60 Q910.0 360 1100 60" />
-          <g transform="translate(43 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(107 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(170 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(233 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(297 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(420 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(480 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(540 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(600 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(660 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(783 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(847 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule b" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(910 216)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(973 200)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule j" cx="0" cy="22" rx="15" ry="21" /></g></g>
-          <g transform="translate(1037 150)"><g class="ampoule-g"><rect x="-8" y="-6" width="16" height="12" rx="3" fill="#cfd3e0" /><ellipse class="ampoule r" cx="0" cy="22" rx="15" ry="21" /></g></g>
-        </svg>
-        <svg id="feux" viewBox="0 0 1080 1920"></svg>
-        <div id="annee"><span class="chiffre">2</span><span class="chiffre">0</span><span class="chiffre">2</span><span class="chiffre">7</span></div>
+      <div id="fond" class="plein clip" data-start="0" data-duration="18" data-track-index="0">
+        <div id="halo"></div>
       </div>
 
-      <div id="textes" class="plein clip" data-start="0" data-duration="15" data-track-index="3">
+      <div id="poussiere" class="plein clip" data-start="0" data-duration="18" data-track-index="1"></div>
+
+      <div id="decor" class="plein clip" data-start="0" data-duration="18" data-track-index="2">
+        <div id="filet-haut" class="filet"></div>
+        <div id="annee">
+          <span class="chiffre brille">2</span><span class="chiffre brille">0</span><span class="chiffre brille">2</span><span class="chiffre brille jaune">7</span>
+        </div>
+        <div id="filet-bas" class="filet"></div>
+      </div>
+
+      <div id="textes" class="plein clip" data-start="0" data-duration="18" data-track-index="3">
         <div id="s1" class="scene">
-          <div class="titre"><span class="mot">Bonne</span> <span class="mot">année</span></div>
+          <div class="titre">Bonne année</div>
           <div class="sous-titre">la team !</div>
         </div>
         <div id="s2" class="scene">
-          <div class="titre"><span class="mot">Bonne</span> <span class="mot">reprise</span></div>
+          <div class="titre">Bonne reprise</div>
           <div class="sous-titre">à tous !</div>
         </div>
         <div id="s3" class="scene">
-          <div class="titre"><span class="mot">2027</span> <span class="mot">arrive</span></div>
-          <div class="sous-titre petit">avec de grosses surprises…</div>
+          <div class="titre">2027 arrive</div>
+          <div class="sous-titre">avec de grosses surprises…</div>
         </div>
         <div id="s4" class="scene">
           <div class="ecran">
-            <svg class="cadre" viewBox="0 0 900 420" preserveAspectRatio="none"><rect x="5" y="5" width="890" height="410" rx="44" pathLength="1" /></svg>
-            <div class="l-fine">Ça va se passer</div>
+            <svg class="cadre" viewBox="0 0 900 400" preserveAspectRatio="none"><rect x="2" y="2" width="896" height="396" rx="40" pathLength="1" /></svg>
+            <div class="l-fine l1">Ça va se passer</div>
             <div class="l-forte">sur grand écran…</div>
-            <div class="l-fine">dans le camion !</div>
+            <div class="l-fine l3">dans le camion !</div>
           </div>
+        </div>
+        <div id="s5" class="scene">
+          <div class="sous-titre">Réservé aux membres</div>
+          <div class="badge"><span>Premium</span><div class="reflet"></div></div>
         </div>
       </div>
     </div>
 
     <script>
       window.__timelines = window.__timelines || {};
-      const DUREE = 15;
+      const DUREE = 18;
       const tl = gsap.timeline({ paused: true });
 
-      // Neige : positions tirées d'une graine fixe, chute en boucle par modulo (sûr au seek).
-      let graine = 12;
+      // Poussière lumineuse : fins grains qui montent lentement et scintillent (graine fixe, sûr au seek).
+      let graine = 7;
       const alea = () => ((graine = (graine * 16807) % 2147483647) / 2147483647);
-      const neige = document.getElementById("neige");
-      for (let i = 0; i < 46; i++) {
-        const f = document.createElement("div");
-        f.className = "flocon";
-        const taille = 6 + alea() * 12;
-        f.style.width = f.style.height = taille + "px";
-        f.style.left = alea() * 1080 + "px";
-        f.style.opacity = (0.3 + alea() * 0.5).toFixed(2);
-        neige.appendChild(f);
+      const poussiere = document.getElementById("poussiere");
+      for (let i = 0; i < 38; i++) {
+        const g = document.createElement("div");
+        g.className = "grain";
+        const taille = 3 + alea() * 6;
+        g.style.width = g.style.height = taille + "px";
+        g.style.left = alea() * 1080 + "px";
+        g.style.background = alea() < 0.3 ? "#ffff1a" : "#ffffff";
+        g.style.boxShadow = "0 0 " + taille * 2 + "px rgba(255,255,255,0.6)";
+        poussiere.appendChild(g);
         const depart = alea() * 2000;
-        const vitesse = 70 + taille * 9; // px par seconde : les gros flocons tombent plus vite
+        const vitesse = 25 + alea() * 35;
         tl.fromTo(
-          f,
+          g,
           { y: depart },
           {
-            y: depart + vitesse * DUREE,
+            y: depart - vitesse * DUREE,
             duration: DUREE,
             ease: "none",
-            modifiers: { y: (v) => ((parseFloat(v) % 2000) - 40) + "px" },
+            modifiers: { y: (v) => ((((parseFloat(v) % 2000) + 2000) % 2000) - 40) + "px" },
           },
           0
         );
-        tl.fromTo(
-          f,
-          { x: -12 },
-          { x: 12, duration: 1.6 + alea() * 1.2, ease: "sine.inOut", yoyo: true, repeat: 12 },
-          0
-        );
+        const base = 0.25 + alea() * 0.35;
+        tl.fromTo(g, { opacity: base }, { opacity: base + 0.4, duration: 1.2 + alea() * 1.4, ease: "sine.inOut", yoyo: true, repeat: 9 }, alea() * 1.5);
       }
 
-      // Feux d'artifice : rayons qui partent du centre, puis s'éteignent (positions fixes).
-      const NS = "http://www.w3.org/2000/svg";
-      const feux = document.getElementById("feux");
-      const COULEURS = ["#e30613", "#ffff1a", "#ffffff"];
-      function bouquet(cx, cy, rayon, couleur, t) {
-        const g = document.createElementNS(NS, "g");
-        feux.appendChild(g);
-        for (let i = 0; i < 12; i++) {
-          const a = (i / 12) * Math.PI * 2 + 0.13;
-          const l = document.createElementNS(NS, "path");
-          const r0 = rayon * 0.22;
-          l.setAttribute("d", `M${cx + Math.cos(a) * r0} ${cy + Math.sin(a) * r0} L${cx + Math.cos(a) * rayon} ${cy + Math.sin(a) * rayon}`);
-          l.setAttribute("pathLength", "1");
-          l.setAttribute("class", "rayon");
-          l.setAttribute("stroke", i % 2 ? couleur : "#ffffff");
-          g.appendChild(l);
-        }
-        const rayons = g.querySelectorAll("path");
-        tl.set(g, { autoAlpha: 1 }, t);
-        tl.fromTo(rayons, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power3.out", immediateRender: true }, t);
-        tl.to(g, { autoAlpha: 0, duration: 0.6, ease: "power1.in" }, t + 0.55);
-      }
-      const tirs = [
-        [220, 540, 110, 0, 0.5], [860, 540, 110, 1, 1.0], [540, 1150, 0, 2, 99],
-        [210, 540, 110, 1, 2.2], [870, 540, 110, 0, 2.9], [230, 540, 110, 0, 4.3],
-        [850, 540, 110, 1, 5.0], [220, 540, 110, 1, 6.2], [860, 540, 110, 0, 6.9],
-        [230, 540, 110, 0, 8.1], [850, 540, 110, 1, 8.7],
-        [220, 540, 110, 1, 9.7], [860, 540, 110, 0, 10.4],
-        [230, 540, 110, 0, 11.3], [850, 540, 110, 1, 12.0], [220, 540, 110, 1, 13.0],
-      ];
-      tirs.filter((x) => x[2] > 0).forEach(([x, y, r, c, t]) => bouquet(x, y, r, COULEURS[c], t));
+      const doux = "expo.out";
+      const entre = (sel, t, d = 0.9) => tl.fromTo(sel, { autoAlpha: 0, y: 36, filter: "blur(8px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: d, ease: doux }, t);
+      const sort = (sel, t) => tl.to(sel, { autoAlpha: 0, y: -30, filter: "blur(6px)", duration: 0.5, ease: "power2.in" }, t);
+      const reflet2027 = (t) => tl.fromTo(".brille", { backgroundPosition: "100% 0" }, { backgroundPosition: "0% 0", duration: 1.4, ease: "power2.inOut", stagger: 0.08 }, t);
 
-      const entre = (sel, t) => tl.fromTo(sel, { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.18 }, t);
-      const sort = (sel, t) => tl.to(sel, { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, t);
+      // Ouverture : halo, filets jaunes qui s'étirent, « 2027 » qui se révèle
+      tl.fromTo("#halo", { autoAlpha: 0, scale: 0.8 }, { autoAlpha: 1, scale: 1, duration: 2, ease: "power2.out" }, 0);
+      tl.fromTo(".filet", { scaleX: 0 }, { scaleX: 1, duration: 1, ease: doux, stagger: 0.1 }, 0.3);
+      tl.fromTo(".chiffre", { autoAlpha: 0, y: 40, filter: "blur(14px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: 1.1, ease: doux, stagger: 0.12 }, 0.2);
+      reflet2027(1.3);
 
-      // Scène 1 (0–3,6 s) : « 2027 » chiffre par chiffre, « Bonne année la team ! »
-      tl.fromTo(".chiffre", { autoAlpha: 0, y: 80, scale: 0.7 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(2)", stagger: 0.12 }, 0.2);
-      tl.to(".chiffre:last-child", { color: "#ffff1a", duration: 0.3 }, 0.9);
-      entre("#s1 .mot", 1.0);
-      entre("#s1 .sous-titre", 1.7);
-      sort("#s1", 3.4);
+      // Scène 1 (0–3,4 s) : « Bonne année la team ! »
+      entre("#s1 .titre", 1.0);
+      entre("#s1 .sous-titre", 1.5);
+      sort("#s1", 3.2);
 
-      // Scène 2 (3,6–6,9 s) : « Bonne reprise à tous ! »
-      entre("#s2 .mot", 3.75);
-      entre("#s2 .sous-titre", 4.3);
-      sort("#s2", 6.7);
+      // Scène 2 (3,4–6,6 s) : « Bonne reprise à tous ! »
+      entre("#s2 .titre", 3.5);
+      entre("#s2 .sous-titre", 4.0);
+      sort("#s2", 6.4);
 
-      // Scène 3 (6,9–10,4 s) : « 2027 arrive avec de grosses surprises… », l'année grossit
-      entre("#s3 .mot", 7.05);
-      entre("#s3 .sous-titre", 7.6);
-      tl.to("#annee", { scale: 1.12, duration: 0.35, ease: "back.out(2)", yoyo: true, repeat: 1 }, 7.1);
-      tl.to(".chiffre", { y: -18, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1, stagger: 0.07 }, 8.2);
-      sort("#s3", 10.2);
+      // Scène 3 (6,6–10 s) : « 2027 arrive avec de grosses surprises… », nouveau reflet sur l'année
+      entre("#s3 .titre", 6.7);
+      entre("#s3 .sous-titre", 7.2);
+      reflet2027(7.0);
+      tl.to("#annee", { scale: 1.06, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, 6.8);
+      sort("#s3", 9.8);
 
-      // Scène 4 (10,4–15 s) : le teasing, un écran se dessine, « Ça va se passer sur grand écran… dans le camion ! »
-      tl.fromTo(".cadre rect", { strokeDasharray: 1, strokeDashoffset: 1, fillOpacity: 0 }, { strokeDashoffset: 0, fillOpacity: 1, duration: 0.8, ease: "power2.inOut" }, 10.4);
-      entre("#s4 .l-fine:first-of-type", 10.9);
-      tl.fromTo("#s4 .l-forte", { autoAlpha: 0, scale: 0.6 }, { autoAlpha: 1, scale: 1, duration: 0.5, ease: "back.out(2.2)" }, 11.4);
-      entre("#s4 .l-fine:last-of-type", 12.1);
-      tl.to(".ecran", { scale: 1.04, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 1 }, 12.9);
-      tl.to("#annee", { scale: 1.05, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 1 }, 12.6);
+      // Scène 4 (10–14 s) : l'écran se dessine, « Ça va se passer sur grand écran… dans le camion ! »
+      tl.fromTo(".cadre rect", { strokeDasharray: 1, strokeDashoffset: 1, fillOpacity: 0 }, { strokeDashoffset: 0, fillOpacity: 1, duration: 1.1, ease: "power2.inOut" }, 10.0);
+      entre("#s4 .l1", 10.6);
+      entre("#s4 .l-forte", 11.1);
+      entre("#s4 .l3", 11.6);
+      sort("#s4", 13.8);
 
-      // Guirlande en haut : le fil se tend, les ampoules s'allument puis clignotent
-      tl.fromTo("#fil", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power1.out" }, 0);
-      tl.fromTo(".ampoule-g", { scale: 0, transformOrigin: "50% 0%" }, { scale: 1, duration: 0.3, ease: "back.out(3)", stagger: 0.04 }, 0.4);
-      tl.to(".ampoule.r", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 23 }, 1.5);
-      tl.to(".ampoule.j, .ampoule.b", { opacity: 0.45, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 23 }, 2.0);
+      // Scène 5 (14–18 s) : « Réservé aux membres Premium », reflet sur le badge
+      entre("#s5 .sous-titre", 14.1);
+      tl.fromTo(".badge", { autoAlpha: 0, scale: 0.85, filter: "blur(10px)" }, { autoAlpha: 1, scale: 1, filter: "blur(0px)", duration: 1, ease: doux }, 14.5);
+      tl.fromTo(".reflet", { x: -240 }, { x: 760, duration: 1.1, ease: "power2.inOut" }, 15.3);
+      tl.fromTo(".reflet", { x: -240 }, { x: 760, duration: 1.1, ease: "power2.inOut", immediateRender: false }, 16.6);
+      reflet2027(15.0);
 
       tl.set({}, {}, DUREE);
-
       window.__timelines["main"] = tl;
       tl.seek(0);
     </script>
