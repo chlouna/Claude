@@ -2044,7 +2044,7 @@ body:
       condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: d4bc4446-99f2-4fbd-b79d-e6221ff97ead
+      id: ff763d0b-1e99-4806-9018-474228328049
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2063,7 +2063,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 7202b775-7251-4239-888d-a598aae91736
+      - id: 319e1988-cdbe-4da8-a966-540af910c1a7
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2082,7 +2082,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 6372605e-66ff-404d-87a2-73031f4a8018
+        - id: b6d13c3b-3ca2-4c36-9214-f262e2ff7315
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2112,7 +2112,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Ta communauté sur la route</span></h3>
-        - id: 3216cc72-add3-4a70-9f4b-07a7b07ce059
+        - id: 8bb33496-7e1d-44ce-b251-3044f315ce85
           stylable: false
           title: Paragraph
           type: text
@@ -2133,7 +2133,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Cette année, Michelin Truckfly est devenu un vrai réseau entre chauffeurs&nbsp;:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Ton Profil Trucker</strong>&nbsp;: ton profil perso, tes avis sur les établissements et tes arrêts préférés.</li><li style="color: rgb(0, 0, 0);"><strong>Tes amis sur l’appli</strong>&nbsp;: ajoute des amis en un appui, vois où ils s’arrêtent et profite de leurs recommandations.</li><li style="color: rgb(0, 0, 0);"><strong>Le fil de la communauté</strong>&nbsp;: retrouve en un coup d’œil l’activité des autres conducteurs, leurs photos, commentaires et recommandations.</li><li style="color: rgb(0, 0, 0);"><strong>Les amis en commun</strong>&nbsp;: retrouve les chauffeurs que tu connais et agrandis ton réseau.</li><li style="color: rgb(0, 0, 0);"><strong>Les likes</strong>&nbsp;: like les photos, commentaires et recommandations des autres, directement depuis le fil.</li><li style="color: rgb(0, 0, 0);"><strong>La langue de ton choix</strong>&nbsp;: change la langue directement dans l’appli (Paramètres &gt; Langue de l’application), sans toucher aux réglages du téléphone.</li></ul>'
-        - id: 872dbf76-f1a5-4620-bf6d-a70dcb3cb00b
+        - id: af133720-4848-4c7c-be80-8e725dde9450
           title: Image
           type: image
           layout:
@@ -2151,7 +2151,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec80b492ee872f8d11e02.png
-        - id: 9a43e954-b7e5-4e18-8761-1c1f73b88ad2
+        - id: 1004463e-44a4-4cf5-86e7-d0803aee7170
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je retrouve mes amis</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2181,7 +2181,7 @@ body:
       condition: ( "IT" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 8d121819-c96c-4fbf-86f5-93fbeaff4fc4
+      id: 5d133532-485e-4d16-9e11-bcee28f44c33
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2200,7 +2200,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 0fe624ee-9061-4cff-89b5-7956ef6aa89d
+      - id: d4ff32ce-a7ac-4e60-b0e5-822941f01fae
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2219,7 +2219,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 02781144-f06f-4485-a908-3cbf7f3ae133
+        - id: bad5af7e-77ae-4404-8ae6-2566449a494a
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2249,7 +2249,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">La tua community sulla strada</span></h3>
-        - id: 15d5db70-38a0-488c-8386-4a91fa6fddde
+        - id: b42fc46c-b132-4bd1-8d70-836e10a45497
           stylable: false
           title: Paragraph
           type: text
@@ -2270,7 +2270,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Quest’anno Michelin Truckfly è diventata una vera rete tra autisti:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Il tuo Profilo Trucker</strong>: il tuo profilo personale, le tue recensioni sulle strutture e le tue soste preferite.</li><li style="color: rgb(0, 0, 0);"><strong>I tuoi amici nell’app</strong>: aggiungi amici con un tocco, vedi dove si fermano e approfitta dei loro consigli.</li><li style="color: rgb(0, 0, 0);"><strong>Il feed della community</strong>: vedi a colpo d’occhio l’attività degli altri autisti, le loro foto, i commenti e i consigli.</li><li style="color: rgb(0, 0, 0);"><strong>Gli amici in comune</strong>: ritrova gli autisti che conosci e allarga la tua rete.</li><li style="color: rgb(0, 0, 0);"><strong>I like</strong>: metti like a foto, commenti e consigli degli altri, direttamente dal feed.</li><li style="color: rgb(0, 0, 0);"><strong>La lingua che vuoi</strong>: cambia la lingua direttamente nell’app (Impostazioni &gt; Lingua dell’app), senza toccare le impostazioni del telefono.</li></ul>'
-        - id: 0b7289ab-957e-4259-b0bc-dd7c18b25360
+        - id: 29dcea2c-94ee-4d84-ac8e-7dada0f09fc5
           title: Image
           type: image
           layout:
@@ -2288,7 +2288,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec8c5492ee872f8d11eab.png
-        - id: 70848880-1e7b-42d0-8f2e-bc00e3384307
+        - id: 62392cef-c4ab-4d2d-a550-62666ad6c547
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Ritrovo i miei amici</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2318,7 +2318,7 @@ body:
       condition: ( "ES" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: d6993556-2c9f-4757-a668-00c07493e88e
+      id: 7d076349-3d6e-4344-9812-9473bf56d982
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2337,7 +2337,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 2c80db56-ac2b-49a5-8a45-58c583ffb322
+      - id: 078a7cf3-23b2-4720-9927-dbe8e65cbfb3
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2356,7 +2356,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: f718f215-6c35-4a3b-99f4-0aa4316ae997
+        - id: 5c623a65-64e1-4659-98c6-e2dbd2300dcd
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2386,7 +2386,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Tu comunidad en la carretera</span></h3>
-        - id: 4bd15829-4c69-48e4-8a2d-6467b5e0319b
+        - id: 85258514-9841-4faa-9a4c-aceaf05af3f9
           stylable: false
           title: Paragraph
           type: text
@@ -2407,7 +2407,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Este año, Michelin Truckfly se ha convertido en una verdadera red entre conductores:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Tu Perfil Trucker</strong>: tu perfil personal, tus opiniones sobre los establecimientos y tus paradas favoritas.</li><li style="color: rgb(0, 0, 0);"><strong>Tus amigos en la app</strong>: añade amigos con un toque, mira dónde paran y aprovecha sus recomendaciones.</li><li style="color: rgb(0, 0, 0);"><strong>El feed de la comunidad</strong>: ve de un vistazo la actividad de los demás conductores, sus fotos, comentarios y recomendaciones.</li><li style="color: rgb(0, 0, 0);"><strong>Los amigos en común</strong>: encuentra a los conductores que conoces y amplía tu red.</li><li style="color: rgb(0, 0, 0);"><strong>Los likes</strong>: da like a las fotos, comentarios y recomendaciones de los demás, directamente desde el feed.</li><li style="color: rgb(0, 0, 0);"><strong>El idioma que quieras</strong>: cambia el idioma directamente en la app (Ajustes &gt; Idioma de la aplicación), sin tocar la configuración del teléfono.</li></ul>'
-        - id: a281e829-7078-4733-b829-3793729c258a
+        - id: c9459ae6-38c2-417f-8ad7-93c22d3ec56e
           title: Image
           type: image
           layout:
@@ -2425,7 +2425,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec9c806d56610eeca413b.png
-        - id: 4d910777-9b68-45e7-a855-e298561b13f0
+        - id: 09464cab-caeb-4640-aa6f-161a4b4a8ebe
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Encuentro a mis amigos</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2455,7 +2455,7 @@ body:
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
       gutter: 30px
-      id: bb574037-998e-4065-af4c-68b8cb7f18da
+      id: e80283c6-b675-4f67-b869-2219cb8fc686
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2474,7 +2474,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 9d3170e2-fee8-49c5-bf78-097c371bfa69
+      - id: 6ad9ef11-a59a-4f97-9d10-30266b674727
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2493,7 +2493,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 1fe97e14-b1de-46b4-b6b0-b69f1ac94ffa
+        - id: fe788696-818e-449f-9fca-2b74f1c6c611
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2523,7 +2523,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Your community on the road</span></h3>
-        - id: 56d21551-0ee2-4f36-9e74-dd91737c0f37
+        - id: 03efa9b2-b007-47df-8fbe-98d4078801dd
           stylable: false
           title: Paragraph
           type: text
@@ -2544,7 +2544,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">This year, Michelin Truckfly became a real network between drivers:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Your Trucker Profile</strong>: your own profile, your reviews of places and your favourite stops.</li><li style="color: rgb(0, 0, 0);"><strong>Your friends in the app</strong>: add friends in one tap, see where they stop and benefit from their recommendations.</li><li style="color: rgb(0, 0, 0);"><strong>The community feed</strong>: see other drivers’ activity at a glance, with their photos, comments and recommendations.</li><li style="color: rgb(0, 0, 0);"><strong>Mutual friends</strong>: find drivers you know and grow your network.</li><li style="color: rgb(0, 0, 0);"><strong>Likes</strong>: like other drivers’ photos, comments and recommendations, straight from the feed.</li><li style="color: rgb(0, 0, 0);"><strong>The language of your choice</strong>: change the language right in the app (Settings &gt; App language), without touching your phone settings.</li></ul>'
-        - id: 1e4fddf3-f332-4545-b1e1-f2c578a8b9e7
+        - id: 418b0809-22dc-4f7d-ae68-be1b8746622a
           title: Image
           type: image
           layout:
@@ -2562,7 +2562,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec863112920476021e99e.png
-        - id: 63b721ad-3464-4cc3-9427-425e6761c0f1
+        - id: 96d4744b-5a54-45ed-9842-b6b162cf38b4
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Find my friends</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2592,7 +2592,7 @@ body:
       condition: ( "NL" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: d720b817-192c-441c-af9b-1e3260c0f11a
+      id: 2a2e66c3-0f60-41f1-954a-ce29b0a716cf
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2611,7 +2611,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: da2f9422-9b41-402b-85ee-c08dc2fa4a1b
+      - id: 023374fd-5bfe-44cc-a675-c0b920a6ba6b
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2630,7 +2630,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: d755deaa-62fd-4a55-8b4b-eeee314d192b
+        - id: 2e2d4478-709f-4ca1-a24b-e05bde6c8bbf
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2660,7 +2660,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Jouw community onderweg</span></h3>
-        - id: 1427775e-3b05-4f6e-8816-7e6eee4e54b4
+        - id: a46b0730-cebd-49bc-813e-fab3a28b8033
           stylable: false
           title: Paragraph
           type: text
@@ -2681,7 +2681,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Dit jaar werd Michelin Truckfly een echt netwerk tussen chauffeurs:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Je Truckerprofiel</strong>: je eigen profiel, je reviews van locaties en je favoriete stops.</li><li style="color: rgb(0, 0, 0);"><strong>Je vrienden in de app</strong>: voeg vrienden toe met één tik, zie waar ze stoppen en profiteer van hun aanbevelingen.</li><li style="color: rgb(0, 0, 0);"><strong>De communityfeed</strong>: zie in één oogopslag de activiteit van andere chauffeurs, met hun foto’s, reacties en aanbevelingen.</li><li style="color: rgb(0, 0, 0);"><strong>Gemeenschappelijke vrienden</strong>: vind chauffeurs die je kent en breid je netwerk uit.</li><li style="color: rgb(0, 0, 0);"><strong>Likes</strong>: like foto’s, reacties en aanbevelingen van anderen, rechtstreeks vanuit de feed.</li><li style="color: rgb(0, 0, 0);"><strong>De taal die jij wilt</strong>: wijzig de taal direct in de app (Instellingen &gt; Taal van de app), zonder je telefooninstellingen aan te passen.</li></ul>'
-        - id: 1734fa27-ca3f-4b92-8045-303feaaaa25e
+        - id: 04797d84-a8e8-4f03-a0e3-c530a419626b
           title: Image
           type: image
           layout:
@@ -2699,7 +2699,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec9eb492ee872f8d11f7b.png
-        - id: 34673946-c1a8-4043-8c12-00170acc664a
+        - id: 00d12a5a-e5ce-4466-8670-7de05143437c
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Ik vind mijn vrienden</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -3135,6 +3135,591 @@ body:
               valign: top
               width: 100%
           content: <p><strong>Jouw GPS Premium in 2026</strong></p>
+    - align: top
+      condition: ( "FR" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: c0233fcf-5fea-4fd4-bbd0-206814b678d2
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS FR
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: f85ae916-8797-4ab0-88b5-9af3fb97d2fe
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 8e3cb922-97ea-450d-9b9b-8470f5a690cf
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc6784492ee872f8d07fe9.png
+      - id: 34854859-3191-492a-8f69-fd43aecb4d5c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: e5e80252-63f4-414f-b4fc-b45021803ccf
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6cd2492ee872f8d0b4dd.png
+    - align: top
+      condition: ( "IT" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: a8ce5e1a-0a60-4e76-bc62-251794034b80
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS IT
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 662b751a-2b0a-4ea3-ae06-6f0bce0e8128
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 79292954-ea34-4009-b76a-56000e377550
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67a711292047602149c7.png
+      - id: 319f2ee6-b0de-4301-8650-b71353fe2a1c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 5f215afd-5ee5-4812-b5e4-7233299d3405
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6cf706d56610eec9d67f.png
+    - align: top
+      condition: ( "ES" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: 2a4c18ba-daf6-4adc-8711-8a213107693d
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS ES
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 44ce8de2-8505-46ac-94cd-206bfdc31f02
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 268ab195-a33a-427a-8b7f-f734c5302375
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67c98e97cff1806d6e76.png
+      - id: c9435021-c5c7-4254-8998-0dfdd8251ed4
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 95610a68-89bf-49d3-9f76-345746b5f889
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6ca506d56610eec9d64a.png
+    - align: top
+      condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
+      dist: 6-6
+      gutter: 30px
+      id: 7841036e-7f3e-404c-a42c-d836aac5a816
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS EN
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: a77956a5-62f7-4335-8e4e-a965cbf8f8fb
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 71b6f43f-103f-47b7-a029-c8d3e0b519da
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67e5cc2c27351fa153aa.png
+      - id: bf426803-4d9f-4c09-b7b0-abde8e1ed5fd
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 3c652672-b1c5-401e-a5fa-5ce563373da9
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6d38c50af6a2cac038b0.png
+    - align: top
+      condition: ( "NL" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: d5492d30-213f-41a3-bd79-63f5be3baa6a
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS NL
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 04c902cb-0db0-4a99-b55f-88798d3d7942
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 3f8702d0-e8be-43f3-a2ce-f42c694813b7
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc68058e97cff1806d6ea0.png
+      - id: 5e6bc1a7-b26a-40a6-b0e2-f6d87a53683c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: a7e5b107-2917-4c5e-80c3-11e51e88f4bd
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6d54492ee872f8d0b50f.png
     - align: top
       condition: ( "FR" in contact.LANG )
       dist: '12'
@@ -3752,7 +4337,7 @@ body:
       condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 2f0b71ab-3f3b-4e16-a9e6-2ae8f8389708
+      id: 8570d00f-6988-4013-b8fb-0f3ac656b6e3
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -3776,7 +4361,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: c7986d29-14b8-4553-9d14-6fdcb98d09ae
+      - id: aff85988-6de7-4567-ae10-874f5816eef1
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -3795,7 +4380,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 68717697-580a-4808-a302-04ba94d597e4
+        - id: aba416c3-e406-4b4e-a63b-dbb0328a579c
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -3825,7 +4410,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Ce qui t’attend en 2027 👀</span></h3>
-        - id: eb124fa0-9f81-4cf6-8237-4ab5b27bd716
+        - id: 16e6ebf2-0121-4128-9cd9-4fb3c6d9c0b0
           stylable: false
           title: Paragraph
           type: text
@@ -3850,7 +4435,7 @@ body:
       condition: ( "IT" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 24431120-5d5f-4df6-93d7-04dec005d820
+      id: c5009750-2b89-44f0-aa4d-a5689800d4d7
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -3873,7 +4458,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: 75faf3cd-4b00-4d88-b197-0a52e1142c3e
+      - id: 5290d7b8-46f6-4c31-870d-1c259a120fed
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -3892,7 +4477,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: cb0c22e2-6744-4cfe-9979-7b3e04917287
+        - id: e27dfb97-3dca-4f37-93a9-88e697277c8f
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -3922,7 +4507,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Ecco cosa ti aspetta nel 2027 👀</span></h3>
-        - id: e5293210-98ec-4913-8ad6-0e12895f17ac
+        - id: dce17127-0974-463c-8682-57b311364e1a
           stylable: false
           title: Paragraph
           type: text
@@ -3947,7 +4532,7 @@ body:
       condition: ( "ES" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 2ab43917-24d5-4939-a10c-a59d888f75c0
+      id: 7e313fc6-cadc-4bd1-9fbb-29bbf136879c
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -3970,7 +4555,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: fe364527-6672-4fd1-9179-afed91fbce44
+      - id: b4181cee-8c5e-4b38-8a93-092b75f110ad
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -3989,7 +4574,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: e958c12c-16b5-464d-a023-dcd6c39a2fad
+        - id: 5ca1e76d-f2de-43b4-9a1e-36f56f5cf934
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -4019,7 +4604,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Lo que te espera en 2027 👀</span></h3>
-        - id: 08222a27-6318-4e97-887c-a0da9e165f77
+        - id: 1b1fb47e-800d-4cd8-8b69-9184087e06b2
           stylable: false
           title: Paragraph
           type: text
@@ -4044,7 +4629,7 @@ body:
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
       gutter: 30px
-      id: c02ff905-18cb-4d87-ab2e-647c3f411bc8
+      id: 0cd97b6a-e9cc-46f5-b4b7-bdcd747fce27
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -4068,7 +4653,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: b9869d75-9175-4d97-acb8-d6ef90e1222c
+      - id: 41b5ee1c-0446-4c88-8525-a5d57e61c35b
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -4087,7 +4672,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 9a882774-22e3-4372-9b48-17fc7a953fda
+        - id: 17204c7c-ef26-4904-b26b-c8ebe5b7a537
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -4117,7 +4702,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">What’s coming in 2027 👀</span></h3>
-        - id: d6d15d70-af73-4aa9-bce9-e2594096ec44
+        - id: fb4bcc1c-d3e1-49e2-95d8-898dcb4bb4e8
           stylable: false
           title: Paragraph
           type: text
@@ -4142,7 +4727,7 @@ body:
       condition: ( "NL" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 8245c86a-376f-4b65-984e-f53e31678def
+      id: 420dade0-1c37-450c-ace1-5539c3145e1e
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -4166,7 +4751,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: f9463508-2618-46f5-80e5-7d9c9ed45d33
+      - id: ee8cd737-c187-41ee-a464-5fa1e182f847
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -4185,7 +4770,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: ffd89718-becf-47e5-ba99-c119e0c2cd81
+        - id: 4f0a374c-7b26-442f-a446-d85a896ed94e
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -4215,7 +4800,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Wat je in 2027 te wachten staat 👀</span></h3>
-        - id: 4a4e7f9e-13ad-4ff5-a4ad-ab4050d31327
+        - id: ccaf56a9-f1f8-4656-9f48-451e859338b9
           stylable: false
           title: Paragraph
           type: text
@@ -4240,7 +4825,7 @@ body:
       condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 9a0cf5d6-8c41-461b-8d5d-46d16a88ad78
+      id: 00179ca3-e0bd-4836-a71d-39217b550cb0
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4261,7 +4846,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: d48718b4-2492-438c-96a8-8b715b4d644f
+      - id: f8e3913e-2b36-4f0a-b8d1-0c05e9e8fa4d
         isEmpty: false
         stylable: false
         title: Column
@@ -4273,7 +4858,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: f46ace10-aa18-496e-9c2c-5f6105c8233d
+        - id: 78156a15-a0fd-42f3-8f6f-6b8bb4aa6ca7
           stylable: false
           title: Paragraph
           type: text
@@ -4298,7 +4883,7 @@ body:
       condition: ( "IT" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 25b02ff9-a74b-4ce0-bf3a-c7a93c1ca7b2
+      id: 04177ee9-0e96-49a0-b431-8b7feb7c7b01
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4319,7 +4904,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: bcb0944e-2ad3-437f-84dc-c3a8f1519319
+      - id: def1d40c-ace3-4b6a-92ed-08cb9711a569
         isEmpty: false
         stylable: false
         title: Column
@@ -4331,7 +4916,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 1d1a7bc0-5a51-4a68-b3f2-45d01b356957
+        - id: 7cf7f7ea-952d-4094-9d65-71fdb4c72894
           stylable: false
           title: Paragraph
           type: text
@@ -4356,7 +4941,7 @@ body:
       condition: ( "ES" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: f8e9df3d-ff19-4e46-bdcd-7d2d4298bdfd
+      id: 493da380-8970-4ca7-9bed-955854090933
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4377,7 +4962,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: eb60496d-5871-4a05-92a0-669761c86fc7
+      - id: 2593590a-0888-40d4-983e-321ca064b9eb
         isEmpty: false
         stylable: false
         title: Column
@@ -4389,7 +4974,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 7ec3d449-a6b2-460a-b67f-fb95ace35204
+        - id: a2d019bc-8ddc-49d4-b6d4-283bf2b59241
           stylable: false
           title: Paragraph
           type: text
@@ -4414,7 +4999,7 @@ body:
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
       gutter: 30px
-      id: 0e0662cb-cc83-4ba7-8c6f-a3ad73c9998f
+      id: ea5253da-0ec3-4e73-97c1-f6518a89d38d
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4435,7 +5020,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 718f446d-33bd-4aa9-b7d3-b34e2fa4df79
+      - id: db5cc6fa-4f35-4417-8a7f-9beef3f642fa
         isEmpty: false
         stylable: false
         title: Column
@@ -4447,7 +5032,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 6a90a41e-27c4-485f-87fb-31b9a3eb0725
+        - id: db4437d6-31e3-48c0-bf83-4b76c70adbf7
           stylable: false
           title: Paragraph
           type: text
@@ -4472,7 +5057,7 @@ body:
       condition: ( "NL" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 86a658b6-6c2d-4531-8172-84798fa26d1d
+      id: 948de765-f89d-4f1a-b6f7-894398b28e49
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4493,7 +5078,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 8d9bf02f-420b-4503-9728-4231802e438f
+      - id: 6cc1e3e5-934e-402f-9466-af40fbf9861c
         isEmpty: false
         stylable: false
         title: Column
@@ -4505,7 +5090,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 00e91d3f-08b3-48cb-84e1-621ba314615d
+        - id: b7eccff5-a71e-47b7-b13c-aa40ceac4ff6
           stylable: false
           title: Paragraph
           type: text

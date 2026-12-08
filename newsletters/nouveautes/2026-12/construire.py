@@ -234,7 +234,23 @@ fin = copy.deepcopy(R[12:17])
 for r in fin:
     items(r)[0]["content"] = BR.join(P(x) for x in T[lang(r)]["fin"]); r["title"] = f"Vœux {lang(r)}"; newids(r)
 
-NEW = R[:22] + comm + R[22:32] + mir + fin + R[47:]
+
+# Captures GPS (Street View + nom de la voie de novembre), 2 colonnes, avant la liste GPS
+caps = []
+for k in range(5):
+    sv, rue = copy.deepcopy(R[32 + k]), R[37 + k]
+    col1 = sv["content"][0]
+    img1 = [i for i in col1["content"] if i["type"] == "image"][0]
+    img2 = copy.deepcopy([i for i in rue["content"][0]["content"] if i["type"] == "image"][0])
+    for im in (img1, img2):
+        im["content"]["href"] = APP
+        im["layout"]["default"]["width"] = "70%"; im["layout"]["default"].pop("canvas-height", None)
+    col1["content"] = [img1]
+    col2 = copy.deepcopy(col1); col2["content"] = [img2]
+    sv["content"] = [col1, col2]; sv["dist"] = "6-6"; sv["title"] = f"Captures GPS {lang(sv)}"
+    newids(sv); caps.append(sv)
+
+NEW = R[:22] + comm + R[22:27] + caps + R[27:32] + mir + fin + R[47:]
 d["body"]["content"][0]["content"] = NEW
 out = yaml.safe_dump(d, allow_unicode=True, sort_keys=False, width=10**9)
 ids = re.findall(r"^\s*id: (\S+)", out, re.M); assert len(ids) == len(set(ids))
