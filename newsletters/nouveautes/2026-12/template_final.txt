@@ -19,7 +19,7 @@ ui:
 user-hash: 0ef7dc2ac2a07cb264f87eeb888750c5
 version: 3.0.1
 body:
-  id: 245c8e21-ba03-4871-a784-e3b31e1909c9
+  id: df8b599d-8d25-4fec-93cf-694e01b23e70
   type: body
   layout:
     320px:
@@ -1426,7 +1426,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nouveau ce mois-ci&nbsp;: vois les photos en grand</span></h3>'
+          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nouveau ce mois-ci&nbsp;: vois les photos de camion en grand</span></h3>'
         - id: d42ad9d9-8786-453b-8a0e-5bdde18ca2d4
           stylable: false
           title: Paragraph
@@ -1447,7 +1447,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);">Appuie sur la <strong>photo de profil</strong> d’un conducteur ou sur la <strong>photo de son camion</strong>&nbsp;: elle s’affiche en grand.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Pratique</strong> pour reconnaître un collègue croisé sur une aire, ou admirer un beau camion&nbsp;!</span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);">Appuie sur la <strong>photo du camion</strong> d’un conducteur&nbsp;: elle s’affiche en grand, comme la photo de profil.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Pratique</strong> pour admirer un beau camion ou reconnaître celui d’un collègue croisé sur une aire&nbsp;!</span></p>'
         - id: 4a0955d0-593e-415e-bc30-02a55116d304
           title: Image
           type: image
@@ -1457,7 +1457,7 @@ body:
               width: 100%
             default:
               align: center
-              canvas-height: 431px
+              canvas-height: 450px
               padding-bottom: 15px
               padding-top: 15px
               type: absoluteLink
@@ -1563,7 +1563,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nuovo questo mese: guarda le foto in grande</span></h3>'
+          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nuovo questo mese: guarda le foto dei camion in grande</span></h3>'
         - id: 404035c6-639c-47af-9e6d-8c6a21747de8
           stylable: false
           title: Paragraph
@@ -1584,7 +1584,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);">Tocca la <strong>foto profilo</strong> di un autista o la <strong>foto del suo camion</strong>: si apre in grande.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Comodo</strong> per riconoscere un collega incontrato in un’area di sosta, o ammirare un bel camion!</span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);">Tocca la <strong>foto del camion</strong> di un autista: si apre in grande, come la foto profilo.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Comodo</strong> per ammirare un bel camion o riconoscere quello di un collega incontrato in un’area di sosta!</span></p>'
         - id: de52bacc-75cc-4bc1-b4d0-04bb583be827
           title: Image
           type: image
@@ -1594,7 +1594,7 @@ body:
               width: 100%
             default:
               align: center
-              canvas-height: 474px
+              canvas-height: 485px
               padding-bottom: 15px
               padding-top: 15px
               type: absoluteLink
@@ -1700,7 +1700,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nuevo este mes: mira las fotos en grande</span></h3>'
+          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nuevo este mes: mira las fotos de los camiones en grande</span></h3>'
         - id: f0ce2d12-24ba-4d8d-b971-3ace0fa9cba8
           stylable: false
           title: Paragraph
@@ -1721,7 +1721,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);">Toca la <strong>foto de perfil</strong> de un conductor o la <strong>foto de su camión</strong>: se abre en grande.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Práctico</strong> para reconocer a un compañero que te cruzaste en un área de servicio, ¡o admirar un buen camión!</span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);">Toca la <strong>foto del camión</strong> de un conductor: se abre en grande, como la foto de perfil.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">¡<strong>Práctico</strong> para admirar un buen camión o reconocer el de un compañero que te cruzaste en un área de servicio!</span></p>'
         - id: b48b8be7-6b2a-4b33-a0bd-f362520a3ab9
           title: Image
           type: image
@@ -1731,7 +1731,7 @@ body:
               width: 100%
             default:
               align: center
-              canvas-height: 489px
+              canvas-height: 502px
               padding-bottom: 15px
               padding-top: 15px
               type: absoluteLink
@@ -1837,7 +1837,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">New this month: see photos full size</span></h3>'
+          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">New this month: see truck photos full size</span></h3>'
         - id: 628aebe5-1bbb-48ab-bf09-cff3a9b3b199
           stylable: false
           title: Paragraph
@@ -1858,7 +1858,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);">Tap a driver’s <strong>profile photo</strong> or the <strong>photo of their truck</strong>: it opens full size.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Handy</strong> for recognising a colleague you met at a truck stop, or admiring a great truck!</span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);">Tap a driver’s <strong>truck photo</strong>: it opens full size, just like the profile photo.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Handy</strong> for admiring a great truck or recognising a colleague’s truck at a truck stop!</span></p>'
         - id: 3012ac32-ba3f-4607-a658-412d65352383
           title: Image
           type: image
@@ -1868,7 +1868,7 @@ body:
               width: 100%
             default:
               align: center
-              canvas-height: 452px
+              canvas-height: 467px
               padding-bottom: 15px
               padding-top: 15px
               type: absoluteLink
@@ -1974,7 +1974,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nieuw deze maand: bekijk foto’s in het groot</span></h3>'
+          content: '<h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Nieuw deze maand: bekijk truckfoto’s in het groot</span></h3>'
         - id: 3a44897b-67d0-4e37-9a30-d4929d01fb1a
           stylable: false
           title: Paragraph
@@ -1995,7 +1995,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);">Tik op de <strong>profielfoto</strong> van een chauffeur of op de <strong>foto van zijn truck</strong>: die opent in het groot.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Handig</strong> om een collega te herkennen die je op een parking tegenkwam, of om een mooie truck te bewonderen!</span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);">Tik op de <strong>truckfoto</strong> van een chauffeur: die opent in het groot, net als de profielfoto.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Handig</strong> om een mooie truck te bewonderen of de truck van een collega op een parking te herkennen!</span></p>'
         - id: 2b5e8868-46d9-413d-aafc-1282251f5eb4
           title: Image
           type: image
@@ -2005,7 +2005,7 @@ body:
               width: 100%
             default:
               align: center
-              canvas-height: 498px
+              canvas-height: 513px
               padding-bottom: 15px
               padding-top: 15px
               type: absoluteLink
@@ -3137,591 +3137,6 @@ body:
           content: <p><strong>Jouw GPS Premium in 2026</strong></p>
     - align: top
       condition: ( "FR" in contact.LANG )
-      dist: 6-6
-      gutter: 30px
-      id: c0233fcf-5fea-4fd4-bbd0-206814b678d2
-      moduleName: image-text
-      sectionName: Text and Image 2
-      stylable: false
-      thumbnail: /assets/img/editor/element-style-2.svg
-      title: Captures GPS FR
-      type: grid-row
-      layout:
-        320px:
-          display: rows
-          padding-left: 15px
-          padding-right: 15px
-          width: 100%
-        default:
-          align: center
-          groupPadding: true
-          padding-bottom: 20px
-          padding-left: 10px
-          padding-right: 10px
-          padding-top: 20px
-          valign: top
-          width: 100%
-      content:
-      - id: f85ae916-8797-4ab0-88b5-9af3fb97d2fe
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 8e3cb922-97ea-450d-9b9b-8470f5a690cf
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc6784492ee872f8d07fe9.png
-      - id: 34854859-3191-492a-8f69-fd43aecb4d5c
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: e5e80252-63f4-414f-b4fc-b45021803ccf
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6cd2492ee872f8d0b4dd.png
-    - align: top
-      condition: ( "IT" in contact.LANG )
-      dist: 6-6
-      gutter: 30px
-      id: a8ce5e1a-0a60-4e76-bc62-251794034b80
-      moduleName: image-text
-      sectionName: Text and Image 2
-      stylable: false
-      thumbnail: /assets/img/editor/element-style-2.svg
-      title: Captures GPS IT
-      type: grid-row
-      layout:
-        320px:
-          display: rows
-          padding-left: 15px
-          padding-right: 15px
-          width: 100%
-        default:
-          align: center
-          groupPadding: true
-          padding-bottom: 20px
-          padding-left: 10px
-          padding-right: 10px
-          padding-top: 20px
-          valign: top
-          width: 100%
-      content:
-      - id: 662b751a-2b0a-4ea3-ae06-6f0bce0e8128
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 79292954-ea34-4009-b76a-56000e377550
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67a711292047602149c7.png
-      - id: 319f2ee6-b0de-4301-8650-b71353fe2a1c
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 5f215afd-5ee5-4812-b5e4-7233299d3405
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6cf706d56610eec9d67f.png
-    - align: top
-      condition: ( "ES" in contact.LANG )
-      dist: 6-6
-      gutter: 30px
-      id: 2a4c18ba-daf6-4adc-8711-8a213107693d
-      moduleName: image-text
-      sectionName: Text and Image 2
-      stylable: false
-      thumbnail: /assets/img/editor/element-style-2.svg
-      title: Captures GPS ES
-      type: grid-row
-      layout:
-        320px:
-          display: rows
-          padding-left: 15px
-          padding-right: 15px
-          width: 100%
-        default:
-          align: center
-          groupPadding: true
-          padding-bottom: 20px
-          padding-left: 10px
-          padding-right: 10px
-          padding-top: 20px
-          valign: top
-          width: 100%
-      content:
-      - id: 44ce8de2-8505-46ac-94cd-206bfdc31f02
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 268ab195-a33a-427a-8b7f-f734c5302375
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67c98e97cff1806d6e76.png
-      - id: c9435021-c5c7-4254-8998-0dfdd8251ed4
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 95610a68-89bf-49d3-9f76-345746b5f889
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6ca506d56610eec9d64a.png
-    - align: top
-      condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
-      dist: 6-6
-      gutter: 30px
-      id: 7841036e-7f3e-404c-a42c-d836aac5a816
-      moduleName: image-text
-      sectionName: Text and Image 2
-      stylable: false
-      thumbnail: /assets/img/editor/element-style-2.svg
-      title: Captures GPS EN
-      type: grid-row
-      layout:
-        320px:
-          display: rows
-          padding-left: 15px
-          padding-right: 15px
-          width: 100%
-        default:
-          align: center
-          groupPadding: true
-          padding-bottom: 20px
-          padding-left: 10px
-          padding-right: 10px
-          padding-top: 20px
-          valign: top
-          width: 100%
-      content:
-      - id: a77956a5-62f7-4335-8e4e-a965cbf8f8fb
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 71b6f43f-103f-47b7-a029-c8d3e0b519da
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67e5cc2c27351fa153aa.png
-      - id: bf426803-4d9f-4c09-b7b0-abde8e1ed5fd
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 3c652672-b1c5-401e-a5fa-5ce563373da9
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6d38c50af6a2cac038b0.png
-    - align: top
-      condition: ( "NL" in contact.LANG )
-      dist: 6-6
-      gutter: 30px
-      id: d5492d30-213f-41a3-bd79-63f5be3baa6a
-      moduleName: image-text
-      sectionName: Text and Image 2
-      stylable: false
-      thumbnail: /assets/img/editor/element-style-2.svg
-      title: Captures GPS NL
-      type: grid-row
-      layout:
-        320px:
-          display: rows
-          padding-left: 15px
-          padding-right: 15px
-          width: 100%
-        default:
-          align: center
-          groupPadding: true
-          padding-bottom: 20px
-          padding-left: 10px
-          padding-right: 10px
-          padding-top: 20px
-          valign: top
-          width: 100%
-      content:
-      - id: 04c902cb-0db0-4a99-b55f-88798d3d7942
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: 3f8702d0-e8be-43f3-a2ce-f42c694813b7
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc68058e97cff1806d6ea0.png
-      - id: 5e6bc1a7-b26a-40a6-b0e2-f6d87a53683c
-        imagelabel: Select a content type
-        isEmpty: false
-        label: Drop content here
-        stylable: false
-        title: image column
-        type: grid-column
-        layout:
-          320px:
-            padding-bottom: 20px
-          default:
-            item-width: 26px
-            padding-bottom: 0px
-            padding-left: 0px
-            padding-right: 0px
-            padding-top: 0px
-            removePadding: false
-            valign: top
-        content:
-        - id: a7e5b107-2917-4c5e-80c3-11e51e88f4bd
-          label: Replace
-          stylable: false
-          title: Image
-          type: image
-          layout:
-            320px:
-              max-width: 320px
-              width: 70%
-            default:
-              align: center
-              border-radius: 8px
-              dynamic: false
-              embed: false
-              imgSize: '144215'
-              padding-bottom: 0px
-              padding-left: 0px
-              padding-right: 0px
-              padding-top: 0px
-              removePadding: false
-              type: absoluteLink
-              valign: top
-              width: 70%
-          content:
-            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
-            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6d54492ee872f8d0b50f.png
-    - align: top
-      condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 30px
       id: 39e5e017-9a47-497a-be28-137e942add96
@@ -3795,7 +3210,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">6 nouveautés pour rouler plus serein</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Les nouveautés qui t’ont simplifié la route cette année</span></h3>
         - id: f7eae5a3-c32b-4429-9c5e-0945cd05d578
           stylable: false
           title: Paragraph
@@ -3817,6 +3232,159 @@ body:
               valign: top
               width: 100%
           content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Le multi-étapes</strong>&nbsp;: ajoute plusieurs étapes à un même itinéraire.</li><li style="color: rgb(0, 0, 0);"><strong>L’alerte péage</strong>&nbsp;: tu es prévenu à l’approche d’un péage, pour te placer sur la bonne voie et préparer ton badge.</li><li style="color: rgb(0, 0, 0);"><strong>Street View à l’arrivée</strong>&nbsp;: vois ta destination avant d’y arriver.</li><li style="color: rgb(0, 0, 0);"><strong>Le nom de la voie</strong> toujours affiché en bas de l’écran.</li><li style="color: rgb(0, 0, 0);"><strong>Le mode preview</strong>&nbsp;: affiche ou masque les établissements autour de ton itinéraire, pour une carte plus lisible et une route mieux visible.</li><li style="color: rgb(0, 0, 0);"><strong>Les alertes au choix</strong>&nbsp;: garde seulement celles qui te sont utiles.</li></ul>'
+    - align: top
+      condition: ( "FR" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: c0233fcf-5fea-4fd4-bbd0-206814b678d2
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS FR
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: f85ae916-8797-4ab0-88b5-9af3fb97d2fe
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 8e3cb922-97ea-450d-9b9b-8470f5a690cf
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 359px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc6784492ee872f8d07fe9.png
+      - id: 34854859-3191-492a-8f69-fd43aecb4d5c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: e5e80252-63f4-414f-b4fc-b45021803ccf
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 357px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6cd2492ee872f8d0b4dd.png
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: f7b51ec2-20ac-4872-aeaf-3a7b5fa35f95
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Bouton GPS FR
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: a85a7a4a-226b-4da9-8437-7168acde2bf1
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
         - id: 3d4cb890-5134-4b24-ac2f-86291df59ef8
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je lance mon GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -3843,6 +3411,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je lance mon GPS</strong></span></p>'
+      condition: ( "FR" in contact.LANG )
     - align: top
       condition: ( "IT" in contact.LANG )
       dist: '12'
@@ -3917,7 +3486,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">6 novità per viaggiare più sereno</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Le novità che ti hanno semplificato la strada quest’anno</span></h3>
         - id: 722bd1fc-1d81-4e2d-aecc-bc1124a9f694
           stylable: false
           title: Paragraph
@@ -3939,6 +3508,159 @@ body:
               valign: top
               width: 100%
           content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Il multi-tappa</strong>: aggiungi più tappe allo stesso itinerario.</li><li style="color: rgb(0, 0, 0);"><strong>L’avviso casello</strong>: vieni avvisato quando ti avvicini a un casello, per metterti sulla corsia giusta e preparare il telepedaggio.</li><li style="color: rgb(0, 0, 0);"><strong>Street View all’arrivo</strong>: vedi la tua destinazione prima di arrivarci.</li><li style="color: rgb(0, 0, 0);"><strong>Il nome della strada</strong> sempre visibile in basso sullo schermo.</li><li style="color: rgb(0, 0, 0);"><strong>La modalità preview</strong>: mostra o nascondi le strutture intorno al tuo itinerario, per una mappa più leggibile e un percorso più visibile.</li><li style="color: rgb(0, 0, 0);"><strong>Gli avvisi a scelta</strong>: tieni solo quelli che ti sono utili.</li></ul>'
+    - align: top
+      condition: ( "IT" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: a8ce5e1a-0a60-4e76-bc62-251794034b80
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS IT
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 662b751a-2b0a-4ea3-ae06-6f0bce0e8128
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 79292954-ea34-4009-b76a-56000e377550
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 358px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67a711292047602149c7.png
+      - id: 319f2ee6-b0de-4301-8650-b71353fe2a1c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 5f215afd-5ee5-4812-b5e4-7233299d3405
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 357px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6cf706d56610eec9d67f.png
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: 0f787016-f8ce-45df-b9ff-27fc66516e58
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Bouton GPS IT
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 658189a1-431f-4a24-aecf-f68e1b3ce08e
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
         - id: 94f722af-464e-4010-bcc8-ad278d032a39
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Avvio il mio GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -3965,6 +3687,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             text: '<p><span style="color: rgb(0, 0, 0);"><strong>Avvio il mio GPS</strong></span></p>'
+      condition: ( "IT" in contact.LANG )
     - align: top
       condition: ( "ES" in contact.LANG )
       dist: '12'
@@ -4039,7 +3762,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">6 novedades para conducir más tranquilo</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Las novedades que te han facilitado la carretera este año</span></h3>
         - id: 29852dda-51c4-4498-ad6c-f8dddd3f4501
           stylable: false
           title: Paragraph
@@ -4061,6 +3784,159 @@ body:
               valign: top
               width: 100%
           content: '<ul><li style="color: rgb(0, 0, 0);"><strong>El multietapa</strong>: añade varias etapas a un mismo itinerario.</li><li style="color: rgb(0, 0, 0);"><strong>La alerta de peaje</strong>: te avisa cuando te acercas a un peaje, para colocarte en el carril correcto y preparar tu telepeaje.</li><li style="color: rgb(0, 0, 0);"><strong>Street View a la llegada</strong>: mira tu destino antes de llegar.</li><li style="color: rgb(0, 0, 0);"><strong>El nombre de la vía</strong> siempre visible en la parte inferior de la pantalla.</li><li style="color: rgb(0, 0, 0);"><strong>El modo preview</strong>: muestra u oculta los establecimientos alrededor de tu itinerario, para un mapa más claro y una ruta más visible.</li><li style="color: rgb(0, 0, 0);"><strong>Las alertas a tu elección</strong>: quédate solo con las que te sirven.</li></ul>'
+    - align: top
+      condition: ( "ES" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: 2a4c18ba-daf6-4adc-8711-8a213107693d
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS ES
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 44ce8de2-8505-46ac-94cd-206bfdc31f02
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 268ab195-a33a-427a-8b7f-f734c5302375
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 358px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67c98e97cff1806d6e76.png
+      - id: c9435021-c5c7-4254-8998-0dfdd8251ed4
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 95610a68-89bf-49d3-9f76-345746b5f889
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 357px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6ca506d56610eec9d64a.png
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: ae6441b1-06a0-47d9-8643-158255cb1cae
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Bouton GPS ES
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 6a3c583e-d0a6-4cb4-96c8-672f26d109e7
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
         - id: 38d84a4c-6448-4386-8429-e47dfc3d787e
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Abro mi GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -4087,6 +3963,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             text: '<p><span style="color: rgb(0, 0, 0);"><strong>Abro mi GPS</strong></span></p>'
+      condition: ( "ES" in contact.LANG )
     - align: top
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
@@ -4162,7 +4039,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">6 new features to drive with peace of mind</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">The new features that made your year on the road easier</span></h3>
         - id: 49e2ddb2-ed90-435b-b06e-92853c52f9a5
           stylable: false
           title: Paragraph
@@ -4184,6 +4061,159 @@ body:
               valign: top
               width: 100%
           content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Multi-stop routes</strong>: add several stops to the same route.</li><li style="color: rgb(0, 0, 0);"><strong>The toll alert</strong>: you’re warned as you approach a toll, so you can get in the right lane and have your toll tag ready.</li><li style="color: rgb(0, 0, 0);"><strong>Street View on arrival</strong>: see your destination before you get there.</li><li style="color: rgb(0, 0, 0);"><strong>The road name</strong> always shown at the bottom of the screen.</li><li style="color: rgb(0, 0, 0);"><strong>Preview mode</strong>: show or hide the places around your route, for a clearer map and a better view of the road.</li><li style="color: rgb(0, 0, 0);"><strong>Alerts your way</strong>: keep only the ones that are useful to you.</li></ul>'
+    - align: top
+      condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
+      dist: 6-6
+      gutter: 30px
+      id: 7841036e-7f3e-404c-a42c-d836aac5a816
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS EN
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: a77956a5-62f7-4335-8e4e-a965cbf8f8fb
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 71b6f43f-103f-47b7-a029-c8d3e0b519da
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 358px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc67e5cc2c27351fa153aa.png
+      - id: bf426803-4d9f-4c09-b7b0-abde8e1ed5fd
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 3c652672-b1c5-401e-a5fa-5ce563373da9
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 358px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6d38c50af6a2cac038b0.png
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: 2b4ca796-433c-4412-b30e-24af3f002ce4
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Bouton GPS EN
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: f7a45fe8-9268-45d9-8745-99220193722f
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
         - id: 7010f1ce-481d-4912-95db-5afcb3c8017f
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Open my GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -4210,6 +4240,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             text: '<p><span style="color: rgb(0, 0, 0);"><strong>Open my GPS</strong></span></p>'
+      condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
     - align: top
       condition: ( "NL" in contact.LANG )
       dist: '12'
@@ -4285,7 +4316,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">6 nieuwe functies om relaxter te rijden</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">De nieuwe functies die je dit jaar onderweg hebben geholpen</span></h3>
         - id: e2b13118-2a1c-45ce-8499-e7fb0113d6c2
           stylable: false
           title: Paragraph
@@ -4307,6 +4338,159 @@ body:
               valign: top
               width: 100%
           content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Meerdere tussenstops</strong>: voeg meerdere stops toe aan dezelfde route.</li><li style="color: rgb(0, 0, 0);"><strong>De tolwaarschuwing</strong>: je krijgt een melding als je een tolpoort nadert, zodat je op tijd de juiste rijstrook kiest en je tolbadge klaar hebt.</li><li style="color: rgb(0, 0, 0);"><strong>Street View bij aankomst</strong>: zie je bestemming voordat je er bent.</li><li style="color: rgb(0, 0, 0);"><strong>De straatnaam</strong> altijd onderaan in beeld.</li><li style="color: rgb(0, 0, 0);"><strong>De previewmodus</strong>: toon of verberg de locaties rond je route, voor een overzichtelijkere kaart en een beter zicht op de weg.</li><li style="color: rgb(0, 0, 0);"><strong>Meldingen naar keuze</strong>: houd alleen de meldingen die je nuttig vindt.</li></ul>'
+    - align: top
+      condition: ( "NL" in contact.LANG )
+      dist: 6-6
+      gutter: 30px
+      id: d5492d30-213f-41a3-bd79-63f5be3baa6a
+      moduleName: image-text
+      sectionName: Text and Image 2
+      stylable: false
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Captures GPS NL
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          groupPadding: true
+          padding-bottom: 20px
+          padding-left: 10px
+          padding-right: 10px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 04c902cb-0db0-4a99-b55f-88798d3d7942
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: 3f8702d0-e8be-43f3-a2ce-f42c694813b7
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 358px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc68058e97cff1806d6ea0.png
+      - id: 5e6bc1a7-b26a-40a6-b0e2-f6d87a53683c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: image column
+        type: grid-column
+        layout:
+          320px:
+            padding-bottom: 20px
+          default:
+            item-width: 26px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: false
+            valign: top
+        content:
+        - id: a7e5b107-2917-4c5e-80c3-11e51e88f4bd
+          label: Replace
+          stylable: false
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 70%
+            default:
+              align: center
+              border-radius: 8px
+              canvas-height: 359px
+              dynamic: false
+              embed: false
+              imgSize: '144215'
+              padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 0px
+              removePadding: false
+              type: absoluteLink
+              valign: top
+              width: 70%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afd6d54492ee872f8d0b50f.png
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: d7fd0bc0-e126-4137-99e1-084c1e6f78c4
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Bouton GPS NL
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 59e3c7ed-267d-4aaa-b4b8-39ba11bb72e1
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
         - id: e29be224-2d85-4225-b797-e24f12c9fdc8
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Ik open mijn GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -4333,6 +4517,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             text: '<p><span style="color: rgb(0, 0, 0);"><strong>Ik open mijn GPS</strong></span></p>'
+      condition: ( "NL" in contact.LANG )
     - align: top
       condition: ( "FR" in contact.LANG )
       dist: '12'
@@ -4352,6 +4537,7 @@ body:
           width: 100%
         default:
           align: center
+          background-color: '#061866'
           groupPadding: false
           padding-bottom: 20px
           padding-left: 10px
@@ -4359,7 +4545,6 @@ body:
           padding-top: 20px
           valign: top
           width: 100%
-          background-color: '#061866'
       content:
       - id: aff85988-6de7-4567-ae10-874f5816eef1
         imagelabel: Select a content type
@@ -4450,13 +4635,13 @@ body:
           width: 100%
         default:
           align: center
+          background-color: '#061866'
           padding-bottom: 20px
           padding-left: 10px
           padding-right: 10px
           padding-top: 20px
           valign: top
           width: 100%
-          background-color: '#061866'
       content:
       - id: 5290d7b8-46f6-4c31-870d-1c259a120fed
         imagelabel: Select a content type
@@ -4547,13 +4732,13 @@ body:
           width: 100%
         default:
           align: center
+          background-color: '#061866'
           padding-bottom: 20px
           padding-left: 10px
           padding-right: 10px
           padding-top: 20px
           valign: top
           width: 100%
-          background-color: '#061866'
       content:
       - id: b4181cee-8c5e-4b38-8a93-092b75f110ad
         imagelabel: Select a content type
@@ -4644,6 +4829,7 @@ body:
           width: 100%
         default:
           align: center
+          background-color: '#061866'
           groupPadding: false
           padding-bottom: 20px
           padding-left: 10px
@@ -4651,7 +4837,6 @@ body:
           padding-top: 20px
           valign: top
           width: 100%
-          background-color: '#061866'
       content:
       - id: 41b5ee1c-0446-4c88-8525-a5d57e61c35b
         imagelabel: Select a content type
@@ -4742,6 +4927,7 @@ body:
           width: 100%
         default:
           align: center
+          background-color: '#061866'
           groupPadding: false
           padding-bottom: 20px
           padding-left: 10px
@@ -4749,7 +4935,6 @@ body:
           padding-top: 20px
           valign: top
           width: 100%
-          background-color: '#061866'
       content:
       - id: ee8cd737-c187-41ee-a464-5fa1e182f847
         imagelabel: Select a content type
