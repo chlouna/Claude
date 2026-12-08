@@ -26,7 +26,7 @@ fonts:
 hasAIFeature: true
 id: 0ba0318c-22d0-4d96-ba25-8bf29a5778f5
 name: ''
-subject: '{% if "FR" in contact.LANG %}Merci pour 2026 ! Aide tes arrêts préférés à gagner 🏆{% elif "ES" in contact.LANG %}¡Gracias por 2026! Ayuda a tus paradas favoritas a ganar 🏆{% elif "IT" in contact.LANG %}Grazie per il 2026! Aiuta le tue soste preferite a vincere 🏆{% elif "NL" in contact.LANG %}Bedankt voor 2026! Help je favoriete stops winnen 🏆{% else %}Thanks for 2026! Help your favourite stops win 🏆{% endif %}'
+subject: '{% if "FR" in contact.LANG %}🎄 Joyeuses fêtes et merci pour 2026 !{% elif "ES" in contact.LANG %}🎄 ¡Felices fiestas y gracias por 2026!{% elif "IT" in contact.LANG %}🎄 Buone feste e grazie per il 2026!{% elif "NL" in contact.LANG %}🎄 Fijne feestdagen en bedankt voor 2026!{% else %}🎄 Happy holidays and thanks for 2026!{% endif %}'
 ui:
   showDeleteOption: false
   showMoreOption: false
@@ -362,6 +362,58 @@ body:
           content:
             src: https://img.mailinblue.com/4222425/images/content_library/original/69a1600b6f5610296e741162.jpg
     - align: top
+      dist: '12'
+      gutter: 30px
+      id: 33f50289-f17e-4ba3-9954-15ff4cbcf9b0
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Image fêtes
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 54a72fc0-5fb4-4651-85c3-e031e474b21b
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: c13479d0-6221-467c-a8a9-3bea90f9233f
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              canvas-height: 285px
+              padding-bottom: 15px
+              padding-top: 15px
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            src: https://creative-assets.mailinblue.com/react-editor/placeholder-images/defaultproduct.png
+    - align: top
       condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 20px
@@ -410,7 +462,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 touche à sa fin, et c’est grâce à toi que la communauté Michelin Truckfly est aussi vivante.</strong> Chaque avis, chaque photo et chaque alerte aide des milliers de collègues à mieux rouler. Merci&nbsp;!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, découvre <strong>comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, une astuce pour repérer les arrêts fermés pendant les fêtes et les meilleurs contributeurs du mois.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Toute l’équipe te souhaite de belles fêtes et une excellente année 2027&nbsp;!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>🎄 Joyeuses fêtes de la part de toute l’équipe Michelin Truckfly&nbsp;!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Merci d’avoir roulé avec nous en 2026. Chaque avis, chaque photo et chaque alerte que tu partages aide des milliers de collègues sur la route.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Que tu passes les fêtes au volant ou en famille, on te souhaite de beaux moments, du repos bien mérité et <strong>une excellente année 2027&nbsp;!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Et avant de souffler, découvre comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, notre astuce pour repérer les arrêts fermés pendant les fêtes et les meilleurs contributeurs du mois.</span></p>'
     - align: top
       condition: ( "IT" in contact.LANG )
       dist: '12'
@@ -460,7 +512,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>Il 2026 volge al termine, ed è grazie a te che la community Michelin Truckfly è così viva.</strong> Ogni recensione, ogni foto e ogni segnalazione aiuta migliaia di colleghi a viaggiare meglio. Grazie!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Questo mese scopri <strong>come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, un consiglio per individuare le soste chiuse durante le feste e i migliori contributori del mese.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Tutto il team ti augura buone feste e un ottimo 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>🎄 Buone feste da tutto il team Michelin Truckfly!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Grazie per aver viaggiato con noi nel 2026. Ogni recensione, ogni foto e ogni segnalazione che condividi aiuta migliaia di colleghi su strada.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Che tu passi le feste al volante o in famiglia, ti auguriamo bei momenti, un meritato riposo e <strong>un ottimo 2027!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">E prima di staccare, scopri come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, il nostro consiglio per individuare le soste chiuse durante le feste e i migliori contributori del mese.</span></p>'
     - align: top
       condition: ( "ES" in contact.LANG )
       dist: '12'
@@ -510,7 +562,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 llega a su fin, y gracias a ti la comunidad Michelin Truckfly está tan viva.</strong> Cada opinión, cada foto y cada aviso ayuda a miles de compañeros a circular mejor. ¡Gracias!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Este mes descubre <strong>cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, un truco para localizar las paradas cerradas en las fiestas y a los mejores colaboradores del mes.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>¡Todo el equipo te desea felices fiestas y un excelente 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>🎄 ¡Felices fiestas de parte de todo el equipo de Michelin Truckfly!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Gracias por recorrer 2026 con nosotros. Cada opinión, cada foto y cada aviso que compartes ayuda a miles de compañeros en la carretera.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Pases las fiestas al volante o en familia, te deseamos buenos momentos, un merecido descanso y <strong>¡un excelente 2027!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Y antes de desconectar, descubre cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, nuestro truco para localizar las paradas cerradas en las fiestas y a los mejores colaboradores del mes.</span></p>'
     - align: top
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
@@ -560,7 +612,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 is coming to an end, and it’s thanks to you that the Michelin Truckfly community is so alive.</strong> Every review, photo and alert helps thousands of fellow drivers on the road. Thank you!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">This month, find out <strong>how to help your favourite stops win a Michelin Truckfly Award, a tip to spot closed stops over the holidays and this month’s top contributors.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>The whole team wishes you happy holidays and a great 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>🎄 Happy holidays from the whole Michelin Truckfly team!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Thank you for being on the road with us in 2026. Every review, photo and alert you share helps thousands of fellow drivers.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Whether you spend the holidays behind the wheel or with your family, we wish you great moments, a well-earned rest and <strong>a fantastic 2027!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">And before you switch off, find out how to help your favourite stops win a Michelin Truckfly Award, our tip to spot closed stops over the holidays and this month’s top contributors.</span></p>'
     - align: top
       condition: ( "NL" in contact.LANG )
       dist: '12'
@@ -610,7 +662,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 loopt ten einde, en dankzij jou is de Michelin Truckfly community zo levendig.</strong> Elke review, elke foto en elke melding helpt duizenden collega’s onderweg. Bedankt!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Deze maand ontdek je <strong>hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, een tip om gesloten stops tijdens de feestdagen te zien en de topbijdragers van de maand.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Het hele team wenst je fijne feestdagen en een top 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>🎄 Fijne feestdagen van het hele Michelin Truckfly team!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Bedankt dat je in 2026 met ons onderweg was. Elke review, elke foto en elke melding die je deelt, helpt duizenden collega’s op de weg.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Of je de feestdagen nu achter het stuur of met je familie doorbrengt: we wensen je mooie momenten, verdiende rust en <strong>een top 2027!</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">En voor je even uitschakelt: ontdek hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, onze tip om gesloten stops tijdens de feestdagen te zien en de topbijdragers van de maand.</span></p>'
     - align: top
       condition: ( "FR" in contact.LANG )
       dist: '12'

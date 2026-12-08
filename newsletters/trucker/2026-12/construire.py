@@ -34,29 +34,34 @@ def P(t, st=BLK): return f'<p><span {st}>{t}</span></p>'
 BR = "<p><br></p>"
 
 # ---------- Objet ----------
-src["subject"] = ('{% if "FR" in contact.LANG %}Merci pour 2026' + ' ' + '! Aide tes arrêts préférés à gagner 🏆'
-    '{% elif "ES" in contact.LANG %}¡Gracias por 2026! Ayuda a tus paradas favoritas a ganar 🏆'
-    '{% elif "IT" in contact.LANG %}Grazie per il 2026! Aiuta le tue soste preferite a vincere 🏆'
-    '{% elif "NL" in contact.LANG %}Bedankt voor 2026! Help je favoriete stops winnen 🏆'
-    '{% else %}Thanks for 2026! Help your favourite stops win 🏆{% endif %}')
+src["subject"] = ('{% if "FR" in contact.LANG %}🎄 Joyeuses fêtes et merci pour 2026' + '\u00a0' + '!'
+    '{% elif "ES" in contact.LANG %}🎄 ¡Felices fiestas y gracias por 2026!'
+    '{% elif "IT" in contact.LANG %}🎄 Buone feste e grazie per il 2026!'
+    '{% elif "NL" in contact.LANG %}🎄 Fijne feestdagen en bedankt voor 2026!'
+    '{% else %}🎄 Happy holidays and thanks for 2026!{% endif %}')
 
 # ---------- Intro ----------
 INTRO = {
-"FR": [f"<strong>2026 touche à sa fin, et c’est grâce à toi que la communauté Michelin Truckfly est aussi vivante.</strong> Chaque avis, chaque photo et chaque alerte aide des milliers de collègues à mieux rouler. Merci" + NB + "!",
-       "Ce mois-ci, découvre <strong>comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, une astuce pour repérer les arrêts fermés pendant les fêtes et les meilleurs contributeurs du mois.</strong>",
-       "<strong>Toute l’équipe te souhaite de belles fêtes et une excellente année 2027" + NB + "!</strong>"],
-"IT": ["<strong>Il 2026 volge al termine, ed è grazie a te che la community Michelin Truckfly è così viva.</strong> Ogni recensione, ogni foto e ogni segnalazione aiuta migliaia di colleghi a viaggiare meglio. Grazie!",
-       "Questo mese scopri <strong>come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, un consiglio per individuare le soste chiuse durante le feste e i migliori contributori del mese.</strong>",
-       "<strong>Tutto il team ti augura buone feste e un ottimo 2027!</strong>"],
-"ES": ["<strong>2026 llega a su fin, y gracias a ti la comunidad Michelin Truckfly está tan viva.</strong> Cada opinión, cada foto y cada aviso ayuda a miles de compañeros a circular mejor. ¡Gracias!",
-       "Este mes descubre <strong>cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, un truco para localizar las paradas cerradas en las fiestas y a los mejores colaboradores del mes.</strong>",
-       "<strong>¡Todo el equipo te desea felices fiestas y un excelente 2027!</strong>"],
-"EN": ["<strong>2026 is coming to an end, and it’s thanks to you that the Michelin Truckfly community is so alive.</strong> Every review, photo and alert helps thousands of fellow drivers on the road. Thank you!",
-       "This month, find out <strong>how to help your favourite stops win a Michelin Truckfly Award, a tip to spot closed stops over the holidays and this month’s top contributors.</strong>",
-       "<strong>The whole team wishes you happy holidays and a great 2027!</strong>"],
-"NL": ["<strong>2026 loopt ten einde, en dankzij jou is de Michelin Truckfly community zo levendig.</strong> Elke review, elke foto en elke melding helpt duizenden collega’s onderweg. Bedankt!",
-       "Deze maand ontdek je <strong>hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, een tip om gesloten stops tijdens de feestdagen te zien en de topbijdragers van de maand.</strong>",
-       "<strong>Het hele team wenst je fijne feestdagen en een top 2027!</strong>"],
+"FR": ["<strong>🎄 Joyeuses fêtes de la part de toute l’équipe Michelin Truckfly" + NB + "!</strong>",
+       "Merci d’avoir roulé avec nous en 2026. Chaque avis, chaque photo et chaque alerte que tu partages aide des milliers de collègues sur la route.",
+       "Que tu passes les fêtes au volant ou en famille, on te souhaite de beaux moments, du repos bien mérité et <strong>une excellente année 2027" + NB + "!</strong>",
+       "Et avant de souffler, découvre comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, notre astuce pour repérer les arrêts fermés pendant les fêtes et les meilleurs contributeurs du mois."],
+"IT": ["<strong>🎄 Buone feste da tutto il team Michelin Truckfly!</strong>",
+       "Grazie per aver viaggiato con noi nel 2026. Ogni recensione, ogni foto e ogni segnalazione che condividi aiuta migliaia di colleghi su strada.",
+       "Che tu passi le feste al volante o in famiglia, ti auguriamo bei momenti, un meritato riposo e <strong>un ottimo 2027!</strong>",
+       "E prima di staccare, scopri come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, il nostro consiglio per individuare le soste chiuse durante le feste e i migliori contributori del mese."],
+"ES": ["<strong>🎄 ¡Felices fiestas de parte de todo el equipo de Michelin Truckfly!</strong>",
+       "Gracias por recorrer 2026 con nosotros. Cada opinión, cada foto y cada aviso que compartes ayuda a miles de compañeros en la carretera.",
+       "Pases las fiestas al volante o en familia, te deseamos buenos momentos, un merecido descanso y <strong>¡un excelente 2027!</strong>",
+       "Y antes de desconectar, descubre cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, nuestro truco para localizar las paradas cerradas en las fiestas y a los mejores colaboradores del mes."],
+"EN": ["<strong>🎄 Happy holidays from the whole Michelin Truckfly team!</strong>",
+       "Thank you for being on the road with us in 2026. Every review, photo and alert you share helps thousands of fellow drivers.",
+       "Whether you spend the holidays behind the wheel or with your family, we wish you great moments, a well-earned rest and <strong>a fantastic 2027!</strong>",
+       "And before you switch off, find out how to help your favourite stops win a Michelin Truckfly Award, our tip to spot closed stops over the holidays and this month’s top contributors."],
+"NL": ["<strong>🎄 Fijne feestdagen van het hele Michelin Truckfly team!</strong>",
+       "Bedankt dat je in 2026 met ons onderweg was. Elke review, elke foto en elke melding die je deelt, helpt duizenden collega’s op de weg.",
+       "Of je de feestdagen nu achter het stuur of met je familie doorbrengt: we wensen je mooie momenten, verdiende rust en <strong>een top 2027!</strong>",
+       "En voor je even uitschakelt: ontdek hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, onze tip om gesloten stops tijdens de feestdagen te zien en de topbijdragers van de maand."],
 }
 for r in R[2:7]:
     items(r)[0]["content"] = BR.join(P(t) for t in INTRO[lang(r)])
@@ -169,6 +174,14 @@ MOT = {
 for r in R[27:32]:
     t, ps = MOT[lang(r)]
     items(r)[0]["content"] = f'<h2 class="default-heading2"><span {BLK}>{t}</span></h2>' + BR + BR.join(P(x) for x in ps)
+
+# ---------- Image des fêtes (Louna la remplace) : juste sous le header, pour toutes les langues ----------
+fete = copy.deepcopy(R[7]); fete.pop("condition", None); fete["title"] = "Image fêtes"
+for x in walk(fete):
+    if "id" in x: x["id"] = str(uuid.uuid4())
+img = items(fete)[0]
+img["content"] = {"href": APP, "src": "https://creative-assets.mailinblue.com/react-editor/placeholder-images/defaultproduct.png"}
+R.insert(2, fete)
 
 out = yaml.safe_dump(src, allow_unicode=True, sort_keys=False, width=10**9)
 ids = re.findall(r"^\s*id: (\S+)", out, re.M); assert len(ids) == len(set(ids))
