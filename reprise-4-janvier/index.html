@@ -190,17 +190,17 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="18"
+      data-duration="15"
       data-width="1080"
       data-height="1920"
     >
-      <div id="fond" class="plein clip" data-start="0" data-duration="18" data-track-index="0">
+      <div id="fond" class="plein clip" data-start="0" data-duration="15" data-track-index="0">
         <div id="halo"></div>
       </div>
 
-      <div id="poussiere" class="plein clip" data-start="0" data-duration="18" data-track-index="1"></div>
+      <div id="poussiere" class="plein clip" data-start="0" data-duration="15" data-track-index="1"></div>
 
-      <div id="decor" class="plein clip" data-start="0" data-duration="18" data-track-index="2">
+      <div id="decor" class="plein clip" data-start="0" data-duration="15" data-track-index="2">
         <div id="filet-haut" class="filet"></div>
         <div id="annee">
           <span class="chiffre brille">2</span><span class="chiffre brille">0</span><span class="chiffre brille">2</span><span class="chiffre brille jaune">7</span>
@@ -208,7 +208,7 @@
         <div id="filet-bas" class="filet"></div>
       </div>
 
-      <div id="textes" class="plein clip" data-start="0" data-duration="18" data-track-index="3">
+      <div id="textes" class="plein clip" data-start="0" data-duration="15" data-track-index="3">
         <div id="s1" class="scene">
           <div class="titre">Bonne année</div>
           <div class="sous-titre">la team !</div>
@@ -238,7 +238,7 @@
 
     <script>
       window.__timelines = window.__timelines || {};
-      const DUREE = 18;
+      const DUREE = 15;
       const tl = gsap.timeline({ paused: true });
 
       // Poussière lumineuse : fins grains qui montent lentement et scintillent (graine fixe, sûr au seek).
@@ -273,7 +273,7 @@
 
       const doux = "expo.out";
       const entre = (sel, t, d = 0.9) => tl.fromTo(sel, { autoAlpha: 0, y: 36, filter: "blur(8px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: d, ease: doux }, t);
-      const sort = (sel, t) => tl.to(sel, { autoAlpha: 0, y: -30, filter: "blur(6px)", duration: 0.5, ease: "power2.in" }, t);
+      const sort = (sel, t) => tl.to(sel, { autoAlpha: 0, y: -30, filter: "blur(6px)", duration: 0.32, ease: "power2.in" }, t);
       const reflet2027 = (t) => tl.fromTo(".brille", { backgroundPosition: "100% 0" }, { backgroundPosition: "0% 0", duration: 1.4, ease: "power2.inOut", stagger: 0.08 }, t);
 
       // Ouverture : halo, filets jaunes qui s'étirent, « 2027 » qui se révèle
@@ -282,36 +282,36 @@
       tl.fromTo(".chiffre", { autoAlpha: 0, y: 40, filter: "blur(14px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: 1.1, ease: doux, stagger: 0.12 }, 0.2);
       reflet2027(1.3);
 
-      // Scène 1 (0–3,4 s) : « Bonne année la team ! »
-      entre("#s1 .titre", 1.0);
-      entre("#s1 .sous-titre", 1.5);
-      sort("#s1", 3.2);
+      // Scène 1 (0–2,9 s) : « Bonne année la team ! »
+      entre("#s1 .titre", 0.8);
+      entre("#s1 .sous-titre", 1.2);
+      sort("#s1", 2.7);
 
-      // Scène 2 (3,4–6,6 s) : « Bonne reprise à tous ! »
-      entre("#s2 .titre", 3.5);
-      entre("#s2 .sous-titre", 4.0);
-      sort("#s2", 6.4);
+      // Scène 2 (2,9–5,6 s) : « Bonne reprise à tous ! »
+      entre("#s2 .titre", 3.0);
+      entre("#s2 .sous-titre", 3.4);
+      sort("#s2", 5.4);
 
-      // Scène 3 (6,6–10 s) : « 2027 arrive avec de grosses surprises… », nouveau reflet sur l'année
-      entre("#s3 .titre", 6.7);
-      entre("#s3 .sous-titre", 7.2);
-      reflet2027(7.0);
-      tl.to("#annee", { scale: 1.06, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, 6.8);
-      sort("#s3", 9.8);
+      // Scène 3 (5,6–8,5 s) : « 2027 arrive avec de grosses surprises… », nouveau reflet sur l'année
+      entre("#s3 .titre", 5.7);
+      entre("#s3 .sous-titre", 6.1);
+      reflet2027(5.9);
+      tl.to("#annee", { scale: 1.06, duration: 1.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 5.8);
+      sort("#s3", 8.3);
 
-      // Scène 4 (10–14 s) : l'écran se dessine, « Ça va se passer sur grand écran… dans le camion ! »
-      tl.fromTo(".cadre rect", { strokeDasharray: 1, strokeDashoffset: 1, fillOpacity: 0 }, { strokeDashoffset: 0, fillOpacity: 1, duration: 1.1, ease: "power2.inOut" }, 10.0);
-      entre("#s4 .l1", 10.6);
-      entre("#s4 .l-forte", 11.1);
-      entre("#s4 .l3", 11.6);
-      sort("#s4", 13.8);
+      // Scène 4 (8,5–11,6 s) : l'écran se dessine, « Ça va se passer sur grand écran… dans le camion ! »
+      tl.fromTo(".cadre rect", { strokeDasharray: 1, strokeDashoffset: 1, fillOpacity: 0 }, { strokeDashoffset: 0, fillOpacity: 1, duration: 0.9, ease: "power2.inOut" }, 8.5);
+      entre("#s4 .l1", 8.9);
+      entre("#s4 .l-forte", 9.3);
+      entre("#s4 .l3", 9.7);
+      sort("#s4", 11.4);
 
-      // Scène 5 (14–18 s) : « En exclusivité pour les utilisateurs du GPS », reflet sur le badge
-      entre("#s5 .sous-titre", 14.1);
-      tl.fromTo(".badge", { autoAlpha: 0, scale: 0.85, filter: "blur(10px)" }, { autoAlpha: 1, scale: 1, filter: "blur(0px)", duration: 1, ease: doux }, 14.5);
-      tl.fromTo(".reflet", { x: -240 }, { x: 640, duration: 1.1, ease: "power2.inOut" }, 15.3);
-      tl.fromTo(".reflet", { x: -240 }, { x: 640, duration: 1.1, ease: "power2.inOut", immediateRender: false }, 16.6);
-      reflet2027(15.0);
+      // Scène 5 (11,6–15 s) : « En exclusivité pour les utilisateurs du GPS », reflet sur le badge
+      entre("#s5 .sous-titre", 11.7);
+      tl.fromTo(".badge", { autoAlpha: 0, scale: 0.85, filter: "blur(10px)" }, { autoAlpha: 1, scale: 1, filter: "blur(0px)", duration: 1, ease: doux }, 12.0);
+      tl.fromTo(".reflet", { x: -240 }, { x: 640, duration: 1.0, ease: "power2.inOut" }, 12.7);
+      tl.fromTo(".reflet", { x: -240 }, { x: 640, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 13.8);
+      reflet2027(12.4);
 
       tl.set({}, {}, DUREE);
       window.__timelines["main"] = tl;
