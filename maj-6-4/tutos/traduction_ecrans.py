@@ -221,13 +221,13 @@ ZONES_EN = {
         ("amis_p", 115, 141, 22, 9, "gx", 6, 400, "#9a9aa8"),
         ("amis", 82.4, 164, 50, 12, "c", 7.5, 700, "#fff"),
         ("partager", 182, 164, 46, 12, "c", 7.5, 700, "#0a1a6b"),
-        ("camion", 29, 195, 70, 11, "gx", 7.5, 700, "#000"),
-        ("van", 86, 228, 84, 13, "gx", 10, 400, "#000"),
+        ("camion", 29, 195, 120, 11, "gx", 7.5, 700, "#000"),
+        ("van", 86, 228, 120, 13, "gx", 9.2, 400, "#000"),
         ("surnom", 86, 241, 80, 10, "gx", 6, 400, "#a0a0aa"),
         ("trouve", 55, 278, 95, 22, "bc", 7.6, 700, "#fff"),
         ("connecte", 37, 308, 112, 20, "bc", 6.6, 400, "#fff"),
         ("synchro", 92, 344, 80, 14, "c", 7.4, 700, "#0a1a6b"),
-        ("ajouter", 222, 344, 36, 14, "c", 7.4, 700, "#fff"),
+        ("ajouter", 222, 344, 36, 14, "c", 6.2, 700, "#fff"),
         ("activite", 29, 384, 50, 11, "gx", 7.5, 700, "#000"),
     ],
     "camion-plein-ecran-en.png": [("van", 139, 50, 70, 12, "c", 8.5, 600, "#fff")],
@@ -246,12 +246,40 @@ ZONES_EN = {
 }
 ZONES.update(ZONES_EN)
 
+# Mêmes captures anglaises, traduites dans les autres langues (maquettes multilingues de décembre).
+# Libellés repris des captures traduites déjà reçues (profil, amis en commun) quand ils existent.
+_CLES = ["depuis", "amis_p", "amis", "partager", "camion", "van", "surnom", "trouve", "connecte", "synchro", "ajouter",
+         "activite", "ajoute_r", "accident", "actuel", "toujours", "ignorer", "ajoute_m", "freinages", "attention"]
+_VALEURS = {
+    "de": ["Mitglied seit 2024", "Freunde", "Freunde", "Teilen", "Aktueller Lkw", "Transporter · 2024", "Spitzname: „Truck 1“",
+           "Finde deine Fahrerfreunde", "Verbinde dich mit Fahrern, die du schon kennst", "Synchronisieren", "Hinzufügen",
+           "Aktivität", "Vor 35 Sekunden von einem Fahrer hinzugefügt.", "Unfall - 120 m", "Noch aktuell?", "✓&nbsp;Noch da",
+           "✕&nbsp;Ignorieren", "Vor 34 Minuten von Michelin hinzugefügt", "Häufiges starkes Bremsen - 90 m", "Starkes Bremsen erwartet."],
+    "nl": ["Lid sinds 2024", "Vrienden", "Vrienden", "Delen", "Huidige truck", "Bestelwagen · 2024", "Bijnaam: “Truck 1”",
+           "Vind je collega-chauffeurs", "Maak verbinding met chauffeurs die je al kent", "Synchroniseren", "Toevoegen",
+           "Activiteit", "35 seconden geleden toegevoegd door een chauffeur.", "Ongeval - 120 m", "Nog actueel?", "✓&nbsp;Nog steeds",
+           "✕&nbsp;Negeren", "34 minuten geleden toegevoegd door Michelin", "Frequente harde remacties - 90 m", "Verwacht hard remmen."],
+    "pl": ["Członek od 2024", "Znajomi", "Znajomi", "Udostępnij", "Obecna ciężarówka", "Furgonetka · 2024", "Pseudonim: „Truck 1”",
+           "Znajdź znajomych kierowców", "Połącz się z kierowcami, których już znasz", "Synchronizuj", "Dodaj",
+           "Aktywność", "Dodane 35 sekund temu przez kierowcę.", "Wypadek - 120 m", "Nadal aktualne?", "✓&nbsp;Nadal jest",
+           "✕&nbsp;Ignoruj", "Dodane 34 minuty temu przez Michelin", "Częste gwałtowne hamowanie - 90 m", "Uwaga na gwałtowne hamowanie."],
+    "it": ["Membro dal 2024", "Amici", "Amici", "Condividi", "Camion attuale", "Furgone · 2024", "Soprannome: “Truck 1”",
+           "Trova i tuoi amici camionisti", "Connettiti con i camionisti che già conosci", "Sincronizza", "Aggiungi",
+           "Attività", "Aggiunto 35 secondi fa da un camionista.", "Incidente - 120 m", "Ancora valido?", "✓&nbsp;Ancora lì",
+           "✕&nbsp;Ignora", "Aggiunto 34 minuti fa da Michelin", "Frenate brusche frequenti - 90 m", "Attenzione a frenate brusche."],
+    "es": ["Miembro desde 2024", "Amigos", "Amigos", "Compartir", "Camión actual", "Furgoneta · 2024", "Apodo: “Truck 1”",
+           "Encuentra a tus amigos camioneros", "Conecta con conductores que ya conoces", "Sincronizar", "Agregar",
+           "Actividad", "Añadido hace 35 segundos por un camionero.", "Accidente - 120 m", "¿Sigue ahí?", "✓&nbsp;Sigue ahí",
+           "✕&nbsp;Ignorar", "Añadido hace 34 minutos por Michelin", "Frenadas bruscas frecuentes - 90 m", "Atención a frenadas bruscas."],
+}
+TRAD_EN = {"fr": TRAD_EN_FR, **{l: dict(zip(_CLES, v)) for l, v in _VALEURS.items()}}
+
 def calques(image, lang):
     """HTML des libellés traduits pour une capture, ou chaîne vide (français ou capture sans zone)."""
     if image in ZONES_EN:  # capture anglaise : traduite en français pour la version FR
-        if lang != "fr":
+        if lang not in TRAD_EN:
             return ""
-        t = TRAD_EN_FR
+        t = TRAD_EN[lang]
     elif lang not in TRAD or image not in ZONES:
         return ""
     else:
