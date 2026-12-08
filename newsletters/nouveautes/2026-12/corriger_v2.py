@@ -14,11 +14,11 @@ def lang(r):
     if '"EN"' in c: return "EN"
     for l in ("FR", "IT", "ES", "NL"):
         if f'"{l}"' in c: return l
-GPS = {"FR": "Les nouveautés qui t’ont simplifié la route cette année",
-       "IT": "Le novità che ti hanno semplificato la strada quest’anno",
-       "ES": "Las novedades que te han facilitado la carretera este año",
-       "EN": "The new features that made your year on the road easier",
-       "NL": "De nieuwe functies die je dit jaar onderweg hebben geholpen"}
+GPS = {"FR": "Le bilan des nouveautés de l’année",
+       "IT": "Il bilancio delle novità dell’anno",
+       "ES": "El balance de las novedades del año",
+       "EN": "This year’s new features at a glance",
+       "NL": "De nieuwe functies van het jaar op een rij"}
 S1 = {"FR": ("Nouveau ce mois-ci" + NB + ": vois les photos de camion en grand",
              ["Appuie sur la <strong>photo du camion</strong> d’un conducteur" + NB + ": elle s’affiche en grand, comme la photo de profil.",
               "<strong>Pratique</strong> pour admirer un beau camion ou reconnaître celui d’un collègue croisé sur une aire" + NB + "!"]),

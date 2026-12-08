@@ -3210,7 +3210,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Les nouveautés qui t’ont simplifié la route cette année</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Le bilan des nouveautés de l’année</span></h3>
         - id: f7eae5a3-c32b-4429-9c5e-0945cd05d578
           stylable: false
           title: Paragraph
@@ -3486,7 +3486,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Le novità che ti hanno semplificato la strada quest’anno</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Il bilancio delle novità dell’anno</span></h3>
         - id: 722bd1fc-1d81-4e2d-aecc-bc1124a9f694
           stylable: false
           title: Paragraph
@@ -3762,7 +3762,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Las novedades que te han facilitado la carretera este año</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">El balance de las novedades del año</span></h3>
         - id: 29852dda-51c4-4498-ad6c-f8dddd3f4501
           stylable: false
           title: Paragraph
@@ -4039,7 +4039,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">The new features that made your year on the road easier</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">This year’s new features at a glance</span></h3>
         - id: 49e2ddb2-ed90-435b-b06e-92853c52f9a5
           stylable: false
           title: Paragraph
@@ -4316,7 +4316,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">De nieuwe functies die je dit jaar onderweg hebben geholpen</span></h3>
+          content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">De nieuwe functies van het jaar op een rij</span></h3>
         - id: e2b13118-2a1c-45ce-8499-e7fb0113d6c2
           stylable: false
           title: Paragraph
