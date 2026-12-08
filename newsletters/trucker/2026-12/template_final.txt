@@ -410,7 +410,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 touche à sa fin, et c’est grâce à toi que la communauté Michelin Truckfly est aussi vivante.</strong> Chaque avis, chaque photo et chaque alerte aide des milliers de collègues à mieux rouler. Merci&nbsp;!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, découvre <strong>comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, les résultats de la question des Truckers et les meilleurs contributeurs du mois.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Toute l’équipe te souhaite de belles fêtes et une excellente année 2027&nbsp;!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 touche à sa fin, et c’est grâce à toi que la communauté Michelin Truckfly est aussi vivante.</strong> Chaque avis, chaque photo et chaque alerte aide des milliers de collègues à mieux rouler. Merci&nbsp;!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, découvre <strong>comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, une astuce pour repérer les arrêts fermés pendant les fêtes et les meilleurs contributeurs du mois.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Toute l’équipe te souhaite de belles fêtes et une excellente année 2027&nbsp;!</strong></span></p>'
     - align: top
       condition: ( "IT" in contact.LANG )
       dist: '12'
@@ -460,7 +460,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>Il 2026 volge al termine, ed è grazie a te che la community Michelin Truckfly è così viva.</strong> Ogni recensione, ogni foto e ogni segnalazione aiuta migliaia di colleghi a viaggiare meglio. Grazie!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Questo mese scopri <strong>come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, i risultati della domanda dei Truckers e i migliori contributori del mese.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Tutto il team ti augura buone feste e un ottimo 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>Il 2026 volge al termine, ed è grazie a te che la community Michelin Truckfly è così viva.</strong> Ogni recensione, ogni foto e ogni segnalazione aiuta migliaia di colleghi a viaggiare meglio. Grazie!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Questo mese scopri <strong>come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, un consiglio per individuare le soste chiuse durante le feste e i migliori contributori del mese.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Tutto il team ti augura buone feste e un ottimo 2027!</strong></span></p>'
     - align: top
       condition: ( "ES" in contact.LANG )
       dist: '12'
@@ -510,7 +510,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 llega a su fin, y gracias a ti la comunidad Michelin Truckfly está tan viva.</strong> Cada opinión, cada foto y cada aviso ayuda a miles de compañeros a circular mejor. ¡Gracias!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Este mes descubre <strong>cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, los resultados de la pregunta de los Truckers y a los mejores colaboradores del mes.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>¡Todo el equipo te desea felices fiestas y un excelente 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 llega a su fin, y gracias a ti la comunidad Michelin Truckfly está tan viva.</strong> Cada opinión, cada foto y cada aviso ayuda a miles de compañeros a circular mejor. ¡Gracias!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Este mes descubre <strong>cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, un truco para localizar las paradas cerradas en las fiestas y a los mejores colaboradores del mes.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>¡Todo el equipo te desea felices fiestas y un excelente 2027!</strong></span></p>'
     - align: top
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
@@ -560,7 +560,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 is coming to an end, and it’s thanks to you that the Michelin Truckfly community is so alive.</strong> Every review, photo and alert helps thousands of fellow drivers on the road. Thank you!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">This month, find out <strong>how to help your favourite stops win a Michelin Truckfly Award, the results of the Truckers’ question and this month’s top contributors.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>The whole team wishes you happy holidays and a great 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 is coming to an end, and it’s thanks to you that the Michelin Truckfly community is so alive.</strong> Every review, photo and alert helps thousands of fellow drivers on the road. Thank you!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">This month, find out <strong>how to help your favourite stops win a Michelin Truckfly Award, a tip to spot closed stops over the holidays and this month’s top contributors.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>The whole team wishes you happy holidays and a great 2027!</strong></span></p>'
     - align: top
       condition: ( "NL" in contact.LANG )
       dist: '12'
@@ -610,7 +610,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 loopt ten einde, en dankzij jou is de Michelin Truckfly community zo levendig.</strong> Elke review, elke foto en elke melding helpt duizenden collega’s onderweg. Bedankt!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Deze maand ontdek je <strong>hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, de resultaten van de vraag van de Truckers en de topbijdragers van de maand.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Het hele team wenst je fijne feestdagen en een top 2027!</strong></span></p>'
+          content: '<p><span style="color: rgb(0, 0, 0);"><strong>2026 loopt ten einde, en dankzij jou is de Michelin Truckfly community zo levendig.</strong> Elke review, elke foto en elke melding helpt duizenden collega’s onderweg. Bedankt!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Deze maand ontdek je <strong>hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, een tip om gesloten stops tijdens de feestdagen te zien en de topbijdragers van de maand.</strong></span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Het hele team wenst je fijne feestdagen en een top 2027!</strong></span></p>'
     - align: top
       condition: ( "FR" in contact.LANG )
       dist: '12'
@@ -1619,28 +1619,54 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. La question des Truckers</span></h2>
-        - id: c50f9a40-82d8-4c68-9446-ba02508d0f7d
-          title: HTML
-          type: raw-html
+          content: '<h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. L’astuce du mois&nbsp;: repère les arrêts fermés pendant les fêtes</span></h2>'
+        - id: adfc9d33-eb85-41e6-a555-bd30f3c304b4
+          stylable: false
+          title: Paragraph
+          type: text
           layout:
-            320px: {}
+            320px:
+              width: 100%
             default:
-              groupPadding: false
+              align: left
+              margin-bottom: 15px
               padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
               padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
               width: 100%
-          content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Résultats · Question précédente\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              Pour réduire le risque sur la route, quel est selon toi le levier le plus efficace&nbsp;?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un camion bien entretenu</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">52 %</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"52%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Les aides à la conduite</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">42 %</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"42%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Les alertes GPS sur les zones de danger</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">6 %</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"6%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Pour 52&nbsp;% des répondants, un camion bien entretenu passe devant toute autre mesure de sécurité, loin devant les alertes GPS (6&nbsp;%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
-        - id: d5d293a4-18a6-4b47-a549-6cfa532c1ebf
-          title: HTML
-          type: raw-html
+          content: '<p class="default"><br></p><p><span style="color: rgb(0, 0, 0);">Pendant les fêtes, beaucoup d’établissements ferment quelques jours.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Sur la carte Michelin Truckfly, quand un établissement a déclaré sa fermeture, <strong>son marqueur devient transparent</strong>. Et sur sa fiche, <strong>un message en rouge</strong> t’indique qu’il est fermé.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Avant de partir, jette un œil au marqueur&nbsp;:</strong> tu évites un détour pour trouver porte close.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Tu tombes sur un lieu fermé qui n’est pas signalé&nbsp;? Laisse un avis pour prévenir les collègues.</span></p><p><br></p>'
+        - id: 66de72e5-6883-4ec0-9a2a-6d0fc532245a
+          text: '<p><strong><span style="color: rgb(0, 0, 0);">J’ouvre l’appli</span></strong></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
           layout:
-            320px: {}
-            default:
-              padding-bottom: 8px
-              padding-top: 8px
+            320px:
               width: 100%
-          content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Le mois prochain, on parle de...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    En 2026, qu&#39;est-ce qui a le plus contribué à de bonnes conditions de travail sur la route&nbsp;?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              Rendez-vous <strong>le mois prochain</strong> pour découvrir les résultats et répondre à une nouvelle question. À la prochaine sur la route !\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+            default:
+              align: center
+              background-color: '#ffff1a'
+              data-href: https://www.truckfly.com/purchase-gps
+              data-placeholder-href: https://www.truckfly.com/purchase-gps
+              item-height: 42px
+              margin-bottom: 15px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 45%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            text: '<p><strong><span style="color: rgb(0, 0, 0);">J’ouvre l’appli</span></strong></p>'
     - align: top
       condition: ( "IT" in contact.LANG )
       dist: '12'
@@ -1709,27 +1735,54 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. La domanda dei Truckers</span></h2>
-        - id: 072a3419-efee-4016-9b62-831a07e549df
-          title: HTML
-          type: raw-html
+          content: '<h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. Il consiglio del mese: individua le soste chiuse durante le feste</span></h2>'
+        - id: 3e0308ab-8ef0-4990-9c2c-4008113c1492
+          stylable: false
+          title: Paragraph
+          type: text
           layout:
-            320px: {}
+            320px:
+              width: 100%
             default:
+              align: left
+              margin-bottom: 15px
               padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
               padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
               width: 100%
-          content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Risultati · Domanda precedente\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              Per ridurre il rischio su strada, qual è secondo te la leva più efficace?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un camion ben manutenuto</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">52%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"52%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">I sistemi di assistenza alla guida</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">42%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"42%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Gli avvisi GPS sulle zone di pericolo</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">6%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"6%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Per il 52% degli intervistati, un camion ben manutenuto viene prima di qualsiasi altra misura di sicurezza, molto davanti agli avvisi GPS (6%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
-        - id: 6e3bc3df-4488-4fbd-be62-cb4d8314e880
-          title: HTML
-          type: raw-html
+          content: '<p class="default"><br></p><p><span style="color: rgb(0, 0, 0);">Durante le feste, molte strutture chiudono qualche giorno.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Sulla mappa di Michelin Truckfly, quando una struttura ha dichiarato la chiusura, <strong>il suo indicatore diventa trasparente</strong>. E sulla sua scheda, <strong>un messaggio in rosso</strong> ti indica che è chiusa.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Prima di partire, dai un’occhiata all’indicatore:</strong> eviti una deviazione per trovare la porta chiusa.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Trovi un posto chiuso che non è segnalato? Lascia una recensione per avvisare i colleghi.</span></p><p><br></p>'
+        - id: 1ef66456-7811-4778-acdc-a6b3b1a15186
+          text: '<p><strong><span style="color: rgb(0, 0, 0);">Apro l’app</span></strong></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
           layout:
-            320px: {}
-            default:
-              padding-bottom: 8px
-              padding-top: 8px
+            320px:
               width: 100%
-          content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Il mese prossimo parliamo di...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    Nel 2026, cosa ha contribuito di più a buone condizioni di lavoro su strada?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              Appuntamento <strong>il mese prossimo</strong> per scoprire i risultati e rispondere a una nuova domanda. Alla prossima, su strada!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+            default:
+              align: center
+              background-color: '#ffff1a'
+              data-href: https://www.truckfly.com/purchase-gps
+              data-placeholder-href: https://www.truckfly.com/purchase-gps
+              item-height: 42px
+              margin-bottom: 15px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 45%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            text: '<p><strong><span style="color: rgb(0, 0, 0);">Apro l’app</span></strong></p>'
     - align: top
       condition: ( "ES" in contact.LANG )
       dist: '12'
@@ -1798,27 +1851,54 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. La pregunta de los Truckers</span></h2>
-        - id: 733fb51b-eb72-44bf-a56e-97314cb70ef7
-          title: HTML
-          type: raw-html
+          content: '<h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. El truco del mes: localiza las paradas cerradas en las fiestas</span></h2>'
+        - id: 2454eb50-4e15-4faa-905d-2137e77b015e
+          stylable: false
+          title: Paragraph
+          type: text
           layout:
-            320px: {}
+            320px:
+              width: 100%
             default:
+              align: left
+              margin-bottom: 15px
               padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
               padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
               width: 100%
-          content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Resultados · Pregunta anterior\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              Para reducir el riesgo en la carretera, ¿cuál es para ti la palanca más eficaz?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un camión bien mantenido</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">52%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"52%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Las ayudas a la conducción</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">42%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"42%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Las alertas GPS en zonas de peligro</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">6%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"6%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Para el 52&nbsp;% de los encuestados, un camión bien mantenido está por delante de cualquier otra medida de seguridad, muy por encima de las alertas GPS (6&nbsp;%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
-        - id: c8b9d8e9-9b8e-4e71-97f6-a807b4268718
-          title: HTML
-          type: raw-html
+          content: '<p class="default"><br></p><p><span style="color: rgb(0, 0, 0);">En las fiestas, muchos establecimientos cierran unos días.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">En el mapa de Michelin Truckfly, cuando un establecimiento ha declarado su cierre, <strong>su marcador se vuelve transparente</strong>. Y en su ficha, <strong>un mensaje en rojo</strong> te indica que está cerrado.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Antes de salir, echa un vistazo al marcador:</strong> te ahorras un desvío para encontrarte la puerta cerrada.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">¿Te encuentras un sitio cerrado que no está indicado? Deja una opinión para avisar a los compañeros.</span></p><p><br></p>'
+        - id: 76b0ed29-7ef8-42f7-a738-8c7307caaadb
+          text: '<p><strong><span style="color: rgb(0, 0, 0);">Abro la app</span></strong></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
           layout:
-            320px: {}
-            default:
-              padding-bottom: 8px
-              padding-top: 8px
+            320px:
               width: 100%
-          content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              El próximo mes hablamos de...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    En 2026, ¿qué ha contribuido más a unas buenas condiciones de trabajo en la carretera?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              Nos vemos <strong>el próximo mes</strong> para descubrir los resultados y responder a una nueva pregunta. ¡Hasta pronto en la carretera!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+            default:
+              align: center
+              background-color: '#ffff1a'
+              data-href: https://www.truckfly.com/purchase-gps
+              data-placeholder-href: https://www.truckfly.com/purchase-gps
+              item-height: 42px
+              margin-bottom: 15px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 45%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            text: '<p><strong><span style="color: rgb(0, 0, 0);">Abro la app</span></strong></p>'
     - align: top
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
@@ -1887,27 +1967,54 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. The Truckers’ question</span></h2>
-        - id: 01a940c7-b3bf-4f7c-82a3-f1304aa21179
-          title: HTML
-          type: raw-html
+          content: '<h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. Tip of the month: spot closed stops over the holidays</span></h2>'
+        - id: 05a0e6b4-78ea-45df-9604-bfc250d986fc
+          stylable: false
+          title: Paragraph
+          type: text
           layout:
-            320px: {}
+            320px:
+              width: 100%
             default:
+              align: left
+              margin-bottom: 15px
               padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
               padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
               width: 100%
-          content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Results · Previous question\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              To reduce risk on the road, what is the most effective lever in your view?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">A well maintained truck</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">52%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"52%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Driver assistance systems</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">42%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"42%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">GPS alerts on danger zones</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">6%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"6%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              For 52% of respondents, a well maintained truck comes before any other safety measure, far ahead of GPS alerts (6%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
-        - id: 72bd1dc1-0878-4bc8-9917-2f3abfde2657
-          title: HTML
-          type: raw-html
+          content: '<p class="default"><br></p><p><span style="color: rgb(0, 0, 0);">Over the holidays, many places close for a few days.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">On the Michelin Truckfly map, when a place has declared a closure, <strong>its marker turns transparent</strong>. And on its page, <strong>a red message</strong> tells you it’s closed.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Before you set off, check the marker:</strong> you avoid a detour only to find the door shut.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Come across a closed place that isn’t flagged? Leave a review to warn other drivers.</span></p><p><br></p>'
+        - id: 7dabdf9c-100a-4d77-aada-53a3e8ce1b51
+          text: '<p><strong><span style="color: rgb(0, 0, 0);">Open the app</span></strong></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
           layout:
-            320px: {}
-            default:
-              padding-bottom: 8px
-              padding-top: 8px
+            320px:
               width: 100%
-          content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Next month, we’re talking about...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    In 2026, what contributed most to good working conditions on the road?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              See you <strong>next month</strong> to discover the results and answer a new question. See you on the road!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+            default:
+              align: center
+              background-color: '#ffff1a'
+              data-href: https://www.truckfly.com/purchase-gps
+              data-placeholder-href: https://www.truckfly.com/purchase-gps
+              item-height: 42px
+              margin-bottom: 15px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 45%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            text: '<p><strong><span style="color: rgb(0, 0, 0);">Open the app</span></strong></p>'
     - align: top
       condition: ( "NL" in contact.LANG )
       dist: '12'
@@ -1976,27 +2083,54 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: <h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. De vraag van de Truckers</span></h2>
-        - id: 4e7fe492-9dba-40fc-86ed-6de7988a4b7d
-          title: HTML
-          type: raw-html
+          content: '<h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">2. Tip van de maand: zie welke stops dicht zijn tijdens de feestdagen</span></h2>'
+        - id: bd2de187-8dd7-455a-8860-3da704d4e25e
+          stylable: false
+          title: Paragraph
+          type: text
           layout:
-            320px: {}
+            320px:
+              width: 100%
             default:
+              align: left
+              margin-bottom: 15px
               padding-bottom: 0px
+              padding-left: 0px
+              padding-right: 0px
               padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
               width: 100%
-          content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Resultaten · Vorige vraag\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              Wat is volgens jou de meest effectieve maatregel om het risico op de weg te verkleinen?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Een goed onderhouden vrachtwagen</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">52%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"52%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Rijhulpsystemen</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">42%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"42%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Gps-meldingen bij gevarenzones</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">6%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"6%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Voor 52% van de respondenten gaat een goed onderhouden vrachtwagen boven elke andere veiligheidsmaatregel, ver vóór gps-meldingen (6%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
-        - id: 6f594ae9-3be8-42a2-a088-18669ba6187a
-          title: HTML
-          type: raw-html
+          content: '<p class="default"><br></p><p><span style="color: rgb(0, 0, 0);">Tijdens de feestdagen sluiten veel locaties een paar dagen.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Op de kaart van Michelin Truckfly wordt <strong>de marker van een locatie transparant</strong> als die een sluiting heeft doorgegeven. En op de pagina van de locatie zie je <strong>een rood bericht</strong> dat ze dicht is.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Kijk voor vertrek even naar de marker:</strong> zo rij je niet om voor een gesloten deur.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Kom je een gesloten plek tegen die niet gemeld is? Laat een review achter om collega’s te waarschuwen.</span></p><p><br></p>'
+        - id: 81077bed-75c9-41c5-a7c7-ae76480ca8b2
+          text: '<p><strong><span style="color: rgb(0, 0, 0);">Ik open de app</span></strong></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
           layout:
-            320px: {}
-            default:
-              padding-bottom: 8px
-              padding-top: 8px
+            320px:
               width: 100%
-          content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Volgende maand hebben we het over...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    Wat heeft in 2026 het meest bijgedragen aan goede arbeidsomstandigheden op de weg?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              <strong>Volgende maand</strong> ontdek je de resultaten en kun je een nieuwe vraag beantwoorden. Tot ziens op de weg!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+            default:
+              align: center
+              background-color: '#ffff1a'
+              data-href: https://www.truckfly.com/purchase-gps
+              data-placeholder-href: https://www.truckfly.com/purchase-gps
+              item-height: 42px
+              margin-bottom: 15px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 45%
+          content:
+            href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
+            text: '<p><strong><span style="color: rgb(0, 0, 0);">Ik open de app</span></strong></p>'
     - align: top
       condition: ( "FR" in contact.LANG )
       dist: '12'

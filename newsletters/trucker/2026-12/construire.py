@@ -43,19 +43,19 @@ src["subject"] = ('{% if "FR" in contact.LANG %}Merci pour 2026' + ' ' + '! Aid
 # ---------- Intro ----------
 INTRO = {
 "FR": [f"<strong>2026 touche à sa fin, et c’est grâce à toi que la communauté Michelin Truckfly est aussi vivante.</strong> Chaque avis, chaque photo et chaque alerte aide des milliers de collègues à mieux rouler. Merci" + NB + "!",
-       "Ce mois-ci, découvre <strong>comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, les résultats de la question des Truckers et les meilleurs contributeurs du mois.</strong>",
+       "Ce mois-ci, découvre <strong>comment aider tes arrêts préférés à décrocher le Michelin Truckfly Awards, une astuce pour repérer les arrêts fermés pendant les fêtes et les meilleurs contributeurs du mois.</strong>",
        "<strong>Toute l’équipe te souhaite de belles fêtes et une excellente année 2027" + NB + "!</strong>"],
 "IT": ["<strong>Il 2026 volge al termine, ed è grazie a te che la community Michelin Truckfly è così viva.</strong> Ogni recensione, ogni foto e ogni segnalazione aiuta migliaia di colleghi a viaggiare meglio. Grazie!",
-       "Questo mese scopri <strong>come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, i risultati della domanda dei Truckers e i migliori contributori del mese.</strong>",
+       "Questo mese scopri <strong>come aiutare le tue soste preferite a vincere il Michelin Truckfly Awards, un consiglio per individuare le soste chiuse durante le feste e i migliori contributori del mese.</strong>",
        "<strong>Tutto il team ti augura buone feste e un ottimo 2027!</strong>"],
 "ES": ["<strong>2026 llega a su fin, y gracias a ti la comunidad Michelin Truckfly está tan viva.</strong> Cada opinión, cada foto y cada aviso ayuda a miles de compañeros a circular mejor. ¡Gracias!",
-       "Este mes descubre <strong>cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, los resultados de la pregunta de los Truckers y a los mejores colaboradores del mes.</strong>",
+       "Este mes descubre <strong>cómo ayudar a tus paradas favoritas a ganar el Michelin Truckfly Awards, un truco para localizar las paradas cerradas en las fiestas y a los mejores colaboradores del mes.</strong>",
        "<strong>¡Todo el equipo te desea felices fiestas y un excelente 2027!</strong>"],
 "EN": ["<strong>2026 is coming to an end, and it’s thanks to you that the Michelin Truckfly community is so alive.</strong> Every review, photo and alert helps thousands of fellow drivers on the road. Thank you!",
-       "This month, find out <strong>how to help your favourite stops win a Michelin Truckfly Award, the results of the Truckers’ question and this month’s top contributors.</strong>",
+       "This month, find out <strong>how to help your favourite stops win a Michelin Truckfly Award, a tip to spot closed stops over the holidays and this month’s top contributors.</strong>",
        "<strong>The whole team wishes you happy holidays and a great 2027!</strong>"],
 "NL": ["<strong>2026 loopt ten einde, en dankzij jou is de Michelin Truckfly community zo levendig.</strong> Elke review, elke foto en elke melding helpt duizenden collega’s onderweg. Bedankt!",
-       "Deze maand ontdek je <strong>hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, de resultaten van de vraag van de Truckers en de topbijdragers van de maand.</strong>",
+       "Deze maand ontdek je <strong>hoe je je favoriete stops helpt een Michelin Truckfly Award te winnen, een tip om gesloten stops tijdens de feestdagen te zien en de topbijdragers van de maand.</strong>",
        "<strong>Het hele team wenst je fijne feestdagen en een top 2027!</strong>"],
 }
 for r in R[2:7]:
@@ -103,33 +103,45 @@ for r in R[12:17]:
     s[2]["layout"]["default"].update({"canvas-height": "396px", "width": "100%", "type": "absoluteLink"})
     btn(s[3], label, APP)
 
-# ---------- 2. La question des Truckers (ex-section code promo, fond blanc) ----------
-poll = {}
-for x in walk(b2b):
-    c = x.get("content")
-    if x.get("type") == "raw-html" and isinstance(c, str) and ("BLOC RÉSULTATS SONDAGE" in c or "BLOC TEASER" in c):
-        k = "res" if "RÉSULTATS" in c else "tea"
-        poll[(lang(x), k)] = x
-assert len(poll) == 10, poll.keys()
-TU = {  # B2B vouvoie en FR, IT, NL : passage au tutoiement
-"FR": [("selon vous", "selon toi")],  # les % ont déjà l’espace insécable (B2B v8)
-"IT": [("secondo Lei", "secondo te")],
-"NL": [("volgens u", "volgens jou"), ("ontdekt u de resultaten en kunt u", "ontdek je de resultaten en kun je")],
-"ES": [], "EN": [],
+# ---------- 2. L'astuce du mois : marqueur transparent = fermeture temporaire (ex-section code promo, fond blanc) ----------
+TIP = {
+"FR": ("2. L’astuce du mois" + NB + ": repère les arrêts fermés pendant les fêtes",
+       ["Pendant les fêtes, beaucoup d’établissements ferment quelques jours.",
+        "Sur la carte Michelin Truckfly, quand un établissement a déclaré sa fermeture, <strong>son marqueur devient transparent</strong>. Et sur sa fiche, <strong>un message en rouge</strong> t’indique qu’il est fermé.",
+        "<strong>Avant de partir, jette un œil au marqueur" + NB + ":</strong> tu évites un détour pour trouver porte close.",
+        "Tu tombes sur un lieu fermé qui n’est pas signalé" + NB + "? Laisse un avis pour prévenir les collègues."],
+       "J’ouvre l’appli"),
+"IT": ("2. Il consiglio del mese: individua le soste chiuse durante le feste",
+       ["Durante le feste, molte strutture chiudono qualche giorno.",
+        "Sulla mappa di Michelin Truckfly, quando una struttura ha dichiarato la chiusura, <strong>il suo indicatore diventa trasparente</strong>. E sulla sua scheda, <strong>un messaggio in rosso</strong> ti indica che è chiusa.",
+        "<strong>Prima di partire, dai un’occhiata all’indicatore:</strong> eviti una deviazione per trovare la porta chiusa.",
+        "Trovi un posto chiuso che non è segnalato? Lascia una recensione per avvisare i colleghi."],
+       "Apro l’app"),
+"ES": ("2. El truco del mes: localiza las paradas cerradas en las fiestas",
+       ["En las fiestas, muchos establecimientos cierran unos días.",
+        "En el mapa de Michelin Truckfly, cuando un establecimiento ha declarado su cierre, <strong>su marcador se vuelve transparente</strong>. Y en su ficha, <strong>un mensaje en rojo</strong> te indica que está cerrado.",
+        "<strong>Antes de salir, echa un vistazo al marcador:</strong> te ahorras un desvío para encontrarte la puerta cerrada.",
+        "¿Te encuentras un sitio cerrado que no está indicado? Deja una opinión para avisar a los compañeros."],
+       "Abro la app"),
+"EN": ("2. Tip of the month: spot closed stops over the holidays",
+       ["Over the holidays, many places close for a few days.",
+        "On the Michelin Truckfly map, when a place has declared a closure, <strong>its marker turns transparent</strong>. And on its page, <strong>a red message</strong> tells you it’s closed.",
+        "<strong>Before you set off, check the marker:</strong> you avoid a detour only to find the door shut.",
+        "Come across a closed place that isn’t flagged? Leave a review to warn other drivers."],
+       "Open the app"),
+"NL": ("2. Tip van de maand: zie welke stops dicht zijn tijdens de feestdagen",
+       ["Tijdens de feestdagen sluiten veel locaties een paar dagen.",
+        "Op de kaart van Michelin Truckfly wordt <strong>de marker van een locatie transparant</strong> als die een sluiting heeft doorgegeven. En op de pagina van de locatie zie je <strong>een rood bericht</strong> dat ze dicht is.",
+        "<strong>Kijk voor vertrek even naar de marker:</strong> zo rij je niet om voor een gesloten deur.",
+        "Kom je een gesloten plek tegen die niet gemeld is? Laat een review achter om collega’s te waarschuwen."],
+       "Ik open de app"),
 }
-QT = {"FR": "2. La question des Truckers", "IT": "2. La domanda dei Truckers", "ES": "2. La pregunta de los Truckers",
-      "EN": "2. The Truckers’ question", "NL": "2. De vraag van de Truckers"}
 for r in R[17:22]:
-    l = lang(r); s = items(r)
-    s[0]["content"] = f'<h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">{QT[l]}</span></h2>'
-    new = [s[0]]
-    for k in ("res", "tea"):
-        b = copy.deepcopy(poll[(l, k)]); b.pop("condition", None); b["id"] = str(uuid.uuid4())
-        for a, z in TU[l]:
-            b["content"] = b["content"].replace(a, z)
-        new.append(b)
-    r["content"][0]["content"] = new
-    r["condition"] = r["condition"]  # inchangée
+    t, paras, label = TIP[lang(r)]; s2 = items(r)
+    s2[0]["content"] = f'<h2 class="default-heading2"><span style="vertical-align:baseline;font-size:32px;color:rgb(0, 0, 0);">{t}</span></h2>'
+    s2[1]["content"] = '<p class="default"><br></p>' + BR.join(P(x) for x in paras) + BR
+    btn(s2[3], label, APP)
+    del s2[2]  # capture code promo de novembre retirée (à remplacer par une capture du marqueur si dispo)
 
 # ---------- Ancienne section 3 (fêtes, novembre) : supprimée ----------
 del R[22:27]
