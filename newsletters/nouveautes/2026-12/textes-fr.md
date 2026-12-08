@@ -32,7 +32,7 @@ Bouton : Je mets à jour mon appli
 - L'alerte péage : tu es prévenu à l'approche d'un péage, pour te placer sur la bonne voie et préparer ton badge.
 - Street View à l'arrivée : vois ta destination avant d'y arriver.
 - Le nom de la voie toujours affiché en bas de l'écran.
-- Un recalcul d'itinéraire plus efficace après une sortie ratée.
+- Le mode preview : affiche ou masque les établissements autour de ton itinéraire, pour une carte plus lisible et une route mieux visible.
 - Les alertes au choix : garde seulement celles qui te sont utiles.
 
 Bouton : J'ouvre l'appli

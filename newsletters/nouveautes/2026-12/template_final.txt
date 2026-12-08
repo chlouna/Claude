@@ -2044,7 +2044,7 @@ body:
       condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 58054230-90b7-4396-82d8-9e159159266c
+      id: d4bc4446-99f2-4fbd-b79d-e6221ff97ead
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2063,7 +2063,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: db0ab1a5-96e0-4f2a-a848-72e5f7e34f48
+      - id: 7202b775-7251-4239-888d-a598aae91736
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2082,7 +2082,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 72f1735d-4c12-44dc-803d-f1b3aee2bf1d
+        - id: 6372605e-66ff-404d-87a2-73031f4a8018
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2112,7 +2112,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Ta communauté sur la route</span></h3>
-        - id: 26630643-da19-492a-a8cc-4c8907d83622
+        - id: 3216cc72-add3-4a70-9f4b-07a7b07ce059
           stylable: false
           title: Paragraph
           type: text
@@ -2133,7 +2133,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Cette année, Michelin Truckfly est devenu un vrai réseau entre chauffeurs&nbsp;:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Ton Profil Trucker</strong>&nbsp;: ton profil perso, tes avis sur les établissements et tes arrêts préférés.</li><li style="color: rgb(0, 0, 0);"><strong>Tes amis sur l’appli</strong>&nbsp;: ajoute des amis en un appui, vois où ils s’arrêtent et profite de leurs recommandations.</li><li style="color: rgb(0, 0, 0);"><strong>Le fil de la communauté</strong>&nbsp;: retrouve en un coup d’œil l’activité des autres conducteurs, leurs photos, commentaires et recommandations.</li><li style="color: rgb(0, 0, 0);"><strong>Les amis en commun</strong>&nbsp;: retrouve les chauffeurs que tu connais et agrandis ton réseau.</li><li style="color: rgb(0, 0, 0);"><strong>Les likes</strong>&nbsp;: like les photos, commentaires et recommandations des autres, directement depuis le fil.</li><li style="color: rgb(0, 0, 0);"><strong>La langue de ton choix</strong>&nbsp;: change la langue directement dans l’appli (Paramètres &gt; Langue de l’application), sans toucher aux réglages du téléphone.</li></ul>'
-        - id: dc1d6af5-d4f6-4bfb-b5fa-618949a64dbe
+        - id: 872dbf76-f1a5-4620-bf6d-a70dcb3cb00b
           title: Image
           type: image
           layout:
@@ -2151,7 +2151,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec80b492ee872f8d11e02.png
-        - id: d62cd445-e1e3-41fd-8e3f-be2973e569cd
+        - id: 9a43e954-b7e5-4e18-8761-1c1f73b88ad2
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je retrouve mes amis</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2181,7 +2181,7 @@ body:
       condition: ( "IT" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 5d975305-eecc-4ed5-af37-e7fe9cef0a53
+      id: 8d121819-c96c-4fbf-86f5-93fbeaff4fc4
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2200,7 +2200,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 13780b05-953b-48e0-871b-9013bb462f39
+      - id: 0fe624ee-9061-4cff-89b5-7956ef6aa89d
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2219,7 +2219,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: f92f4a2b-49e8-4e8e-b50e-cbd1937ba1ef
+        - id: 02781144-f06f-4485-a908-3cbf7f3ae133
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2249,7 +2249,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">La tua community sulla strada</span></h3>
-        - id: e35ebc5d-d0fe-4cae-b584-f9d22b627aa3
+        - id: 15d5db70-38a0-488c-8386-4a91fa6fddde
           stylable: false
           title: Paragraph
           type: text
@@ -2270,7 +2270,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Quest’anno Michelin Truckfly è diventata una vera rete tra autisti:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Il tuo Profilo Trucker</strong>: il tuo profilo personale, le tue recensioni sulle strutture e le tue soste preferite.</li><li style="color: rgb(0, 0, 0);"><strong>I tuoi amici nell’app</strong>: aggiungi amici con un tocco, vedi dove si fermano e approfitta dei loro consigli.</li><li style="color: rgb(0, 0, 0);"><strong>Il feed della community</strong>: vedi a colpo d’occhio l’attività degli altri autisti, le loro foto, i commenti e i consigli.</li><li style="color: rgb(0, 0, 0);"><strong>Gli amici in comune</strong>: ritrova gli autisti che conosci e allarga la tua rete.</li><li style="color: rgb(0, 0, 0);"><strong>I like</strong>: metti like a foto, commenti e consigli degli altri, direttamente dal feed.</li><li style="color: rgb(0, 0, 0);"><strong>La lingua che vuoi</strong>: cambia la lingua direttamente nell’app (Impostazioni &gt; Lingua dell’app), senza toccare le impostazioni del telefono.</li></ul>'
-        - id: 5aea1529-9d31-4f41-9df6-9bd7e83d03d9
+        - id: 0b7289ab-957e-4259-b0bc-dd7c18b25360
           title: Image
           type: image
           layout:
@@ -2288,7 +2288,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec8c5492ee872f8d11eab.png
-        - id: 1a4080a4-84b0-433b-9e7c-7d610b18da6a
+        - id: 70848880-1e7b-42d0-8f2e-bc00e3384307
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Ritrovo i miei amici</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2318,7 +2318,7 @@ body:
       condition: ( "ES" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 173b7ed0-895e-49fb-a4e6-dc80c59b11dd
+      id: d6993556-2c9f-4757-a668-00c07493e88e
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2337,7 +2337,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: d74ae628-9a0c-4595-9254-790a0a530e9a
+      - id: 2c80db56-ac2b-49a5-8a45-58c583ffb322
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2356,7 +2356,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 17dc54e4-6fd9-40dc-a687-0697ae3cedb4
+        - id: f718f215-6c35-4a3b-99f4-0aa4316ae997
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2386,7 +2386,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Tu comunidad en la carretera</span></h3>
-        - id: fdabb1aa-fa14-4c37-991d-35cf5d7e9491
+        - id: 4bd15829-4c69-48e4-8a2d-6467b5e0319b
           stylable: false
           title: Paragraph
           type: text
@@ -2407,7 +2407,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Este año, Michelin Truckfly se ha convertido en una verdadera red entre conductores:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Tu Perfil Trucker</strong>: tu perfil personal, tus opiniones sobre los establecimientos y tus paradas favoritas.</li><li style="color: rgb(0, 0, 0);"><strong>Tus amigos en la app</strong>: añade amigos con un toque, mira dónde paran y aprovecha sus recomendaciones.</li><li style="color: rgb(0, 0, 0);"><strong>El feed de la comunidad</strong>: ve de un vistazo la actividad de los demás conductores, sus fotos, comentarios y recomendaciones.</li><li style="color: rgb(0, 0, 0);"><strong>Los amigos en común</strong>: encuentra a los conductores que conoces y amplía tu red.</li><li style="color: rgb(0, 0, 0);"><strong>Los likes</strong>: da like a las fotos, comentarios y recomendaciones de los demás, directamente desde el feed.</li><li style="color: rgb(0, 0, 0);"><strong>El idioma que quieras</strong>: cambia el idioma directamente en la app (Ajustes &gt; Idioma de la aplicación), sin tocar la configuración del teléfono.</li></ul>'
-        - id: 933c912e-71a4-404d-99cb-d10986e7890e
+        - id: a281e829-7078-4733-b829-3793729c258a
           title: Image
           type: image
           layout:
@@ -2425,7 +2425,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec9c806d56610eeca413b.png
-        - id: 6615f652-604a-478e-bc41-7621b1977f68
+        - id: 4d910777-9b68-45e7-a855-e298561b13f0
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Encuentro a mis amigos</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2455,7 +2455,7 @@ body:
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
       gutter: 30px
-      id: 5f70ffcf-01df-4e11-ac73-4092cf9fbd64
+      id: bb574037-998e-4065-af4c-68b8cb7f18da
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2474,7 +2474,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 8cc074b2-6799-450f-bbce-3837b57490dd
+      - id: 9d3170e2-fee8-49c5-bf78-097c371bfa69
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2493,7 +2493,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: cb927bdd-1cde-4f69-ab24-093aa7d3eb71
+        - id: 1fe97e14-b1de-46b4-b6b0-b69f1ac94ffa
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2523,7 +2523,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Your community on the road</span></h3>
-        - id: a283058f-a892-4bde-9479-a0a8f5ef1f19
+        - id: 56d21551-0ee2-4f36-9e74-dd91737c0f37
           stylable: false
           title: Paragraph
           type: text
@@ -2544,7 +2544,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">This year, Michelin Truckfly became a real network between drivers:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Your Trucker Profile</strong>: your own profile, your reviews of places and your favourite stops.</li><li style="color: rgb(0, 0, 0);"><strong>Your friends in the app</strong>: add friends in one tap, see where they stop and benefit from their recommendations.</li><li style="color: rgb(0, 0, 0);"><strong>The community feed</strong>: see other drivers’ activity at a glance, with their photos, comments and recommendations.</li><li style="color: rgb(0, 0, 0);"><strong>Mutual friends</strong>: find drivers you know and grow your network.</li><li style="color: rgb(0, 0, 0);"><strong>Likes</strong>: like other drivers’ photos, comments and recommendations, straight from the feed.</li><li style="color: rgb(0, 0, 0);"><strong>The language of your choice</strong>: change the language right in the app (Settings &gt; App language), without touching your phone settings.</li></ul>'
-        - id: 848a917e-daa0-4e10-a645-d8acb40bd81f
+        - id: 1e4fddf3-f332-4545-b1e1-f2c578a8b9e7
           title: Image
           type: image
           layout:
@@ -2562,7 +2562,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec863112920476021e99e.png
-        - id: 7feff270-f6eb-4bab-be7d-ecab2a8cb279
+        - id: 63b721ad-3464-4cc3-9427-425e6761c0f1
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Find my friends</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -2592,7 +2592,7 @@ body:
       condition: ( "NL" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 2dba12c8-8e2f-48dc-a5ee-be891640178e
+      id: d720b817-192c-441c-af9b-1e3260c0f11a
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -2611,7 +2611,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 721b3135-809a-4eec-b0ea-d9b326fd62ed
+      - id: da2f9422-9b41-402b-85ee-c08dc2fa4a1b
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -2630,7 +2630,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: a728059a-e21a-4335-82ed-eb2298ce6a24
+        - id: d755deaa-62fd-4a55-8b4b-eeee314d192b
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -2660,7 +2660,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(6, 24, 102);">Jouw community onderweg</span></h3>
-        - id: 19fad1e3-8357-4234-9320-2f209e931e74
+        - id: 1427775e-3b05-4f6e-8816-7e6eee4e54b4
           stylable: false
           title: Paragraph
           type: text
@@ -2681,7 +2681,7 @@ body:
               valign: top
               width: 100%
           content: '<p><span style="color: rgb(0, 0, 0);">Dit jaar werd Michelin Truckfly een echt netwerk tussen chauffeurs:</span></p><ul><li style="color: rgb(0, 0, 0);"><strong>Je Truckerprofiel</strong>: je eigen profiel, je reviews van locaties en je favoriete stops.</li><li style="color: rgb(0, 0, 0);"><strong>Je vrienden in de app</strong>: voeg vrienden toe met één tik, zie waar ze stoppen en profiteer van hun aanbevelingen.</li><li style="color: rgb(0, 0, 0);"><strong>De communityfeed</strong>: zie in één oogopslag de activiteit van andere chauffeurs, met hun foto’s, reacties en aanbevelingen.</li><li style="color: rgb(0, 0, 0);"><strong>Gemeenschappelijke vrienden</strong>: vind chauffeurs die je kent en breid je netwerk uit.</li><li style="color: rgb(0, 0, 0);"><strong>Likes</strong>: like foto’s, reacties en aanbevelingen van anderen, rechtstreeks vanuit de feed.</li><li style="color: rgb(0, 0, 0);"><strong>De taal die jij wilt</strong>: wijzig de taal direct in de app (Instellingen &gt; Taal van de app), zonder je telefooninstellingen aan te passen.</li></ul>'
-        - id: 65e6e894-05e9-4219-a11c-1e3af9cba74c
+        - id: 1734fa27-ca3f-4b92-8045-303feaaaa25e
           title: Image
           type: image
           layout:
@@ -2699,7 +2699,7 @@ body:
           content:
             href: https://truckflyapp.onelink.me/2ysq/r4vkfd60
             src: https://img.mailinblue.com/4222425/images/content_library/original/6afec9eb492ee872f8d11f7b.png
-        - id: 925ea053-0b27-4285-b5dd-117cca02cd91
+        - id: 34673946-c1a8-4043-8c12-00170acc664a
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Ik vind mijn vrienden</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
           title: Bouton
@@ -3231,7 +3231,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Le multi-étapes</strong>&nbsp;: ajoute plusieurs étapes à un même itinéraire.</li><li style="color: rgb(0, 0, 0);"><strong>L’alerte péage</strong>&nbsp;: tu es prévenu à l’approche d’un péage, pour te placer sur la bonne voie et préparer ton badge.</li><li style="color: rgb(0, 0, 0);"><strong>Street View à l’arrivée</strong>&nbsp;: vois ta destination avant d’y arriver.</li><li style="color: rgb(0, 0, 0);"><strong>Le nom de la voie</strong> toujours affiché en bas de l’écran.</li><li style="color: rgb(0, 0, 0);"><strong>Un recalcul d’itinéraire plus efficace</strong> après une sortie ratée.</li><li style="color: rgb(0, 0, 0);"><strong>Les alertes au choix</strong>&nbsp;: garde seulement celles qui te sont utiles.</li></ul>'
+          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Le multi-étapes</strong>&nbsp;: ajoute plusieurs étapes à un même itinéraire.</li><li style="color: rgb(0, 0, 0);"><strong>L’alerte péage</strong>&nbsp;: tu es prévenu à l’approche d’un péage, pour te placer sur la bonne voie et préparer ton badge.</li><li style="color: rgb(0, 0, 0);"><strong>Street View à l’arrivée</strong>&nbsp;: vois ta destination avant d’y arriver.</li><li style="color: rgb(0, 0, 0);"><strong>Le nom de la voie</strong> toujours affiché en bas de l’écran.</li><li style="color: rgb(0, 0, 0);"><strong>Le mode preview</strong>&nbsp;: affiche ou masque les établissements autour de ton itinéraire, pour une carte plus lisible et une route mieux visible.</li><li style="color: rgb(0, 0, 0);"><strong>Les alertes au choix</strong>&nbsp;: garde seulement celles qui te sont utiles.</li></ul>'
         - id: 3d4cb890-5134-4b24-ac2f-86291df59ef8
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je lance mon GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -3353,7 +3353,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Il multi-tappa</strong>: aggiungi più tappe allo stesso itinerario.</li><li style="color: rgb(0, 0, 0);"><strong>L’avviso casello</strong>: vieni avvisato quando ti avvicini a un casello, per metterti sulla corsia giusta e preparare il telepedaggio.</li><li style="color: rgb(0, 0, 0);"><strong>Street View all’arrivo</strong>: vedi la tua destinazione prima di arrivarci.</li><li style="color: rgb(0, 0, 0);"><strong>Il nome della strada</strong> sempre visibile in basso sullo schermo.</li><li style="color: rgb(0, 0, 0);"><strong>Un ricalcolo del percorso più efficace</strong> dopo un’uscita mancata.</li><li style="color: rgb(0, 0, 0);"><strong>Gli avvisi a scelta</strong>: tieni solo quelli che ti sono utili.</li></ul>'
+          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Il multi-tappa</strong>: aggiungi più tappe allo stesso itinerario.</li><li style="color: rgb(0, 0, 0);"><strong>L’avviso casello</strong>: vieni avvisato quando ti avvicini a un casello, per metterti sulla corsia giusta e preparare il telepedaggio.</li><li style="color: rgb(0, 0, 0);"><strong>Street View all’arrivo</strong>: vedi la tua destinazione prima di arrivarci.</li><li style="color: rgb(0, 0, 0);"><strong>Il nome della strada</strong> sempre visibile in basso sullo schermo.</li><li style="color: rgb(0, 0, 0);"><strong>La modalità preview</strong>: mostra o nascondi le strutture intorno al tuo itinerario, per una mappa più leggibile e un percorso più visibile.</li><li style="color: rgb(0, 0, 0);"><strong>Gli avvisi a scelta</strong>: tieni solo quelli che ti sono utili.</li></ul>'
         - id: 94f722af-464e-4010-bcc8-ad278d032a39
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Avvio il mio GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -3475,7 +3475,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>El multietapa</strong>: añade varias etapas a un mismo itinerario.</li><li style="color: rgb(0, 0, 0);"><strong>La alerta de peaje</strong>: te avisa cuando te acercas a un peaje, para colocarte en el carril correcto y preparar tu telepeaje.</li><li style="color: rgb(0, 0, 0);"><strong>Street View a la llegada</strong>: mira tu destino antes de llegar.</li><li style="color: rgb(0, 0, 0);"><strong>El nombre de la vía</strong> siempre visible en la parte inferior de la pantalla.</li><li style="color: rgb(0, 0, 0);"><strong>Un recálculo de ruta más eficaz</strong> después de una salida perdida.</li><li style="color: rgb(0, 0, 0);"><strong>Las alertas a tu elección</strong>: quédate solo con las que te sirven.</li></ul>'
+          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>El multietapa</strong>: añade varias etapas a un mismo itinerario.</li><li style="color: rgb(0, 0, 0);"><strong>La alerta de peaje</strong>: te avisa cuando te acercas a un peaje, para colocarte en el carril correcto y preparar tu telepeaje.</li><li style="color: rgb(0, 0, 0);"><strong>Street View a la llegada</strong>: mira tu destino antes de llegar.</li><li style="color: rgb(0, 0, 0);"><strong>El nombre de la vía</strong> siempre visible en la parte inferior de la pantalla.</li><li style="color: rgb(0, 0, 0);"><strong>El modo preview</strong>: muestra u oculta los establecimientos alrededor de tu itinerario, para un mapa más claro y una ruta más visible.</li><li style="color: rgb(0, 0, 0);"><strong>Las alertas a tu elección</strong>: quédate solo con las que te sirven.</li></ul>'
         - id: 38d84a4c-6448-4386-8429-e47dfc3d787e
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Abro mi GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -3598,7 +3598,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Multi-stop routes</strong>: add several stops to the same route.</li><li style="color: rgb(0, 0, 0);"><strong>The toll alert</strong>: you’re warned as you approach a toll, so you can get in the right lane and have your toll tag ready.</li><li style="color: rgb(0, 0, 0);"><strong>Street View on arrival</strong>: see your destination before you get there.</li><li style="color: rgb(0, 0, 0);"><strong>The road name</strong> always shown at the bottom of the screen.</li><li style="color: rgb(0, 0, 0);"><strong>Smarter rerouting</strong> after a missed exit.</li><li style="color: rgb(0, 0, 0);"><strong>Alerts your way</strong>: keep only the ones that are useful to you.</li></ul>'
+          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Multi-stop routes</strong>: add several stops to the same route.</li><li style="color: rgb(0, 0, 0);"><strong>The toll alert</strong>: you’re warned as you approach a toll, so you can get in the right lane and have your toll tag ready.</li><li style="color: rgb(0, 0, 0);"><strong>Street View on arrival</strong>: see your destination before you get there.</li><li style="color: rgb(0, 0, 0);"><strong>The road name</strong> always shown at the bottom of the screen.</li><li style="color: rgb(0, 0, 0);"><strong>Preview mode</strong>: show or hide the places around your route, for a clearer map and a better view of the road.</li><li style="color: rgb(0, 0, 0);"><strong>Alerts your way</strong>: keep only the ones that are useful to you.</li></ul>'
         - id: 7010f1ce-481d-4912-95db-5afcb3c8017f
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Open my GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -3721,7 +3721,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Meerdere tussenstops</strong>: voeg meerdere stops toe aan dezelfde route.</li><li style="color: rgb(0, 0, 0);"><strong>De tolwaarschuwing</strong>: je krijgt een melding als je een tolpoort nadert, zodat je op tijd de juiste rijstrook kiest en je tolbadge klaar hebt.</li><li style="color: rgb(0, 0, 0);"><strong>Street View bij aankomst</strong>: zie je bestemming voordat je er bent.</li><li style="color: rgb(0, 0, 0);"><strong>De straatnaam</strong> altijd onderaan in beeld.</li><li style="color: rgb(0, 0, 0);"><strong>Slimmer herberekenen</strong> na een gemiste afrit.</li><li style="color: rgb(0, 0, 0);"><strong>Meldingen naar keuze</strong>: houd alleen de meldingen die je nuttig vindt.</li></ul>'
+          content: '<ul><li style="color: rgb(0, 0, 0);"><strong>Meerdere tussenstops</strong>: voeg meerdere stops toe aan dezelfde route.</li><li style="color: rgb(0, 0, 0);"><strong>De tolwaarschuwing</strong>: je krijgt een melding als je een tolpoort nadert, zodat je op tijd de juiste rijstrook kiest en je tolbadge klaar hebt.</li><li style="color: rgb(0, 0, 0);"><strong>Street View bij aankomst</strong>: zie je bestemming voordat je er bent.</li><li style="color: rgb(0, 0, 0);"><strong>De straatnaam</strong> altijd onderaan in beeld.</li><li style="color: rgb(0, 0, 0);"><strong>De previewmodus</strong>: toon of verberg de locaties rond je route, voor een overzichtelijkere kaart en een beter zicht op de weg.</li><li style="color: rgb(0, 0, 0);"><strong>Meldingen naar keuze</strong>: houd alleen de meldingen die je nuttig vindt.</li></ul>'
         - id: e29be224-2d85-4225-b797-e24f12c9fdc8
           text: '<p><span style="color: rgb(0, 0, 0);"><strong>Ik open mijn GPS</strong></span></p>'
           thumbnail: /assets/img/editor/element_button.svg
@@ -3752,7 +3752,7 @@ body:
       condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: cb2e1410-6846-401a-9f58-3ed485446698
+      id: 2f0b71ab-3f3b-4e16-a9e6-2ae8f8389708
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -3776,7 +3776,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: aacf030c-cace-441c-900d-2719181938d2
+      - id: c7986d29-14b8-4553-9d14-6fdcb98d09ae
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -3795,7 +3795,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 56418c1d-8cf4-42fb-99f4-8d933f146435
+        - id: 68717697-580a-4808-a302-04ba94d597e4
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -3825,7 +3825,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Ce qui t’attend en 2027 👀</span></h3>
-        - id: f2d309a6-7a52-458a-ae22-1275cef05edf
+        - id: eb124fa0-9f81-4cf6-8237-4ab5b27bd716
           stylable: false
           title: Paragraph
           type: text
@@ -3850,7 +3850,7 @@ body:
       condition: ( "IT" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: ec5910ea-3daf-4c5f-b189-df66516990c8
+      id: 24431120-5d5f-4df6-93d7-04dec005d820
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -3873,7 +3873,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: 0f2d8bc2-5d8c-4f13-b792-9638cb8e476c
+      - id: 75faf3cd-4b00-4d88-b197-0a52e1142c3e
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -3892,7 +3892,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 02e47d93-60a4-40a7-8c90-06ff805def64
+        - id: cb0c22e2-6744-4cfe-9979-7b3e04917287
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -3922,7 +3922,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Ecco cosa ti aspetta nel 2027 👀</span></h3>
-        - id: be733806-6ef0-44b1-9010-ca48fbb4a9af
+        - id: e5293210-98ec-4913-8ad6-0e12895f17ac
           stylable: false
           title: Paragraph
           type: text
@@ -3947,7 +3947,7 @@ body:
       condition: ( "ES" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 25c4da94-d230-4c76-9c00-42cb68267d4f
+      id: 2ab43917-24d5-4939-a10c-a59d888f75c0
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -3970,7 +3970,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: a570b1de-b4bb-4764-8620-e86593423d11
+      - id: fe364527-6672-4fd1-9179-afed91fbce44
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -3989,7 +3989,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 0feedcc0-301c-4fe9-a2c6-3b4f6ef6614c
+        - id: e958c12c-16b5-464d-a023-dcd6c39a2fad
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -4019,7 +4019,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Lo que te espera en 2027 👀</span></h3>
-        - id: 3d7b1618-ea1f-4ab0-9576-f54512cc8574
+        - id: 08222a27-6318-4e97-887c-a0da9e165f77
           stylable: false
           title: Paragraph
           type: text
@@ -4044,7 +4044,7 @@ body:
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
       gutter: 30px
-      id: 757ae507-bf98-4114-9ac1-2f776591dfd0
+      id: c02ff905-18cb-4d87-ab2e-647c3f411bc8
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -4068,7 +4068,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: cea566fd-c99d-4da5-8c28-2e1c549c0e4d
+      - id: b9869d75-9175-4d97-acb8-d6ef90e1222c
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -4087,7 +4087,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 5f8477db-9d22-43ea-a2a3-594a3f97cc9a
+        - id: 9a882774-22e3-4372-9b48-17fc7a953fda
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -4117,7 +4117,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">What’s coming in 2027 👀</span></h3>
-        - id: 31bf3e70-705b-487d-8edc-8557b4494dc3
+        - id: d6d15d70-af73-4aa9-bce9-e2594096ec44
           stylable: false
           title: Paragraph
           type: text
@@ -4142,7 +4142,7 @@ body:
       condition: ( "NL" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 709b92da-0033-4119-9fa0-f0deb0defc91
+      id: 8245c86a-376f-4b65-984e-f53e31678def
       moduleName: image-text
       sectionName: Text and Image 2
       stylable: false
@@ -4166,7 +4166,7 @@ body:
           width: 100%
           background-color: '#061866'
       content:
-      - id: 67f30cde-aa40-49af-bae9-d3088c6cf65b
+      - id: f9463508-2618-46f5-80e5-7d9c9ed45d33
         imagelabel: Select a content type
         isEmpty: false
         label: Drop content here
@@ -4185,7 +4185,7 @@ body:
             removePadding: false
             valign: top
         content:
-        - id: 0c8e12ad-9af7-4a23-b353-0327505c7bc7
+        - id: ffd89718-becf-47e5-ba99-c119e0c2cd81
           moduleName: text-title
           stylable: false
           thumbnail: /assets/img/editor/element-title.svg
@@ -4215,7 +4215,7 @@ body:
               valign: top
               width: 100%
           content: <h3 class="default-heading3"><span style="font-style:normal;text-decoration:none;font-weight:700;color:rgb(255, 255, 26);">Wat je in 2027 te wachten staat 👀</span></h3>
-        - id: eb540aeb-0e18-401d-b3b7-222359e60083
+        - id: 4a4e7f9e-13ad-4ff5-a4ad-ab4050d31327
           stylable: false
           title: Paragraph
           type: text
@@ -4240,7 +4240,7 @@ body:
       condition: ( "FR" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 0c5cfb74-6dd2-414a-81d9-325f741561db
+      id: 9a0cf5d6-8c41-461b-8d5d-46d16a88ad78
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4261,7 +4261,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: d1877895-3143-4ef7-a127-2989e0ba498f
+      - id: d48718b4-2492-438c-96a8-8b715b4d644f
         isEmpty: false
         stylable: false
         title: Column
@@ -4273,7 +4273,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 94e7435a-8828-4a72-b570-43955e559b0b
+        - id: f46ace10-aa18-496e-9c2c-5f6105c8233d
           stylable: false
           title: Paragraph
           type: text
@@ -4298,7 +4298,7 @@ body:
       condition: ( "IT" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 50071b3d-fc40-4c97-b61f-f561a6421f42
+      id: 25b02ff9-a74b-4ce0-bf3a-c7a93c1ca7b2
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4319,7 +4319,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 451cc358-b2ed-493b-ad96-13f870d54b97
+      - id: bcb0944e-2ad3-437f-84dc-c3a8f1519319
         isEmpty: false
         stylable: false
         title: Column
@@ -4331,7 +4331,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 494177e6-115e-4330-b1c1-edf3b30593b7
+        - id: 1d1a7bc0-5a51-4a68-b3f2-45d01b356957
           stylable: false
           title: Paragraph
           type: text
@@ -4356,7 +4356,7 @@ body:
       condition: ( "ES" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 38b8afdc-d944-4445-b17e-2fd3fdae14b7
+      id: f8e9df3d-ff19-4e46-bdcd-7d2d4298bdfd
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4377,7 +4377,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: a924180f-ea13-46f6-9518-2b0c7059205e
+      - id: eb60496d-5871-4a05-92a0-669761c86fc7
         isEmpty: false
         stylable: false
         title: Column
@@ -4389,7 +4389,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 10bc0265-5422-4ece-b7af-b041f520a9a4
+        - id: 7ec3d449-a6b2-460a-b67f-fb95ace35204
           stylable: false
           title: Paragraph
           type: text
@@ -4414,7 +4414,7 @@ body:
       condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
       dist: '12'
       gutter: 30px
-      id: 39d5d21b-8946-4366-b6e0-5314531f17c9
+      id: 0e0662cb-cc83-4ba7-8c6f-a3ad73c9998f
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4435,7 +4435,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: 4e00e454-ff15-4c62-be35-05961689ba44
+      - id: 718f446d-33bd-4aa9-b7d3-b34e2fa4df79
         isEmpty: false
         stylable: false
         title: Column
@@ -4447,7 +4447,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: 8214137b-cbcf-48b4-a140-b54fa70c13d1
+        - id: 6a90a41e-27c4-485f-87fb-31b9a3eb0725
           stylable: false
           title: Paragraph
           type: text
@@ -4472,7 +4472,7 @@ body:
       condition: ( "NL" in contact.LANG )
       dist: '12'
       gutter: 30px
-      id: 5d6e4f28-4b60-41f5-b541-abf8fc653e21
+      id: 86a658b6-6c2d-4531-8172-84798fa26d1d
       moduleName: grid-row12
       stylable: false
       thumbnail: /assets/img/editor/grid_12.svg
@@ -4493,7 +4493,7 @@ body:
           valign: top
           width: 100%
       content:
-      - id: a1cf68b8-47ae-438b-9bd1-1a7b9317e04f
+      - id: 8d9bf02f-420b-4503-9728-4231802e438f
         isEmpty: false
         stylable: false
         title: Column
@@ -4505,7 +4505,7 @@ body:
             padding-right: 0px
             valign: top
         content:
-        - id: c9171cfa-6919-4d8e-9acc-5cd41a3dafc7
+        - id: 00e91d3f-08b3-48cb-84e1-621ba314615d
           stylable: false
           title: Paragraph
           type: text
