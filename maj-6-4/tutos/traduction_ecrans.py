@@ -204,11 +204,58 @@ def pc(v, total):
     return f"{v / total * 100:.3f}%"
 
 
+# Captures anglaises (« -en.png ») traduites en français pour les tutos FR (nouveautés de décembre).
+TRAD_EN_FR = dict(
+    depuis="Membre depuis 2024", amis_p="Amis", amis="Amis", partager="Partager", camion="Camion actuel",
+    van="Fourgon · 2024", surnom="Surnom : “Truck 1”", trouve="Retrouvez vos amis routiers",
+    connecte="Connectez-vous aux routiers que vous connaissez déjà", synchro="Synchroniser", ajouter="Ajouter",
+    activite="Activité", st_gps="avec le GPS Truckfly", st_lieux="Lieux visités", st_avis="Avis", st_note="Note moyenne",
+    ajoute_r="Ajouté il y a 35 secondes par un routier.", accident="Accident - 120 m", actuel="Toujours d’actualité ?",
+    toujours="✓&nbsp;Toujours là", ignorer="✕&nbsp;Ignorer",
+    ajoute_m="Ajouté il y a 34 minutes par Michelin", freinages="Freinages brusques fréquents - 90 m",
+    attention="Attention aux freinages brusques.",
+)
+ZONES_EN = {
+    "camion-profil-en.png": [
+        ("depuis", 112, 124, 78, 10, "gx", 7.2, 400, "#9a9aa8"),
+        ("amis_p", 115, 141, 22, 9, "gx", 6, 400, "#9a9aa8"),
+        ("amis", 82.4, 164, 50, 12, "c", 7.5, 700, "#fff"),
+        ("partager", 182, 164, 46, 12, "c", 7.5, 700, "#0a1a6b"),
+        ("camion", 29, 195, 70, 11, "gx", 7.5, 700, "#000"),
+        ("van", 86, 228, 84, 13, "gx", 10, 400, "#000"),
+        ("surnom", 86, 241, 80, 10, "gx", 6, 400, "#a0a0aa"),
+        ("trouve", 55, 278, 95, 22, "bc", 7.6, 700, "#fff"),
+        ("connecte", 37, 308, 112, 20, "bc", 6.6, 400, "#fff"),
+        ("synchro", 92, 344, 80, 14, "c", 7.4, 700, "#0a1a6b"),
+        ("ajouter", 222, 344, 36, 14, "c", 7.4, 700, "#fff"),
+        ("activite", 29, 384, 50, 11, "gx", 7.5, 700, "#000"),
+    ],
+    "camion-plein-ecran-en.png": [("van", 139, 50, 70, 12, "c", 8.5, 600, "#fff")],
+    "alerte-vote-en.png": [
+        ("ajoute_r", 19, 352, 150, 9, "gx", 5.6, 400, "#6a6a72"),
+        ("accident", 61, 372, 100, 14, "gx", 10.5, 400, "#000"),
+        ("actuel", 61, 386, 80, 9, "gx", 6, 400, "#9a9aa2"),
+        ("toujours", 75, 424, 84, 16, "c", 7.4, 700, "#0a1a6b"),
+        ("ignorer", 184, 424, 64, 16, "c", 7.4, 700, "#fff"),
+    ],
+    "alerte-sans-vote-en.png": [
+        ("ajoute_m", 42, 380, 140, 9, "gx", 5.6, 400, "#6a6a72"),
+        ("freinages", 78, 402, 180, 16, "gx", 9, 400, "#000"),
+        ("attention", 46, 437, 120, 9, "gx", 6, 400, "#9a9aa2"),
+    ],
+}
+ZONES.update(ZONES_EN)
+
 def calques(image, lang):
     """HTML des libellés traduits pour une capture, ou chaîne vide (français ou capture sans zone)."""
-    if lang not in TRAD or image not in ZONES:
+    if image in ZONES_EN:  # capture anglaise : traduite en français pour la version FR
+        if lang != "fr":
+            return ""
+        t = TRAD_EN_FR
+    elif lang not in TRAD or image not in ZONES:
         return ""
-    t = {**TRAD[lang], **TRAD_SV.get(lang, {}), **TRAD_AL.get(lang, {})}
+    else:
+        t = {**TRAD[lang], **TRAD_SV.get(lang, {}), **TRAD_AL.get(lang, {})}
     L, H = _image(image).size
     html = ""
     for zone in ZONES[image]:

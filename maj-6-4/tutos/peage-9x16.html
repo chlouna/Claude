@@ -56,9 +56,10 @@ h1 { font-family: "Bib", sans-serif; font-weight: 700; font-size: var(--titre); 
 
 :root { --w: 540px; --h: 960px; --titre: 42px; --titre-fin: 50px; --sous: 24px; --pastille: 50px; --marge: 60px; }
 /* Texte et téléphone empilés, espaces égaux en haut, entre les deux et en bas ; marges de sécurité sur les côtés. */
-.scene:not(.seul) { display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 20px 60px; }
+/* Texte plus bas qu'avant : en haut, l'interface d'Instagram ou de Facebook recouvre environ 13 % de l'écran. */
+.scene:not(.seul) { display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 118px 60px 40px; }
 .scene:not(.seul) .texte { position: relative; align-items: center; text-align: center; gap: 12px; }
-.tel { position: relative; height: 560px; flex: none; }
+.tel { position: relative; height: 530px; flex: none; }
 .cta { margin-top: 40px; padding: 0 30px; height: 64px; border-radius: 16px; background: #FFFF1A; color: #000;
   display: inline-flex; align-items: center; font-family: "Inter", sans-serif; font-weight: 700; font-size: 22px; }
 @keyframes pouls { 50% { transform: scale(1.05); } }

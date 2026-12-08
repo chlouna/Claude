@@ -122,6 +122,22 @@ VIDEOS = {
          "amis-commun-liste-fr.png", [("zoom", 40, 45, 1.35, 8.3, 11.6)]),
         (12, 15.6, "bleu", None, "Agrandis ton réseau sur la route&nbsp;!", None, None, []),
     ]),
+    # Nouveautés de décembre (captures anglaises, libellés traduits en français par traduction_ecrans.py).
+    "camion-plein-ecran": dict(duree=15.6, scenes=[
+        (0, 3.6, "bleu", None, "Nouveau&nbsp;: vois le camion de tes collègues en grand", None, "camion-plein-ecran-en.png", []),
+        (3.6, 7.8, "clair", 1, "Ouvre le profil d’un ami", "puis appuie sur son camion", "camion-profil-en.png",
+         [("zoom", 50, 46, 1.4, 3.9, 7.4), ("tap", 24, 45.5, 5.3)]),
+        (7.8, 12, "clair", 2, "Son camion s’affiche en plein écran", None, "camion-plein-ecran-en.png", []),
+        (12, 15.6, "bleu", None, "Vois-le de plus près&nbsp;!", None, None, []),
+    ]),
+    "vote-alertes": dict(duree=16, scenes=[
+        (0, 3.6, "bleu", None, "Nouveau&nbsp;: des alertes plus simples en navigation", None, "alerte-vote-en.png", []),
+        (3.6, 8.2, "clair", 1, "Une alerte de la communauté&nbsp;?", "dis si elle est toujours là, en un tap", "alerte-vote-en.png",
+         [("zoom", 50, 80, 1.5, 3.9, 7.8), ("tap", 29, 83.5, 5.6)]),
+        (8.2, 12.6, "clair", 2, "Les infos permanentes ne te demandent plus rien", "comme les freinages brusques fréquents",
+         "alerte-sans-vote-en.png", [("zoom", 50, 80, 1.5, 8.5, 12.2)]),
+        (12.6, 16, "bleu", None, "Moins de questions, plus de route&nbsp;!", None, None, []),
+    ]),
 }
 
 LANGUES = ["Français", "English", "Deutsch", "Nederlands", "Polski", "Italiano", "Español"]
@@ -263,9 +279,10 @@ FORMATS = {
     "9x16": dict(w=540, h=960, css="""
 :root { --w: 540px; --h: 960px; --titre: 42px; --titre-fin: 50px; --sous: 24px; --pastille: 50px; --marge: 60px; }
 /* Texte et téléphone empilés, espaces égaux en haut, entre les deux et en bas ; marges de sécurité sur les côtés. */
-.scene:not(.seul) { display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 20px 60px; }
+/* Texte plus bas qu'avant : en haut, l'interface d'Instagram ou de Facebook recouvre environ 13 % de l'écran. */
+.scene:not(.seul) { display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 118px 60px 40px; }
 .scene:not(.seul) .texte { position: relative; align-items: center; text-align: center; gap: 12px; }
-.tel { position: relative; height: 560px; flex: none; }
+.tel { position: relative; height: 530px; flex: none; }
 .cta { margin-top: 40px; padding: 0 30px; height: 64px; border-radius: 16px; background: #FFFF1A; color: #000;
   display: inline-flex; align-items: center; font-family: "Inter", sans-serif; font-weight: 700; font-size: 22px; }
 @keyframes pouls { 50% { transform: scale(1.05); } }
