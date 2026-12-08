@@ -138,6 +138,20 @@ VIDEOS = {
          "alerte-sans-vote-en.png", [("zoom", 50, 80, 1.5, 8.5, 12.2)]),
         (12.6, 16, "bleu", None, "Moins de questions, plus de route&nbsp;!", None, None, []),
     ]),
+    # Les deux nouveautés de décembre dans une seule vidéo.
+    "nouveautes-decembre": dict(duree=27, scenes=[
+        (0, 3.4, "bleu", None, "2 nouveautés dans ton appli&nbsp;!", None, "camion-plein-ecran-en.png", []),
+        (3.4, 5.4, "bleu", None, "1. Vois le camion de tes collègues en grand", None, None, []),
+        (5.4, 9.6, "clair", None, "Ouvre le profil d’un ami", "puis appuie sur son camion", "camion-profil-en.png",
+         [("zoom", 50, 46, 1.4, 5.7, 9.2), ("tap", 24, 45.5, 7.1)]),
+        (9.6, 13.2, "clair", None, "Son camion s’affiche en plein écran", None, "camion-plein-ecran-en.png", []),
+        (13.2, 15.2, "bleu", None, "2. Des alertes plus simples en navigation", None, None, []),
+        (15.2, 19.6, "clair", None, "Une alerte de la communauté&nbsp;?", "dis si elle est toujours là, en un tap", "alerte-vote-en.png",
+         [("zoom", 50, 80, 1.5, 15.5, 19.2), ("tap", 29, 83.5, 17.1)]),
+        (19.6, 23.8, "clair", None, "Les infos permanentes ne te demandent plus rien", "comme les freinages brusques fréquents",
+         "alerte-sans-vote-en.png", [("zoom", 50, 80, 1.5, 19.9, 23.4)]),
+        (23.8, 27, "bleu", None, "Mets ton appli à jour&nbsp;!", None, None, []),
+    ]),
 }
 
 LANGUES = ["Français", "English", "Deutsch", "Nederlands", "Polski", "Italiano", "Español"]

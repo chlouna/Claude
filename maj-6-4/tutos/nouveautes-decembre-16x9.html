@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>Tutoriel nouveautes-decembre (16x9)</title>
+<style>
+@font-face { font-family: "Bib"; src: url("../../ma-video/assets/fonts/BIB-Bold.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Inter"; src: url("../../ma-video/assets/fonts/Inter-Regular.otf") format("opentype"); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url("../../ma-video/assets/fonts/Inter-SemiBold.otf") format("opentype"); font-weight: 600; }
+@font-face { font-family: "Inter"; src: url("../../ma-video/assets/fonts/Inter-Bold.otf") format("opentype"); font-weight: 700; }
+:root { --bleu: #061866; --clair: #F5F3F1; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: var(--w); height: var(--h); overflow: hidden; background: var(--bleu); }
+.video { position: relative; width: var(--w); height: var(--h); overflow: hidden; font-family: "Inter", sans-serif; }
+.scene { position: absolute; inset: 0; opacity: 0; }
+.scene.bleu { background: var(--bleu); color: #fff; }
+.scene.clair { background: var(--clair); color: var(--bleu); }
+.texte { position: absolute; display: flex; flex-direction: column; }
+.pastille { width: var(--pastille); height: var(--pastille); border-radius: 50%; background: var(--bleu); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-family: "Bib", sans-serif; font-weight: 700; font-size: calc(var(--pastille) * 0.56); }
+h1 { font-family: "Bib", sans-serif; font-weight: 700; font-size: var(--titre); line-height: 1.12; text-wrap: balance; }
+.sous { font-size: var(--sous); line-height: 1.3; text-wrap: balance; opacity: 0.9; }
+.tel { position: absolute; overflow: hidden; border-radius: 15% / 7.5%; }
+.tel-zoom { position: relative; width: 100%; height: 100%; }
+.tel img { display: block; width: 100%; height: 100%; filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.28)); }
+.scene.bleu .tel img { filter: drop-shadow(0 14px 32px rgba(0, 0, 0, 0.5)); }
+.tap { position: absolute; width: 13%; aspect-ratio: 1; margin: -6.5% 0 0 -6.5%; border-radius: 50%;
+  border: 3px solid var(--bleu); background: rgba(255, 255, 255, 0.35); box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.8); }
+/* Feuille de choix de langue (recréée, au style de l'app) */
+.tel-zoom { container-type: size; }
+.voile-ecran { position: absolute; left: 4.5%; right: 4.5%; top: 2.5%; bottom: 2.5%; border-radius: 9% / 4.5%; background: rgba(0, 0, 0, 0.35); }
+.feuille { position: absolute; left: 4.5%; right: 4.5%; bottom: 2.5%; height: 55%; background: #fff; border-radius: 6cqw 6cqw 9% 9% / 6cqw 6cqw 4.5% 4.5%;
+  padding: 5cqw 6cqw; color: #000; font-family: "Inter", sans-serif; }
+.f-titre { font-weight: 700; font-size: 5cqw; color: var(--bleu); text-align: center; margin-bottom: 2cqw; }
+.feuille ul { list-style: none; }
+.feuille li { display: flex; justify-content: space-between; align-items: center; height: 7.2cqh; border-bottom: 1px solid #e6e6ea; font-size: 4.4cqw; font-weight: 600; }
+.coche { color: var(--bleu); font-size: 5cqw; }
+.coche-app { position: absolute; width: 5.2cqw; height: 5.2cqw; translate: -50% -50%; border-radius: 1cqw; background: #0a1a6b;
+  color: #fff; font-style: normal; font-weight: 700; font-size: 4cqw; display: flex; align-items: center; justify-content: center; }
+
+
+@keyframes apparait { from { opacity: 0; } to { opacity: 1; } }
+@keyframes disparait { from { opacity: 1; } to { opacity: 0; } }
+@keyframes efface { to { opacity: 0; } }
+@keyframes monte { from { opacity: 0; transform: translateY(30px); } }
+@keyframes pop { from { opacity: 0; transform: scale(0.3); } }
+@keyframes feuille { from { transform: translateY(105%); } }
+@keyframes zoome { from { transform: scale(1); } to { transform: scale(var(--s)); } }
+@keyframes dezoome { from { transform: scale(var(--s)); } to { transform: scale(1); } }
+@keyframes tape {
+  0% { opacity: 0; transform: scale(1.7); }
+  30% { opacity: 1; transform: scale(1); }
+  55% { opacity: 1; transform: scale(0.8); }
+  100% { opacity: 0; transform: scale(1); }
+}
+
+:root { --w: 960px; --h: 540px; --titre: 40px; --titre-fin: 50px; --sous: 22px; --pastille: 46px; --marge: 120px; }
+.texte { left: 80px; width: 470px; top: 0; bottom: 0; justify-content: center; gap: 16px; }
+.tel { left: 600px; top: 40px; height: 460px; }
+
+.scene.seul .texte { inset: 0; width: auto; align-items: center; justify-content: center; text-align: center; padding: 0 var(--marge); }
+.scene.seul h1 { font-size: var(--titre-fin); }
+
+.trad { position: absolute; display: flex; align-items: center; white-space: nowrap; line-height: 1.15;
+  font-family: "Inter", sans-serif; padding: 0 0.4cqw; }
+.trad.bloc { display: block; white-space: normal; line-height: 1.3; padding: 0; }
+.trad b { font-weight: 700; }
+.trad-bouton { position: absolute; width: 8.6cqw; height: 8.6cqw; translate: -50% -50%; border-radius: 50%; background: #fff;
+  box-shadow: 0 0.6cqw 2cqw rgba(0, 0, 0, 0.18); display: flex; align-items: center; justify-content: center; }
+.trad-bouton svg { width: 55%; height: 55%; }
+</style>
+</head>
+<body data-duree="27" data-w="960" data-h="540">
+<main class="video">
+  <section class="scene bleu" style="opacity: 1;">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 0.2s both">2 nouveautés dans ton appli&nbsp;!</h1>
+      
+    </div>
+    <div class="tel" style="aspect-ratio: 278 / 515; animation: monte 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.1) 0.15s both">
+        <div class="tel-zoom" style="transform-origin:50% 50%; ">
+          <img src="assets/camion-plein-ecran-en.png" alt="" /><span class="trad" style="left:50.000%; translate:-50% 0; justify-content:center; top:9.709%; min-width:25.180%; min-height:2.330%; background:rgb(26, 5, 29); color:#fff; font-size:3.058cqw; font-weight:600"><span>Fourgon · 2024</span></span>
+        </div>
+      </div>
+  </section>
+  <section class="scene bleu seul" style="animation: apparait 0.25s ease-in-out 3.4s both">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 3.6s both">1. Vois le camion de tes collègues en grand</h1>
+      
+    </div>
+    
+  </section>
+  <section class="scene clair" style="animation: apparait 0.25s ease-in-out 5.4s both">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 5.6000000000000005s both">Ouvre le profil d’un ami</h1>
+      <p class="sous" style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 5.75s both">puis appuie sur son camion</p>
+    </div>
+    <div class="tel" style="aspect-ratio: 260 / 515; animation: monte 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.1) 5.550000000000001s both">
+        <div class="tel-zoom" style="transform-origin:50% 46%; --s:1.4; animation: zoome 0.6s ease-in-out 5.7s forwards, dezoome 0.6s ease-in-out 9.2s forwards">
+          <img src="assets/camion-profil-en.png" alt="" /><span class="trad" style="left:43.077%; overflow:hidden; white-space:nowrap; top:24.078%; width:30.000%; min-height:1.942%; background:rgb(255, 255, 255); color:#9a9aa8; font-size:2.769cqw; font-weight:400"><span>Membre depuis 2024</span></span><span class="trad" style="left:44.231%; overflow:hidden; white-space:nowrap; top:27.379%; width:8.462%; min-height:1.748%; background:rgb(255, 255, 255); color:#9a9aa8; font-size:2.308cqw; font-weight:400"><span>Amis</span></span><span class="trad" style="left:31.692%; translate:-50% 0; justify-content:center; top:31.845%; min-width:19.231%; min-height:2.330%; background:rgb(6, 24, 102); color:#fff; font-size:2.885cqw; font-weight:700"><span>Amis</span></span><span class="trad" style="left:70.000%; translate:-50% 0; justify-content:center; top:31.845%; min-width:17.692%; min-height:2.330%; background:rgb(255, 255, 255); color:#0a1a6b; font-size:2.885cqw; font-weight:700"><span>Partager</span></span><span class="trad" style="left:11.154%; overflow:hidden; white-space:nowrap; top:37.864%; width:26.923%; min-height:2.136%; background:rgb(244, 243, 241); color:#000; font-size:2.885cqw; font-weight:700"><span>Camion actuel</span></span><span class="trad" style="left:33.077%; overflow:hidden; white-space:nowrap; top:44.272%; width:32.308%; min-height:2.524%; background:rgb(255, 255, 255); color:#000; font-size:3.846cqw; font-weight:400"><span>Fourgon · 2024</span></span><span class="trad" style="left:33.077%; overflow:hidden; white-space:nowrap; top:46.796%; width:30.769%; min-height:1.942%; background:rgb(255, 255, 255); color:#a0a0aa; font-size:2.308cqw; font-weight:400"><span>Surnom : “Truck 1”</span></span><span class="trad" style="left:21.154%; height:4.272%; white-space:normal; line-height:1.15; top:53.981%; width:36.538%; min-height:4.272%; background:rgb(6, 24, 102); color:#fff; font-size:2.923cqw; font-weight:700"><span>Retrouvez vos amis routiers</span></span><span class="trad" style="left:14.231%; height:3.883%; white-space:normal; line-height:1.15; top:59.806%; width:43.077%; min-height:3.883%; background:rgb(6, 24, 102); color:#fff; font-size:2.538cqw; font-weight:400"><span>Connectez-vous aux routiers que vous connaissez déjà</span></span><span class="trad" style="left:35.385%; translate:-50% 0; justify-content:center; top:66.796%; min-width:30.769%; min-height:2.718%; background:rgb(255, 255, 255); color:#0a1a6b; font-size:2.846cqw; font-weight:700"><span>Synchroniser</span></span><span class="trad" style="left:85.385%; translate:-50% 0; justify-content:center; top:66.796%; min-width:13.846%; min-height:2.718%; background:rgb(6, 24, 102); color:#fff; font-size:2.846cqw; font-weight:700"><span>Ajouter</span></span><span class="trad" style="left:11.154%; overflow:hidden; white-space:nowrap; top:74.563%; width:19.231%; min-height:2.136%; background:rgb(244, 243, 241); color:#000; font-size:2.885cqw; font-weight:700"><span>Activité</span></span><i class="tap" style="left:24%; top:45.5%; animation: tape 0.9s ease-in-out 7.1s both"></i>
+        </div>
+      </div>
+  </section>
+  <section class="scene clair" style="animation: apparait 0.25s ease-in-out 9.6s both">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 9.799999999999999s both">Son camion s’affiche en plein écran</h1>
+      
+    </div>
+    <div class="tel" style="aspect-ratio: 278 / 515; animation: monte 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.1) 9.75s both">
+        <div class="tel-zoom" style="transform-origin:50% 50%; ">
+          <img src="assets/camion-plein-ecran-en.png" alt="" /><span class="trad" style="left:50.000%; translate:-50% 0; justify-content:center; top:9.709%; min-width:25.180%; min-height:2.330%; background:rgb(26, 5, 29); color:#fff; font-size:3.058cqw; font-weight:600"><span>Fourgon · 2024</span></span>
+        </div>
+      </div>
+  </section>
+  <section class="scene bleu seul" style="animation: apparait 0.25s ease-in-out 13.2s both">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 13.399999999999999s both">2. Des alertes plus simples en navigation</h1>
+      
+    </div>
+    
+  </section>
+  <section class="scene clair" style="animation: apparait 0.25s ease-in-out 15.2s both">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 15.399999999999999s both">Une alerte de la communauté&nbsp;?</h1>
+      <p class="sous" style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 15.549999999999999s both">dis si elle est toujours là, en un tap</p>
+    </div>
+    <div class="tel" style="aspect-ratio: 260 / 515; animation: monte 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.1) 15.35s both">
+        <div class="tel-zoom" style="transform-origin:50% 80%; --s:1.5; animation: zoome 0.6s ease-in-out 15.5s forwards, dezoome 0.6s ease-in-out 19.2s forwards">
+          <img src="assets/alerte-vote-en.png" alt="" /><span class="trad" style="left:7.308%; overflow:hidden; white-space:nowrap; top:68.350%; width:57.692%; min-height:1.748%; background:rgb(255, 255, 255); color:#6a6a72; font-size:2.154cqw; font-weight:400"><span>Ajouté il y a 35 secondes par un routier.</span></span><span class="trad" style="left:23.462%; overflow:hidden; white-space:nowrap; top:72.233%; width:38.462%; min-height:2.718%; background:rgb(255, 255, 255); color:#000; font-size:4.038cqw; font-weight:400"><span>Accident - 120 m</span></span><span class="trad" style="left:23.462%; overflow:hidden; white-space:nowrap; top:74.951%; width:30.769%; min-height:1.748%; background:rgb(255, 255, 255); color:#9a9aa2; font-size:2.308cqw; font-weight:400"><span>Toujours d’actualité ?</span></span><span class="trad" style="left:28.846%; translate:-50% 0; justify-content:center; top:82.330%; min-width:32.308%; min-height:3.107%; background:rgb(255, 255, 255); color:#0a1a6b; font-size:2.846cqw; font-weight:700"><span>✓&nbsp;Toujours là</span></span><span class="trad" style="left:70.769%; translate:-50% 0; justify-content:center; top:82.330%; min-width:24.615%; min-height:3.107%; background:rgb(7, 24, 102); color:#fff; font-size:2.846cqw; font-weight:700"><span>✕&nbsp;Ignorer</span></span><i class="tap" style="left:29%; top:83.5%; animation: tape 0.9s ease-in-out 17.1s both"></i>
+        </div>
+      </div>
+  </section>
+  <section class="scene clair" style="animation: apparait 0.25s ease-in-out 19.6s both">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 19.8s both">Les infos permanentes ne te demandent plus rien</h1>
+      <p class="sous" style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 19.950000000000003s both">comme les freinages brusques fréquents</p>
+    </div>
+    <div class="tel" style="aspect-ratio: 278 / 515; animation: monte 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.1) 19.75s both">
+        <div class="tel-zoom" style="transform-origin:50% 80%; --s:1.5; animation: zoome 0.6s ease-in-out 19.9s forwards, dezoome 0.6s ease-in-out 23.4s forwards">
+          <img src="assets/alerte-sans-vote-en.png" alt="" /><span class="trad" style="left:15.108%; overflow:hidden; white-space:nowrap; top:73.786%; width:50.360%; min-height:1.748%; background:rgb(255, 255, 255); color:#6a6a72; font-size:2.014cqw; font-weight:400"><span>Ajouté il y a 34 minutes par Michelin</span></span><span class="trad" style="left:28.058%; overflow:hidden; white-space:nowrap; top:78.058%; width:64.748%; min-height:3.107%; background:rgb(255, 255, 255); color:#000; font-size:3.237cqw; font-weight:400"><span>Freinages brusques fréquents - 90 m</span></span><span class="trad" style="left:16.547%; overflow:hidden; white-space:nowrap; top:84.854%; width:43.165%; min-height:1.748%; background:rgb(255, 255, 255); color:#9a9aa2; font-size:2.158cqw; font-weight:400"><span>Attention aux freinages brusques.</span></span>
+        </div>
+      </div>
+  </section>
+  <section class="scene bleu seul" style="animation: apparait 0.25s ease-in-out 23.8s both">
+    <div class="texte">
+      <h1 style="animation: monte 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 24.0s both">Mets ton appli à jour&nbsp;!</h1>
+      
+    </div>
+    
+  </section>
+</main>
+</body>
+</html>
