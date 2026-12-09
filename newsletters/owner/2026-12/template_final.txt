@@ -929,7 +929,7 @@ body:
               text-valign: top
               valign: top
               width: 100%
-          content: '<p><span style="color: rgb(6, 24, 102);"><strong>Au programme&nbsp;:&nbsp;</strong></span></p><p><strong><br></strong></p><p><span style="color: rgb(6, 24, 102);"><strong>1.&nbsp;</strong><strong>Michelin Truckfly Awards 2026&nbsp;: plus que quelques jours</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>2.&nbsp;</strong><strong>Nouveautés&nbsp;: les routiers voient votre entrée avant d’arriver et&nbsp;</strong><strong>les amis en commun</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>3.&nbsp;</strong><strong>Dernier rappel&nbsp;: fermé pendant les fêtes&nbsp;?</strong></span></p>'
+          content: '<p><span style="color: rgb(6, 24, 102);"><strong>Au programme&nbsp;:&nbsp;</strong></span></p><p><strong><br></strong></p><p><span style="color: rgb(6, 24, 102);"><strong>1.&nbsp;</strong><strong>Michelin Truckfly Awards 2026&nbsp;: plus que quelques jours</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>2.&nbsp;</strong><strong>Nouveautés&nbsp;: les routiers voient votre entrée avant d’arriver et&nbsp;</strong><strong>les amis en commun</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>3.&nbsp;</strong><strong>Dernier rappel&nbsp;: fermé pendant les fêtes&nbsp;?</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>4.&nbsp;</strong><strong>Communauté&nbsp;: rejoignez le groupe Facebook Michelin Truckfly</strong></span></p>'
     - align: top
       dist: '12'
       gutter: 30px
@@ -1497,6 +1497,129 @@ body:
             href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
             text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je déclare ma fermeture</strong></span></p>'
             title: Espace Propriétaire Michelin Truckfly
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: acd23f13-5ff8-4c64-85c8-47af2314903d
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Groupe Facebook
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#f5f3f1'
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 5dc0e422-ad32-44a9-8e0f-2ba1046b249e
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 5c249174-e98f-455e-bb0d-eba8fa56e0a5
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-left: 15px
+              padding-right: 15px
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#061866'
+              border-radius: 20px
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 46%
+          content: '<p><span style="color: rgb(245, 243, 241);"><strong>Communauté</strong></span></p>'
+        - id: 32b769d5-1356-4136-bb84-98c955c33203
+          moduleName: text-title
+          thumbnail: /assets/img/editor/element-title.svg
+          title: Titre
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              padding-bottom: 15px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: <h2 class="default-heading2"><span style="color:rgb(6, 24, 102);font-size:24px;">Rejoignez le groupe Facebook Michelin Truckfly</span></h2>
+        - id: 4ebc2020-14b3-4413-89db-20dbc1c60a50
+          stylable: false
+          title: Paragraph
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 15px
+              padding-bottom: 0px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p class="default"><span style="color: rgb(0, 0, 0);">Michelin Truckfly a son <strong>groupe Facebook</strong>. C’est un bon endroit pour faire parler de votre établissement.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Vous pouvez y partager&nbsp;:</strong></span></p><ul><li style="color: rgb(0, 0, 0);">vos ouvertures et vos horaires des fêtes</li><li style="color: rgb(0, 0, 0);">votre menu du jour</li><li style="color: rgb(0, 0, 0);">vos nouveautés et vos événements</li></ul><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> rejoignez le groupe et publiez une photo de votre établissement ou de votre menu.</span></p>'
+        - id: 3034cf84-cfd2-49b6-bd4d-f7e8def60703
+          text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je rejoins le groupe</strong></span></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: center
+              background-color: '#061866'
+              data-href: https://www.facebook.com/groups/truckfly?locale=fr_FR
+              data-placeholder-href: https://www.facebook.com/groups/truckfly?locale=fr_FR
+              item-height: 42px
+              margin-bottom: 9px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://www.facebook.com/groups/truckfly?locale=fr_FR
+            text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je rejoins le groupe</strong></span></p>'
+            title: Groupe Facebook Michelin Truckfly
     - align: top
       block_id: 10941
       dist: '12'
