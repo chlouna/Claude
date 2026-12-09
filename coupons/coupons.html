@@ -1,75 +1,72 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>
-*{box-sizing:border-box;margin:0}body{font-family:Arial,Helvetica,sans-serif;background:#fff}
-.c{width:900px;height:420px;display:flex;border-radius:22px;overflow:hidden;border:2px solid #27509B;page-break-after:always;margin:0 auto 30px}
-.side{width:90px;background:#FCE500;border-right:3px dashed #27509B;display:flex;align-items:center;justify-content:center}
-.v{transform:rotate(-90deg);white-space:nowrap;font-weight:800;letter-spacing:4px;color:#27509B;font-size:20px}
-.main{flex:1;background:linear-gradient(135deg,#27509B,#1a3870);color:#fff;padding:34px 44px;display:flex;flex-direction:column}
-.top{display:flex;justify-content:space-between;align-items:center}
-.brand{font-size:20px;letter-spacing:1px}.brand b{color:#FCE500}
-.tag{background:#fff;color:#221c46;font-weight:800;padding:6px 16px;border-radius:30px;font-size:16px}
-h1{font-size:40px;margin:26px 0 12px;color:#FCE500}
-p{font-size:19px;line-height:1.5;max-width:700px}
-.fields{display:flex;gap:24px;margin-top:22px}
-.fields div{flex:1;border-bottom:2px solid rgba(255,255,255,.6);padding-bottom:6px;display:flex;gap:10px;align-items:end}
-.fields small{text-transform:uppercase;font-size:13px;letter-spacing:2px;opacity:.8}
-.sign{margin-top:auto;font-style:italic;font-size:17px;text-align:right}</style></head><body>
+@font-face{font-family:Bib;src:url(BIB-Bold.woff2);font-weight:700}
+@font-face{font-family:Body;src:url(Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Body;src:url(Inter-SemiBold.otf);font-weight:600}
+*{box-sizing:border-box;margin:0}body{font-family:Body,sans-serif;background:#fff}
+.c{width:900px;height:460px;background:#061866;color:#fff;border-radius:20px;padding:40px 52px;display:flex;flex-direction:column;page-break-after:always;margin:0 auto 30px;position:relative;overflow:hidden}
+.c::after{content:"";position:absolute;right:0;top:0;width:150px;height:100%;background:#000E38}
+.logo{height:34px;align-self:flex-start;position:relative;z-index:1}
+.body{position:relative;z-index:1;margin-top:34px;max-width:640px}
+h1{font-family:Bib;font-weight:700;font-size:48px;line-height:1.05}
+h1::after{content:"";display:block;width:56px;height:5px;background:#FFFF1A;margin-top:16px}
+p{font-size:18px;line-height:1.55;margin-top:18px}
+.fields{display:flex;gap:28px;margin-top:22px}
+.fields div{flex:1;border-bottom:1.5px solid rgba(255,255,255,.55);padding-bottom:22px}
+.fields small{font-size:14px;font-weight:600;opacity:.8}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;padding-right:150px}
+.pill{border:1.5px solid #fff;border-radius:30px;padding:6px 16px;font-size:14px;font-weight:600}
+.sign{font-size:16px;font-weight:600}</style></head><body>
 <div class="c">
-  <div class="side"><div class="v">CARTE CADEAU</div></div>
-  <div class="main">
-    <div class="top"><span class="brand">MICHELIN <b>Truckfly</b></span><span class="tag">Pluxee</span></div>
+  <img class="logo" src="logo.png">
+  <div class="body">
     <h1>Hello Vanessa,</h1>
-    <p>Voici ton indemnité sous forme de carte cadeau <b>Pluxee</b>, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
-    <div class="fields"><div><small>Montant</small><span></span></div><div><small>Code</small><span></span></div></div>
-    <div class="sign">L'équipe Michelin Truckfly</div>
+    <p>Voici ton indemnité sous forme de carte cadeau Pluxee, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
+    <div class="fields"><div><small>Montant</small></div><div><small>Code</small></div></div>
   </div>
+  <div class="foot"><span class="pill">Carte cadeau Pluxee</span><span class="sign">L'équipe Michelin Truckfly</span></div>
 </div>
 <div class="c">
-  <div class="side"><div class="v">CARTE CADEAU</div></div>
-  <div class="main">
-    <div class="top"><span class="brand">MICHELIN <b>Truckfly</b></span><span class="tag">Pluxee</span></div>
+  <img class="logo" src="logo.png">
+  <div class="body">
     <h1>Hello Éric,</h1>
-    <p>Voici ton indemnité sous forme de carte cadeau <b>Pluxee</b>, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
-    <div class="fields"><div><small>Montant</small><span></span></div><div><small>Code</small><span></span></div></div>
-    <div class="sign">L'équipe Michelin Truckfly</div>
+    <p>Voici ton indemnité sous forme de carte cadeau Pluxee, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
+    <div class="fields"><div><small>Montant</small></div><div><small>Code</small></div></div>
   </div>
+  <div class="foot"><span class="pill">Carte cadeau Pluxee</span><span class="sign">L'équipe Michelin Truckfly</span></div>
 </div>
 <div class="c">
-  <div class="side"><div class="v">CARTE CADEAU</div></div>
-  <div class="main">
-    <div class="top"><span class="brand">MICHELIN <b>Truckfly</b></span><span class="tag">Pluxee</span></div>
+  <img class="logo" src="logo.png">
+  <div class="body">
     <h1>Hello Jérôme,</h1>
-    <p>Voici ton indemnité sous forme de carte cadeau <b>Pluxee</b>, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
-    <div class="fields"><div><small>Montant</small><span></span></div><div><small>Code</small><span></span></div></div>
-    <div class="sign">L'équipe Michelin Truckfly</div>
+    <p>Voici ton indemnité sous forme de carte cadeau Pluxee, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
+    <div class="fields"><div><small>Montant</small></div><div><small>Code</small></div></div>
   </div>
+  <div class="foot"><span class="pill">Carte cadeau Pluxee</span><span class="sign">L'équipe Michelin Truckfly</span></div>
 </div>
 <div class="c">
-  <div class="side"><div class="v">CARTE CADEAU</div></div>
-  <div class="main">
-    <div class="top"><span class="brand">MICHELIN <b>Truckfly</b></span><span class="tag">Pluxee</span></div>
+  <img class="logo" src="logo.png">
+  <div class="body">
     <h1>Hello Nicolas,</h1>
-    <p>Voici ton indemnité sous forme de carte cadeau <b>Pluxee</b>, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
-    <div class="fields"><div><small>Montant</small><span></span></div><div><small>Code</small><span></span></div></div>
-    <div class="sign">L'équipe Michelin Truckfly</div>
+    <p>Voici ton indemnité sous forme de carte cadeau Pluxee, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
+    <div class="fields"><div><small>Montant</small></div><div><small>Code</small></div></div>
   </div>
+  <div class="foot"><span class="pill">Carte cadeau Pluxee</span><span class="sign">L'équipe Michelin Truckfly</span></div>
 </div>
 <div class="c">
-  <div class="side"><div class="v">CARTE CADEAU</div></div>
-  <div class="main">
-    <div class="top"><span class="brand">MICHELIN <b>Truckfly</b></span><span class="tag">Pluxee</span></div>
+  <img class="logo" src="logo.png">
+  <div class="body">
     <h1>Hello Adrien,</h1>
-    <p>Voici ton indemnité sous forme de carte cadeau <b>Pluxee</b>, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
-    <div class="fields"><div><small>Montant</small><span></span></div><div><small>Code</small><span></span></div></div>
-    <div class="sign">L'équipe Michelin Truckfly</div>
+    <p>Voici ton indemnité sous forme de carte cadeau Pluxee, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
+    <div class="fields"><div><small>Montant</small></div><div><small>Code</small></div></div>
   </div>
+  <div class="foot"><span class="pill">Carte cadeau Pluxee</span><span class="sign">L'équipe Michelin Truckfly</span></div>
 </div>
 <div class="c">
-  <div class="side"><div class="v">CARTE CADEAU</div></div>
-  <div class="main">
-    <div class="top"><span class="brand">MICHELIN <b>Truckfly</b></span><span class="tag">Pluxee</span></div>
+  <img class="logo" src="logo.png">
+  <div class="body">
     <h1>Hello Dominique,</h1>
-    <p>Voici ton indemnité sous forme de carte cadeau <b>Pluxee</b>, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
-    <div class="fields"><div><small>Montant</small><span></span></div><div><small>Code</small><span></span></div></div>
-    <div class="sign">L'équipe Michelin Truckfly</div>
+    <p>Voici ton indemnité sous forme de carte cadeau Pluxee, que tu peux utiliser directement sur internet. Nous te souhaitons une bonne utilisation&nbsp;!</p>
+    <div class="fields"><div><small>Montant</small></div><div><small>Code</small></div></div>
   </div>
+  <div class="foot"><span class="pill">Carte cadeau Pluxee</span><span class="sign">L'équipe Michelin Truckfly</span></div>
 </div></body></html>
