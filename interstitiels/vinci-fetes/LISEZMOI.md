@@ -11,7 +11,7 @@
 
 ## Version finale (retours VINCI du 01/12)
 
-- Visuel : le schéma du corridor de sécurité en grand, au centre ; plus de personnages ni de fourgon (`png/vfin-finale-corridor.png`, code OneSignal `onesignal/noel-finale-corridor.html`).
+- Visuel : le schéma du corridor de sécurité en grand, au centre ; plus de personnages ni de fourgon (`png/vfin-finale-corridor.png`, code OneSignal `onesignal/noel-finale-corridor.html`, et sa version allégée à copier-coller `onesignal/noel-finale-corridor-leger.html`, 35 Ko au lieu de 128 Ko, même rendu).
 - Accroche : « Pour leur sécurité et la tienne, protège les équipes de patrouille. » (sans « pendant les fêtes » : la vigilance vaut toute l'année).
 - Titre : « Pour les fêtes, 2 mois de GPS offerts ». Texte : « Respecter le corridor de sécurité, c'est le plus beau cadeau à faire aux patrouilleuses et patrouilleurs. Réponds à 3 questions : les 1 000 premiers gagnent 2 mois de GPS. » Bouton : « Je participe au quiz ».
 
