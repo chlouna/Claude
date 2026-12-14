@@ -7,7 +7,7 @@ firstLoadSocialIcons: false
 fonts: []
 id: c213c12d-2c57-410e-a3c0-957d7dc3728f
 name: ''
-subject: '{% if "FR" in contact.LANG %}Michelin Truckfly arrive sur l’écran de vos camions{% endif %}  {% if ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) ) %}Michelin Truckfly comes to your trucks’ screens{% endif %}  {% if "ES" in contact.LANG %}Michelin Truckfly llega a la pantalla de tus camiones{% endif %}  {% if "IT" in contact.LANG %}Michelin Truckfly arriva sullo schermo dei Suoi camion{% endif %}  {% if "NL" in contact.LANG %}Michelin Truckfly nu op het scherm van uw vrachtwagens{% endif %} '
+subject: '{% if "FR" in contact.LANG %}Michelin Truckfly sur CarPlay et Android Auto{% endif %}  {% if ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) ) %}Michelin Truckfly now on CarPlay and Android Auto{% endif %}  {% if "ES" in contact.LANG %}Michelin Truckfly llega a CarPlay y Android Auto{% endif %}  {% if "IT" in contact.LANG %}Michelin Truckfly arriva su CarPlay e Android Auto{% endif %}  {% if "NL" in contact.LANG %}Michelin Truckfly nu op CarPlay en Android Auto{% endif %} '
 ui:
   showDeleteOption: false
 user-hash: 0ef7dc2ac2a07cb264f87eeb888750c5
