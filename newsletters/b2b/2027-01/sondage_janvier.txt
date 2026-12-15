@@ -1,0 +1,332 @@
+- align: top
+  dist: '12'
+  gutter: 30px
+  id: cfc6923c-cc45-4e60-adb1-29d0ee88a396
+  moduleName: grid-row12
+  stylable: false
+  thumbnail: /assets/img/editor/grid_12.svg
+  title: Sondage multilangue
+  type: grid-row
+  layout:
+    320px:
+      display: rows
+      padding-left: 15px
+      padding-right: 15px
+      width: 100%
+    default:
+      align: center
+      background-color: '#FFFFFF'
+      full-width: true
+      padding-bottom: 20px
+      padding-top: 20px
+      valign: top
+      width: 100%
+  content:
+  - id: f1a19304-95b6-43e8-bf13-fee945446f0b
+    isEmpty: false
+    stylable: false
+    title: Column
+    type: grid-column
+    layout:
+      320px: {}
+      default:
+        background-color: '#FFFFFF'
+        padding-left: 7px
+        padding-right: 7px
+        valign: top
+    content:
+    - condition: ( "FR" in contact.LANG )
+      id: 69603c50-4d57-4b6d-9258-a1308e5ca014
+      text: <p><strong>La question des Truckers !&nbsp;</strong></p>
+      title: Button
+      type: text-button
+      layout:
+        320px:
+          width: 100%
+        default:
+          align: center
+          background-color: '#0d1b5e'
+          border-radius: 20px
+          border-width: 0px
+          color: '#ffffff'
+          data-href: ''
+          data-placeholder-href: ''
+          font-family: arial,helvetica,sans-serif
+          font-size: 16px
+          groupPadding: false
+          item-height: 46px
+          margin-bottom: 15px
+          margin-top: 15px
+          padding-bottom: 14px
+          padding-top: 14px
+          text-align: center
+          text-valign: top
+          type: anchorName
+          valign: top
+          width: 88%
+      content:
+        href: ''
+        name: Question
+        text: <p><strong>La question des Truckers !&nbsp;</strong></p>
+        title: ''
+    - condition: ( "FR" in contact.LANG )
+      id: 3de7422e-2e0e-4a31-8962-d3fadcdc83cf
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 0px
+          padding-top: 0px
+          width: 100%
+      content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Résultats · Question précédente\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              En 2026, qu&#39;est-ce qui a le plus contribué à de bonnes conditions de travail sur la route&nbsp;?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un camion fiable et confortable</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">68%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"68%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un bon climat de travail dans l&#39;entreprise</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">20%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"20%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Des aires et parkings de qualité</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">12%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"12%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Pour 68&nbsp;% des répondants, un camion fiable et confortable est ce qui a le plus contribué à de bonnes conditions de travail en 2026, loin devant les aires et parkings de qualité (12&nbsp;%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "FR" in contact.LANG )
+      id: d7db3330-34c2-4c1a-ab35-4127152cfe10
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 8px
+          padding-top: 8px
+          width: 100%
+      content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Le mois prochain, on parle de...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    Quel sera le défi n°1 du transport routier&nbsp;?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              Rendez-vous <strong>le mois prochain</strong> pour découvrir les résultats et répondre à une nouvelle question. À la prochaine sur la route !\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
+      id: 7189943e-0972-4ecb-9dca-16fe9c6226db
+      text: <p><strong>The Truckers&#39; question!<br id="isPasted"></strong></p>
+      title: Button
+      type: text-button
+      layout:
+        320px:
+          width: 100%
+        default:
+          align: center
+          background-color: '#0d1b5e'
+          border-radius: 20px
+          border-width: 0px
+          color: '#ffffff'
+          data-href: ''
+          data-placeholder-href: ''
+          font-family: arial,helvetica,sans-serif
+          font-size: 16px
+          groupPadding: false
+          item-height: 46px
+          margin-bottom: 15px
+          margin-top: 15px
+          padding-bottom: 14px
+          padding-top: 14px
+          text-align: center
+          text-valign: top
+          type: anchorName
+          valign: top
+          width: 88%
+      content:
+        href: ''
+        name: Question
+        text: <p><strong>The Truckers&#39; question!<br id="isPasted"></strong></p>
+        title: ''
+    - condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
+      id: 77721b54-4d1a-4938-9f04-7d772ca924f6
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 0px
+          padding-top: 0px
+          width: 100%
+      content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Results · Previous question\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              In 2026, what contributed most to good working conditions on the road?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">A reliable and comfortable truck</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">68%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"68%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">A good working atmosphere in the company</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">20%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"20%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Good quality rest areas and parking</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">12%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"12%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              For 68% of respondents, a reliable and comfortable truck was what contributed most to good working conditions in 2026, far ahead of good quality rest areas and parking (12%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "EN" in contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "IT" ) )
+      id: 6deffa48-40b7-46f4-8b9c-22c65730dd1f
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 8px
+          padding-top: 8px
+          width: 100%
+      content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Next month, we’re talking about...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    What will be the number 1 challenge for road transport?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              See you <strong>next month</strong> to discover the results and answer a new question. See you on the road!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "ES" in contact.LANG )
+      id: 86d9c2e3-1a8c-4516-83dc-c72c17c0141a
+      text: <p><strong>¡La pregunta de los Truckers!<br id="isPasted"></strong></p>
+      title: Button
+      type: text-button
+      layout:
+        320px:
+          width: 100%
+        default:
+          align: center
+          background-color: '#0d1b5e'
+          border-radius: 20px
+          border-width: 0px
+          color: '#ffffff'
+          data-href: ''
+          data-placeholder-href: ''
+          font-family: arial,helvetica,sans-serif
+          font-size: 16px
+          groupPadding: false
+          item-height: 46px
+          margin-bottom: 15px
+          margin-top: 15px
+          padding-bottom: 14px
+          padding-top: 14px
+          text-align: center
+          text-valign: top
+          type: anchorName
+          valign: top
+          width: 88%
+      content:
+        href: ''
+        name: Question
+        text: <p><strong>¡La pregunta de los Truckers!<br id="isPasted"></strong></p>
+        title: ''
+    - condition: ( "ES" in contact.LANG )
+      id: 82ba16fb-8e3a-44d2-b52d-bfef84994db6
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 0px
+          padding-top: 0px
+          width: 100%
+      content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Resultados · Pregunta anterior\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              En 2026, ¿qué ha contribuido más a unas buenas condiciones de trabajo en la carretera?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un camión fiable y cómodo</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">68%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"68%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un buen ambiente de trabajo en la empresa</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">20%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"20%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Áreas y aparcamientos de calidad</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">12%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"12%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Para el 68&nbsp;% de los encuestados, un camión fiable y cómodo es lo que más ha contribuido a unas buenas condiciones de trabajo en 2026, muy por delante de las áreas y aparcamientos de calidad (12&nbsp;%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "ES" in contact.LANG )
+      id: 09841963-566d-4d02-ad92-bc3880c47b0b
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 8px
+          padding-top: 8px
+          width: 100%
+      content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              El próximo mes hablamos de...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    ¿Cuál será el reto n.º 1 del transporte por carretera?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              Nos vemos <strong>el próximo mes</strong> para descubrir los resultados y responder a una nueva pregunta. ¡Hasta pronto en la carretera!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "IT" in contact.LANG )
+      id: 0f9c2e56-eb55-429a-afd8-512b4584c963
+      text: <p><strong>La domanda dei Truckers!<br id="isPasted"></strong></p>
+      title: Button
+      type: text-button
+      layout:
+        320px:
+          width: 100%
+        default:
+          align: center
+          background-color: '#0d1b5e'
+          border-radius: 20px
+          border-width: 0px
+          color: '#ffffff'
+          data-href: ''
+          data-placeholder-href: ''
+          font-family: arial,helvetica,sans-serif
+          font-size: 16px
+          groupPadding: false
+          item-height: 46px
+          margin-bottom: 15px
+          margin-top: 15px
+          padding-bottom: 14px
+          padding-top: 14px
+          text-align: center
+          text-valign: top
+          type: anchorName
+          valign: top
+          width: 88%
+      content:
+        href: ''
+        name: Question
+        text: <p><strong>La domanda dei Truckers!<br id="isPasted"></strong></p>
+        title: ''
+    - condition: ( "IT" in contact.LANG )
+      id: 1825de5c-3845-426d-bb50-d13c2a68b897
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 0px
+          padding-top: 0px
+          width: 100%
+      content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Risultati · Domanda precedente\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              Nel 2026, cosa ha contribuito di più a buone condizioni di lavoro su strada?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un camion affidabile e confortevole</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">68%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"68%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Un buon clima di lavoro in azienda</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">20%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"20%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Aree di sosta e parcheggi di qualità</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">12%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"12%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Per il 68% degli intervistati, un camion affidabile e confortevole è ciò che ha contribuito di più a buone condizioni di lavoro nel 2026, molto davanti alle aree di sosta e ai parcheggi di qualità (12%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "IT" in contact.LANG )
+      id: 9544a5d7-29a1-4b13-b171-894adf68bfec
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 8px
+          padding-top: 8px
+          width: 100%
+      content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Il mese prossimo parliamo di...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    Quale sarà la sfida n. 1 del trasporto su strada?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              Appuntamento <strong>il mese prossimo</strong> per scoprire i risultati e rispondere a una nuova domanda. Alla prossima, su strada!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "NL" in contact.LANG )
+      id: e4f89e7a-d6ca-4f60-af05-fc3b1de543e1
+      text: <p><strong>De vraag van de Truckers!</strong><strong><br id="isPasted"></strong></p>
+      title: Button
+      type: text-button
+      layout:
+        320px:
+          width: 100%
+        default:
+          align: center
+          background-color: '#0d1b5e'
+          border-radius: 20px
+          border-width: 0px
+          color: '#ffffff'
+          data-href: ''
+          data-placeholder-href: ''
+          font-family: arial,helvetica,sans-serif
+          font-size: 16px
+          groupPadding: false
+          item-height: 46px
+          margin-bottom: 15px
+          margin-top: 15px
+          padding-bottom: 14px
+          padding-top: 14px
+          text-align: center
+          text-valign: top
+          type: anchorName
+          valign: top
+          width: 88%
+      content:
+        href: ''
+        name: Question
+        text: <p><strong>De vraag van de Truckers!</strong><strong><br id="isPasted"></strong></p>
+        title: ''
+    - condition: ( "NL" in contact.LANG )
+      id: 46dbc4c0-70a2-4605-b022-cdb234d79952
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 0px
+          padding-top: 0px
+          width: 100%
+      content: "<!-- BLOC RÉSULTATS SONDAGE - Compatible Brevo -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:12px 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#0d1b5e; border-radius:16px; overflow:hidden;\">\n        <tr>\n          <td style=\"padding:32px 28px;\">\n            <p style=\"margin:0 0 6px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#FFFF18; letter-spacing:2px; text-transform:uppercase;\">\n              Resultaten · Vorige vraag\n            </p>\n            <p style=\"margin:0 0 24px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:700; color:#ffffff; line-height:1.4;\">\n              Wat heeft in 2026 het meest bijgedragen aan goede arbeidsomstandigheden op de weg?\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Een betrouwbare en comfortabele vrachtwagen</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">68%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"68%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:14px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Een goede werksfeer in het bedrijf</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">20%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"20%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"margin-bottom:24px;\">\n              <tr>\n                <td style=\"padding-bottom:6px;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#ffffff;\">Goede rustplaatsen en parkings</td>\n                      <td align=\"right\" style=\"font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; color:#FFFF18;\">12%</td>\n                    </tr>\n                  </table>\n                </td>\n              </tr>\n              <tr>\n                <td style=\"background-color:#2a3a85; border-radius:6px; height:10px; overflow:hidden;\">\n                  <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"12%\" style=\"background-color:#FFFF18; border-radius:6px; height:10px;\">\n                    <tr><td style=\"height:10px; font-size:0; line-height:0;\">&nbsp;</td></tr>\n                  </table>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-bottom:16px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px; font-size:0; line-height:0;\">&nbsp;</td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#a8b4d8;\">\n              Voor 68% van de respondenten heeft een betrouwbare en comfortabele vrachtwagen het meest bijgedragen aan goede arbeidsomstandigheden in 2026, ver vóór goede rustplaatsen en parkings (12%).\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - condition: ( "NL" in contact.LANG )
+      id: 40777d69-73ea-454e-b365-87663232f6d4
+      title: HTML
+      type: raw-html
+      layout:
+        320px: {}
+        default:
+          padding-bottom: 8px
+          padding-top: 8px
+          width: 100%
+      content: "<!-- BLOC TEASER - Question le mois prochain -->\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"background-color:#FFFFFF; padding:0 20px 32px 20px;\">\n  <tr>\n    <td align=\"center\">\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:520px; background-color:#ffffff; border-radius:16px; overflow:hidden; border:2px solid #0d1b5e;\">\n        <tr>\n          <td style=\"padding:24px 28px;\">\n            <p style=\"margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; color:#0d1b5e; letter-spacing:2px; text-transform:uppercase;\">\n              Volgende maand hebben we het over...\n            </p>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n              <tr>\n                <td style=\"background-color:#0d1b5e; border-radius:8px; padding:14px 20px;\">\n                  <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:700; color:#FFFFFF; line-height:1.5;\">\n                    Wat wordt de uitdaging nummer 1 voor het wegtransport?\n                  </p>\n                </td>\n              </tr>\n            </table>\n            <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"40\" style=\"margin-top:18px; margin-bottom:14px;\">\n              <tr>\n                <td style=\"height:3px; background-color:#FFFF18; border-radius:2px;\"></td>\n              </tr>\n            </table>\n            <p style=\"margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#000000; line-height:1.6;\">\n              <strong>Volgende maand</strong> ontdekt u de resultaten en kunt u een nieuwe vraag beantwoorden. Tot ziens op de weg!\n            </p>\n          </td>\n        </tr>\n      </table>\n    </td>\n  </tr>\n</table>\n"
+    - id: 5f31e68f-ac9e-4bf6-8be8-912098b56303
+      title: Divider
+      type: divider
+      layout:
+        320px:
+          width: 100%
+        default:
+          align: center
+          border-color: 4A4A4A
+          border-style: solid
+          border-width: 3px
+          groupPadding: true
+          padding-bottom: 14px
+          padding-top: 14px
+          width: 100%

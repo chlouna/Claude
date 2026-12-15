@@ -1,0 +1,2201 @@
+author: ''
+campaignType: classic
+fields: []
+fieldsHistory: []
+fonts:
+- https://fonts.googleapis.com/css2?family=S
+hasAIFeature: true
+id: 685b8eea-38c2-4446-8f9b-1649225185c7
+name: ''
+original-campaign-ID: 390
+subject: Plus que quelques jours pour avoir le Michelin Truckfly Awards !
+ui:
+  showDeleteOption: false
+  showMoreOption: false
+user-hash: 0ef7dc2ac2a07cb264f87eeb888750c5
+version: 3.0.1
+body:
+  id: 6d8fdfb1-b6b5-4439-b854-bd554c277d5e
+  type: body
+  layout:
+    320px:
+      width: 320px
+    default:
+      background-color: '#FAFAFC'
+      direction: ltr
+      view-in-browser: true
+      wrapper-background-color: '#ffffff'
+      wrapper-width: 590px
+  content:
+  - content-type: wrapper
+    id: 33b5a194-fa96-4896-9160-a44f79c98c07
+    title: Wrapper
+    type: rows
+    layout:
+      320px:
+        width: 320px
+      default:
+        align: center
+        valign: top
+    content:
+    - align: top
+      block_id: 177
+      dist: '12'
+      gutter: 0px
+      id: c5587509-0299-4b87-a72d-759e2c3c5f85
+      moduleName: viewInBrowser
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: ViewInBrowser
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          width: 100%
+        default:
+          align: center
+          display: block
+          valign: top
+          width: 100%
+      content:
+      - id: 37b56e52-0096-4cad-91cf-a8eb41558e42
+        imagelabel: Sélectionnez un type de contenu
+        isEmpty: false
+        label: Déposer du contenu ici
+        title: column 1
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 014f5392-1099-4fc9-ac04-d19a7250cc1d
+          title: Version Web
+          type: text
+          layout:
+            320px:
+              padding-left: 10px
+              padding-right: 10px
+              width: 100%
+            default:
+              align: center
+              background-color: '#FAFAFC'
+              padding-bottom: 10px
+              padding-left: 30px
+              padding-right: 30px
+              padding-top: 10px
+              text-align: center
+              width: 100%
+          content: <p><a href="{{ mirror }}"><span style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#666666;text-decoration:underline;">Visualisez en ligne</span></a></p>
+    - align: top
+      condition: ''
+      dist: '12'
+      gutter: 30px
+      id: 80dc22ee-c61a-40f6-a187-5b36c3be2f57
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: B2B Multilingual Header Bib
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 0px
+          padding-right: 0px
+          width: 100%
+        default:
+          align: center
+          background-color: '#f9fafc'
+          background-image: ''
+          background-position: center
+          background-repeat: no-repeat
+          background-size: cover
+          full-width: true
+          padding-bottom: 0px
+          padding-top: 0px
+          valign: top
+          width: 100%
+      content:
+      - id: 02ee424a-3f7f-4db0-a818-d16e19f654bd
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px:
+            groupPadding: false
+            margin-bottom: 0px
+            padding-bottom: 15px
+          default:
+            background-color: '#0c165b'
+            item-width: 26px
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 2447b324-0953-453e-8e11-857ae6a8e6e5
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 80%
+            default:
+              align: center
+              canvas-height: 49px
+              padding-bottom: 15px
+              padding-top: 15px
+              type: absoluteLink
+              valign: top
+              width: 36%
+          content:
+            href: https://www.truckfly.com/fr/?utm_source=brevo&utm_medium=transactional_emails
+            src: https://img.mailinblue.com/4222425/images/content_library/original/69a1737b186eb4f458e304ae.png
+        - condition: ( contact.LANG == "FR" )
+          id: 59a6e36c-803c-467e-a140-35fa2dba6fb8
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, des solutions business pour le transport routier.</span></p>'
+        - condition: ( contact.LANG == "EN" ) or ( !contact.LANG )
+          id: 5aede059-ca20-4821-94b6-eb310aca40ff
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, business solutions for road transport.</span></p>'
+        - condition: ( contact.LANG == "ES" )
+          id: 99b45379-99c8-4bb0-b7f3-b3a18a6d9ee6
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, soluciones profesionales para el transporte por carretera.</span></p>'
+        - condition: ( contact.LANG == "IT" )
+          id: 795f566f-996c-43a4-880b-ea9c72fd1539
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, soluzioni professionali per il trasporto su strada.</span></p>'
+        - condition: ( contact.LANG == "PT" )
+          id: d6a8fbc3-4e64-4e6c-bb54-2dcbbb728b3a
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, soluções profissionais para o transporte rodoviário.</span></p>'
+        - condition: ( contact.LANG == "NL" )
+          id: b0d73152-490f-4b3b-948f-0302db22299e
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, zakelijke oplossingen voor wegtransport.</span></p>'
+        - condition: ( contact.LANG == "DE" )
+          id: 6434fceb-a68b-49d7-94bb-c74fafdffe84
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, Businesslösungen für den Straßentransport.</span></p>'
+        - condition: ( contact.LANG == "PL" )
+          id: c39f8d9f-947e-44e0-bf54-bd1b21161912
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 0px
+              padding-bottom: 0px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="text-align: center; color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Michelin Truckfly, rozwiązania biznesowe dla transportu drogowego.</span></p>'
+    - align: top
+      condition: ''
+      dist: 4-4-4
+      gutter: 30px
+      id: cee784bf-f038-4211-8e4c-dd2619d0d91b
+      moduleName: grid-row12
+      sectionName: Blank 6
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: B2B MENU
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#0c165b'
+          padding-bottom: 0px
+          padding-left: 20px
+          padding-right: 20px
+          padding-top: 0px
+          valign: top
+          width: 100%
+      content:
+      - id: a885c319-2aa9-4e49-8731-54db455fc19c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: grid-column
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - condition: ( contact.LANG == "FR" )
+          id: aac98e1e-131d-45ae-8423-6b2339e052e9
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/fr/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>Publicité</u></span></a></p>'
+        - condition: ( contact.LANG == "EN" ) or ( !contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "IT" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "PL" ) and ( contact.LANG != "DE" ) and ( contact.LANG != "EN" ) and ( contact.LANG != "NL" ) and ( contact.LANG != "PT" ) )
+          id: ead37e65-4466-4a0c-84be-dfab6071d212
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>Advertising</u></span></a></p>'
+        - condition: ( contact.LANG == "ES" )
+          id: fa1709ab-77bd-4e03-ac28-53e3e8bcc364
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Publicidad</span></a></p>'
+        - condition: ( contact.LANG == "IT" )
+          id: 5eb10bd8-b8b8-47c3-9981-4d9aa7f2e9fd
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Pubblicità</span></a></p>'
+        - condition: ( contact.LANG == "PT" )
+          id: fdaba4c6-38f4-42fd-a035-be689c783982
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Anúncio</span></a></p>'
+        - condition: ( contact.LANG == "NL" )
+          id: 00d47c19-c57c-4026-82a4-f0d0c5790a7f
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Adverteren</span></a></p>'
+        - condition: ( contact.LANG == "DE" )
+          id: 3f0fe01f-731d-4f2a-b3d6-f5ea660c65fa
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Werbung</span></a></p>'
+        - condition: ( contact.LANG == "PL" )
+          id: 4ca9b9d6-b875-4b1b-ab85-cc9cb44185ad
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/ads?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Reklama</span></a></p>'
+      - id: d851f30c-3e8a-4b0a-99ca-a34f47d723c7
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: grid-column
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - condition: ( contact.LANG == "FR" )
+          id: a50242a8-1fde-4ad5-aec3-0790a96d2631
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/fr/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>GPS pour flottes</u></span></a></p>'
+        - condition: ( contact.LANG == "EN" ) or ( !contact.LANG )
+          id: 30bf177e-d3c2-405b-82c6-2ec365eb7e16
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>Fleet GPS</u></span></a></p>'
+        - condition: ( contact.LANG == "ES" )
+          id: 5c9187e6-33d8-444f-a510-982f28a2d7b5
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/es/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>GPS para flotas&nbsp;</u></span></a></p>'
+        - condition: ( contact.LANG == "IT" )
+          id: c824c7e8-bd03-4fa6-9082-3e3607062502
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/it/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>GPS per flotte</u></span></a></p>'
+        - condition: ( contact.LANG == "PT" )
+          id: 9c9c44f0-bcc8-483b-99e9-787d6e2765b8
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">GPS para frotas</span></a></p>'
+        - condition: ( contact.LANG == "NL" )
+          id: 743d1a87-a0be-4bd3-ac08-9897be06eccd
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/nl/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">GPS voor wagenparken</span></a></p>'
+        - condition: ( contact.LANG == "DE" )
+          id: 63cb5d33-15cf-46f2-a806-884513b5baac
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">GPS für Flotten</span></a></p>'
+        - condition: ( contact.LANG == "PL" )
+          id: 4366f619-47a4-418c-aa50-8c4bb07448be
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/gps-business?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">GPS dla flot</span></a></p>'
+      - id: 79476e61-a785-4c06-bbf7-9956bafd009c
+        imagelabel: Select a content type
+        isEmpty: false
+        label: Drop content here
+        stylable: false
+        title: column 1
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - condition: ( contact.LANG == "FR" )
+          id: ba4f7c20-e08c-4c68-8b7b-7c24989f7e71
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/fr/owner?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>Gérer mon&nbsp;</u></span><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>établissement</u></span></a></p>'
+        - condition: ( contact.LANG == "EN" ) or ( !contact.LANG )
+          id: 09401396-c481-48c3-b23c-8362ae7ecf97
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/owner?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>Business pages</u></span></a></p>'
+        - condition: ( contact.LANG == "ES" )
+          id: 66c2f79d-c8ea-46c8-a7b2-ac199156fef3
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/owner?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><u>Gestionar mi establecimiento&nbsp;</u></span></a></p>'
+        - condition: ( contact.LANG == "IT" )
+          id: aa26a8af-b45a-4de6-97ae-b5180a69df0e
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/owner?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Gestisci la mia struttura</span></a></p>'
+        - condition: ( contact.LANG == "PT" )
+          id: fe1608ad-ddd8-4e9f-90a8-9e01a20f89f1
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/owner?utm_source=brevo&amp;utm_medium=transactional_emails" target="_blank" id="isPasted" type="absoluteLink" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="font-size: 11px; color: rgb(255, 255, 255);"><u>Gerenciar meu estabelecimento</u></span></a></p>'
+        - condition: ( contact.LANG == "NL" )
+          id: e0682b46-571e-4b5e-a325-c2087c873180
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><span style="color: rgb(255, 255, 255); font-size: 11px;"><a href="https://lp.truckfly.com/en/owner?utm_source=truckfly_web&amp;utm_medium=header" target="_blank" style="color: rgb(255, 255, 255);" id="isPasted" type="absoluteLink" rel="noopener noreferrer"><u>Beheer mijn vestiging</u></a></span></p>'
+        - condition: ( contact.LANG == "DE" )
+          id: 3660c3d9-1c58-467d-ab9f-2d1796726f09
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/de/owner?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Mein Unternehmen verwalten</span></a></p>'
+        - condition: ( contact.LANG == "PL" )
+          id: e7bfc231-0539-4314-82c3-065ab5bd5e40
+          title: Text
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://lp.truckfly.com/en/owner?utm_source=brevo&amp;utm_medium=transactional_emails" type="absoluteLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="color: rgb(255, 255, 255); font-size: 11px;">Strony firm</span></a></p>'
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: 7a6ee385-b15f-4fdc-9989-25dea8c3946c
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Section
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 65d9a139-5264-4116-bc93-b248b0a89a0d
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 9cb0dc75-5ea6-451a-b9bb-b2214126e733
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              canvas-height: 320px
+              padding-bottom: 15px
+              padding-top: 15px
+              valign: top
+              width: 100%
+          content:
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6b1284670c307ceb86263d4c.jpg
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: 2c8e6b68-e370-4199-9a12-826c811d9bcb
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Section
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 415603f5-c751-4374-a229-fc96a08b8c68
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 0b9e23c5-45af-4fcc-9fa0-22b1de471a1d
+          title: Heading
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              line-height: 20px
+              padding-bottom: 10px
+              padding-top: 10px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color:#3c4858;font-family:''Roboto'',''Verdana'',Geneva,sans-serif;font-size:24px;"><span style="background-color: transparent; color: rgb(0, 0, 0); font-size: 24px;"><strong>Bonjour </strong></span><span style="color: rgb(0, 0, 0);">{{ contact.PRENOM }}</span><span style="background-color: transparent; color: rgb(0, 0, 0); font-size: 24px;"><strong>,</strong></span></p>'
+        - id: 476ed977-739b-44d6-a1b4-434efbfdb39a
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              line-height: '1.15'
+              padding-bottom: 10px
+              padding-top: 10px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p><span style="color: rgb(0, 0, 0);">L’année 2026 touche à sa fin. Merci de faire confiance à Michelin Truckfly pour accueillir et informer les routiers tout au long de l’année.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Chaque fiche tenue à jour aide un routier à <strong>choisir le bon arrêt</strong>, au bon moment. C’est grâce à vous que l’appli est utile au quotidien.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Ce mois-ci, la dernière ligne droite des <strong>Michelin Truckfly Awards</strong>, deux nouveautés de l’appli qui concernent directement votre établissement et un dernier rappel avant les fêtes.</span></p>'
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: d613fcd9-ff6f-4683-83ec-5e3f57015119
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Section
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: e28e3c1f-4f6c-4135-9ed5-8eae607a3210
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 5e35959f-1401-4557-9a3a-ad85ff0bdb8a
+          title: Text
+          type: text
+          layout:
+            320px:
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#e4eaf2'
+              border-color: ''
+              border-radius: 26px
+              border-style: ''
+              border-width: 0px
+              padding-bottom: 15px
+              padding-left: 15px
+              padding-right: 15px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p><span style="color: rgb(6, 24, 102);"><strong>Au programme&nbsp;:&nbsp;</strong></span></p><p><strong><br></strong></p><p><span style="color: rgb(6, 24, 102);"><strong>1.&nbsp;</strong><strong>Michelin Truckfly Awards 2026&nbsp;: plus que quelques jours</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>2.&nbsp;</strong><strong>Nouveautés&nbsp;: les routiers voient votre entrée avant d’arriver et&nbsp;</strong><strong>les amis en commun</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>3.&nbsp;</strong><strong>Dernier rappel&nbsp;: fermé pendant les fêtes&nbsp;?</strong></span></p><p><span style="color: rgb(6, 24, 102);"><br></span></p><p><span style="color: rgb(6, 24, 102);"><strong>4.&nbsp;</strong><strong>Communauté&nbsp;: rejoignez le groupe Facebook Michelin Truckfly</strong></span></p>'
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: 562eeae1-69ae-47b5-bab2-a0397d7b9b0e
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Section
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#f5f3f1'
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 005d36e6-7f8e-45ca-8578-e2a5b99d99d1
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 29ccb3a6-72d6-41eb-ab30-b91cd6aea0fe
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-left: 15px
+              padding-right: 15px
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#061866'
+              border-radius: 20px
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 46%
+          content: '<p><span style="color: rgb(245, 243, 241);"><strong>Michelin Truckfly Awards</strong></span></p>'
+        - id: 6c9d5df7-c41b-4e2f-981b-98bab3928bc1
+          moduleName: text-title
+          thumbnail: /assets/img/editor/element-title.svg
+          title: Titre
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              padding-bottom: 15px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<h2 class="default-heading2"><span style="color:rgb(6, 24, 102);font-size:24px;">Michelin Truckfly Awards 2026&nbsp;: plus que quelques jours</span></h2>'
+        - id: 1615cd3c-4ec0-417c-b935-7356ab4d8199
+          stylable: false
+          title: Paragraph
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 15px
+              padding-bottom: 0px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p class="default"><span style="color: rgb(0, 0, 0);">Chaque année, Michelin Truckfly récompense les établissements populaires auprès des routiers avec un <strong>certificat officiel «&nbsp;Michelin Truckfly Awards&nbsp;»</strong> et un <strong>autocollant</strong> à apposer sur votre porte d’entrée.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Pour le recevoir, votre établissement doit&nbsp;:</strong></span></p><ul><li style="color: rgb(0, 0, 0);">être un restaurant, une station-service ou une station de lavage</li><li style="color: rgb(0, 0, 0);">proposer au moins 1 douche aux routiers</li><li style="color: rgb(0, 0, 0);">disposer d’un parking poids lourds</li><li style="color: rgb(0, 0, 0);">avoir au moins <strong>30 commentaires</strong></li><li style="color: rgb(0, 0, 0);">avoir une note d’au moins <strong>4/5 le 31 décembre à 23&nbsp;h&nbsp;59</strong></li></ul><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> il reste quelques jours avant le 31 décembre. Invitez vos clients routiers satisfaits à laisser un commentaire sur Michelin Truckfly.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);">Plus d’infos dans <a href="https://faq.truckfly.com/hc/fr/categories/360006219672-FAQ-pour-les-propri%C3%A9taires-d-%C3%A9tablissement" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">notre FAQ propriétaires</a>.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0); font-size: 12px;">Exemple de l&#39;année dernière&nbsp;:</span></p>'
+        - id: 989df08f-7833-429d-830f-c5312c694916
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              canvas-height: 396px
+              padding-bottom: 15px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 15px
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6b12879fb4d1651e839abd0c.png
+        - id: 34632425-e1bd-4677-b6eb-65201ef4c90a
+          text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je consulte ma fiche</strong></span></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: center
+              background-color: '#061866'
+              data-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              data-placeholder-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              item-height: 42px
+              margin-bottom: 9px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+            text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je consulte ma fiche</strong></span></p>'
+            title: Espace Propriétaire Michelin Truckfly
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: ce25ca70-b0e4-42c5-bb59-6b783b571756
+      moduleName: image-text
+      thumbnail: /assets/img/editor/element-style-2.svg
+      title: Style 2
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#ffffff'
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: middle
+          width: 100%
+      content:
+      - id: 83680ce2-b103-42e7-81fd-55a438469f76
+        imagelabel: Sélectionnez un type de contenu
+        isEmpty: false
+        label: Déposer du contenu ici
+        title: text column
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            item-width: 26px
+            padding-left: 0px
+            padding-right: 0px
+            valign: middle
+        content:
+        - id: bd31c9c3-1abf-40cb-87f0-96641c381857
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-left: 15px
+              padding-right: 15px
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#061866'
+              border-radius: 20px
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 48%
+          content: '<p><span style="color: rgb(255, 255, 255);"><strong>Nouveautés dans l’appli</strong></span></p>'
+        - id: 3232a191-2ea4-42c2-8ab2-05333ca78627
+          moduleName: text-title
+          thumbnail: /assets/img/editor/element-title.svg
+          title: Titre
+          type: text
+          layout:
+            320px:
+              padding-bottom: 10px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 10px
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              padding-bottom: 15px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<h2 class="default-heading2"><span style="color: rgb(6, 24, 102);">Les routiers voient votre entrée avant d’arriver</span></h2>'
+        - id: 223b9117-6d1c-4016-af91-e2d3d336386f
+          title: Paragraphe
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p><span style="color: rgb(0, 0, 0);">Avec le nouveau bouton <strong>Street View</strong> du GPS Premium Michelin Truckfly, les routiers voient à quoi ressemble leur destination avant d’arriver.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Il leur suffit d’appuyer sur le drapeau d’arrivée de l’itinéraire, puis sur «&nbsp;Voir en Street View&nbsp;»&nbsp;: Google Maps s’ouvre directement sur l’adresse.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);"><strong>Pour vous, c’est un vrai plus&nbsp;:</strong> les routiers repèrent votre entrée et votre parking avant d’arriver, et l’accès à votre établissement est plus simple.</span></p>'
+        - id: c0a34d57-dd22-4c88-b020-4497609d14cf
+          title: Text
+          type: text
+          layout:
+            320px:
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#e4eaf2'
+              border-color: ''
+              border-radius: 26px
+              border-style: ''
+              border-width: 0px
+              padding-bottom: 15px
+              padding-left: 15px
+              padding-right: 15px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 95%
+          content: '<p><strong><span style="background-color: rgb(228, 234, 242); color: rgb(6, 24, 102);">Votre levier&nbsp;:</span></strong><span style="color: rgb(6, 24, 102); background-color: rgb(228, 234, 242);">&nbsp;vérifiez que l’adresse de votre fiche est exacte. Si votre établissement n’apparaît pas au bon endroit sur la carte, répondez simplement à cet e-mail pour nous le signaler.</span></p>'
+        - id: 2792e258-a780-496f-a884-ed0557adf8af
+          label: Remplacer
+          thumbnail: /assets/img/editor/element_image.svg
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              background-position: center
+              background-repeat: no-repeat
+              background-size: auto
+              canvas-height: 420px
+              dynamic: false
+              embed: false
+              img-border-radius: 0px
+              opacity: 1
+              padding-bottom: 15px
+              padding-top: 15px
+              type: absoluteLink
+              valign: top
+              width: 38%
+          content:
+            href: https://www.truckfly.com/blog/fr/navigation-poids-lourds/nouveaut%C3%A9s-fonctionnalit%C3%A9s/nouveautes-michelin-truckfly-street-view-amis-en-commun-alertes/
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afc6784492ee872f8d07fe9.png
+        - id: c3d0af2e-9056-42c0-965d-5d0a8fff9b22
+          text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je vérifie ma fiche</strong></span></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: center
+              background-color: '#ffff1a'
+              data-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              data-placeholder-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              item-height: 42px
+              margin-bottom: 15px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+            text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je vérifie ma fiche</strong></span></p>'
+            title: Espace Propriétaire Michelin Truckfly
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: cb95ce3d-b7d2-4ba9-81e8-c60bae4d3846
+      moduleName: grid-row12
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: section
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#ffffff'
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 530fd8ed-41cb-432e-ba89-a3eca17e723c
+        imagelabel: Sélectionnez un type de contenu
+        isEmpty: false
+        label: Déposer du contenu ici
+        title: column 1
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            item-width: 26px
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 953d2e28-0c3b-4e9b-9b70-cfeec74afb75
+          moduleName: text-title
+          thumbnail: /assets/img/editor/element-title.svg
+          title: Titre
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              padding-bottom: 10px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 10px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<h2 class="default-heading2"><span style="color: rgb(6, 24, 102);">Les routiers voient leurs amis en commun</span></h2>'
+        - id: 1edce133-6b38-42d4-8819-eb90519a0b64
+          title: Texte
+          type: text
+          layout:
+            320px:
+              groupPadding: true
+              padding-left: 10px
+              padding-right: 10px
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              item-height: 276.40625px
+              line-height: '1.5'
+              padding-left: 10px
+              padding-right: 10px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p class="default"><span style="color: rgb(0, 0, 0);">Dans l’appli Michelin Truckfly, les routiers voient maintenant les <strong>amis qu’ils ont en commun</strong> avec leurs contacts. Ils retrouvent plus facilement les chauffeurs qu’ils connaissent et agrandissent leur réseau sur la route.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Pour vous, c’est plus de bouche-à-oreille&nbsp;:</strong> dans un réseau de routiers plus soudé, les bonnes adresses circulent plus facilement entre amis.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> soignez l’accueil de vos clients routiers. Une bonne expérience, c’est ce qu’ils racontent ensuite à leurs amis.</span></p>'
+        - id: 9df187d6-8f6c-4e55-8cb4-b8a5d192bb01
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              canvas-height: 483px
+              padding-bottom: 15px
+              padding-left: 0px
+              padding-right: 0px
+              padding-top: 15px
+              type: absoluteLink
+              valign: top
+              width: 90%
+          content:
+            href: https://www.truckfly.com/blog/fr/navigation-poids-lourds/nouveaut%C3%A9s-fonctionnalit%C3%A9s/nouveautes-michelin-truckfly-street-view-amis-en-commun-alertes/
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afec80b492ee872f8d11e02.png
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: 01d592f0-8d0e-4d25-96f5-2468b9363a1b
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Section
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#061866'
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 86a31970-701e-453b-88bd-7fcc82de85b9
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            background-color: '#061866'
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 07c397be-9a9b-48a1-a7b0-74c59d2ef680
+          title: Text
+          type: text
+          layout:
+            320px:
+              align: left
+              padding-left: 15px
+              padding-right: 15px
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#002499'
+              border-radius: 20px
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 30%
+          content: '<p><span style="color: rgb(255, 255, 255);"><strong>Dernier rappel</strong></span></p>'
+        - id: 4cf56237-23b6-4d88-b442-a10e8e31ba60
+          moduleName: text-title
+          thumbnail: /assets/img/editor/element-title.svg
+          title: Titre
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              padding-bottom: 15px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: <h2 class="default-heading2"><span style="color:rgb(255, 255, 255);font-size:24px">Fermé pendant les fêtes&nbsp;? Il est encore temps de le dire</span></h2>
+        - id: ddabce51-360f-4c2c-b0f5-73e5c83941e8
+          stylable: false
+          title: Paragraph
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 15px
+              padding-bottom: 0px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 96%
+          content: '<p class="default"><span style="color: rgb(255, 255, 255);">Si vous fermez quelques jours pour les fêtes et que ce n’est pas encore fait, déclarez vos dates avec la <strong>fermeture temporaire</strong> avant le 24 décembre. Les routiers verront tout de suite sur la carte que vous êtes fermé.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(255, 255, 255);"><strong>Comment faire&nbsp;:</strong> dans votre espace propriétaire, cliquez sur «&nbsp;Mes horaires d’ouverture&nbsp;», puis remplissez «&nbsp;Ma fermeture temporaire&nbsp;».</span></p>'
+        - id: de3c8348-3a0f-4d32-8afd-9f3de361968b
+          label: Remplacer
+          thumbnail: /assets/img/editor/element_image.svg
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              background-position: center
+              background-repeat: no-repeat
+              background-size: auto
+              canvas-height: 294px
+              dynamic: false
+              embed: false
+              img-border-radius: 0px
+              imgSize: '525905'
+              opacity: 1
+              padding-bottom: 15px
+              padding-top: 15px
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+            src: https://img.mailinblue.com/4222425/images/content_library/original/6afada36edb4aa27211d3922.jpg
+        - id: 91370b20-0513-43e2-9a2d-ea35578230cf
+          text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je déclare ma fermeture</strong></span></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: center
+              background-color: '#ffff1a'
+              data-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              data-placeholder-href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+              item-height: 42px
+              margin-bottom: 15px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com/owner/login?utm_source=brevo&utm_medium=newsletter
+            text: '<p><span style="color: rgb(0, 0, 0);"><strong>Je déclare ma fermeture</strong></span></p>'
+            title: Espace Propriétaire Michelin Truckfly
+    - align: top
+      dist: '12'
+      gutter: 30px
+      id: acd23f13-5ff8-4c64-85c8-47af2314903d
+      moduleName: grid-row12
+      stylable: false
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: Groupe Facebook
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#f5f3f1'
+          padding-bottom: 20px
+          padding-top: 20px
+          valign: top
+          width: 100%
+      content:
+      - id: 5dc0e422-ad32-44a9-8e0f-2ba1046b249e
+        isEmpty: false
+        stylable: false
+        title: Column
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 5c249174-e98f-455e-bb0d-eba8fa56e0a5
+          title: Text
+          type: text
+          layout:
+            320px:
+              padding-left: 15px
+              padding-right: 15px
+              text-align: left
+              width: 100%
+            default:
+              align: left
+              background-color: '#061866'
+              border-radius: 20px
+              padding-bottom: 15px
+              padding-top: 15px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 46%
+          content: '<p><span style="color: rgb(245, 243, 241);"><strong>Communauté</strong></span></p>'
+        - id: 32b769d5-1356-4136-bb84-98c955c33203
+          moduleName: text-title
+          thumbnail: /assets/img/editor/element-title.svg
+          title: Titre
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              groupPadding: true
+              padding-bottom: 15px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: <h2 class="default-heading2"><span style="color:rgb(6, 24, 102);font-size:24px;">Rejoignez le groupe Facebook Michelin Truckfly</span></h2>
+        - id: 4ebc2020-14b3-4413-89db-20dbc1c60a50
+          stylable: false
+          title: Paragraph
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-bottom: 15px
+              padding-bottom: 0px
+              padding-left: 10px
+              padding-right: 10px
+              padding-top: 0px
+              removeMargin: true
+              removePadding: false
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p class="default"><span style="color: rgb(0, 0, 0);">Michelin Truckfly a son <strong>groupe Facebook</strong>. C’est un bon endroit pour faire parler de votre établissement.</span></p><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Vous pouvez y partager&nbsp;:</strong></span></p><ul><li style="color: rgb(0, 0, 0);">vos ouvertures et vos horaires des fêtes</li><li style="color: rgb(0, 0, 0);">votre menu du jour</li><li style="color: rgb(0, 0, 0);">vos nouveautés et vos événements</li></ul><p class="default"><br></p><p class="default"><span style="color: rgb(0, 0, 0);"><strong>Votre levier&nbsp;:</strong> rejoignez le groupe et publiez une photo de votre établissement ou de votre menu.</span></p>'
+        - id: 3034cf84-cfd2-49b6-bd4d-f7e8def60703
+          text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je rejoins le groupe</strong></span></p>'
+          thumbnail: /assets/img/editor/element_button.svg
+          title: Bouton
+          type: text-button
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: center
+              background-color: '#061866'
+              data-href: https://www.facebook.com/groups/truckfly?locale=fr_FR
+              data-placeholder-href: https://www.facebook.com/groups/truckfly?locale=fr_FR
+              item-height: 42px
+              margin-bottom: 9px
+              margin-top: 15px
+              padding-bottom: 12px
+              padding-top: 12px
+              text-align: center
+              text-valign: top
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://www.facebook.com/groups/truckfly?locale=fr_FR
+            text: '<p><span style="color: rgb(255, 255, 255);"><strong>Je rejoins le groupe</strong></span></p>'
+            title: Groupe Facebook Michelin Truckfly
+    - align: top
+      block_id: 10941
+      dist: '12'
+      gutter: 0px
+      id: 41b8b79c-458f-47e3-b4ba-52b0e15ae67d
+      thumbnail: /assets/img/editor/element-header.svg
+      title: Séparateur
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          width: 100%
+        default:
+          align: center
+          background-color: '#FAFAFC'
+          full-width: true
+          valign: top
+          width: 100%
+      content:
+      - id: 9e1defd1-ef38-4f00-8e67-6f621f441e7e
+        imagelabel: Sélectionnez un type de contenu
+        isEmpty: false
+        label: Déposer du contenu ici
+        title: colonne de grille
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: f91aa0d2-ef3c-49e2-bfdc-b31b06ae5a83
+          title: Séparateur
+          type: spacer
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: center
+              background-color: transparent
+              display: auto
+              height: 15px
+              width: 100%
+              width-wrapper: auto
+          content: []
+        - id: ea28fd85-6721-4e18-8e91-8958875204b0
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              padding-bottom: 15px
+              padding-left: 20px
+              padding-top: 15px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p><br></p><p><span style="color: rgb(0, 0, 0);">Toute l’équipe Michelin Truckfly vous souhaite, à vous et à vos équipes, de très belles fêtes de fin d’année et une excellente année 2027&nbsp;!</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">Une question sur votre fiche ou votre espace propriétaire&nbsp;? <a href="https://faq.truckfly.com/hc/fr/categories/360006219672-FAQ-pour-les-propri%C3%A9taires-d-%C3%A9tablissement" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">Notre FAQ propriétaires</a> est faite pour ça. Et si vous ne trouvez pas votre réponse, on est là&nbsp;: répondez simplement à cet e-mail.</span></p><p><br></p><p><span style="color: rgb(0, 0, 0);">À très vite,</span></p><p><span style="color: rgb(0, 0, 0);"><br><strong>La Team Michelin Truckfly</strong></span></p>'
+    - align: top
+      block_id: 157
+      dist: '12'
+      gutter: 10px
+      id: 3503dd05-9656-40cb-beef-7d773fb48571
+      thumbnail: /assets/img/editor/element-header.svg
+      title: Socials
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 15px
+          padding-right: 15px
+          width: 100%
+        default:
+          align: center
+          background-color: '#ffffff'
+          padding-bottom: 10px
+          padding-left: 0px
+          padding-right: 0px
+          padding-top: 0px
+          valign: top
+          width: 100%
+      content:
+      - id: 56545ed2-2aab-4070-ad80-153f5edf9316
+        imagelabel: Sélectionnez un type de contenu
+        isEmpty: false
+        label: Déposer du contenu ici
+        title: colonne de grille
+        type: grid-column
+        layout:
+          320px: []
+          default:
+            padding-left: 0px
+            padding-right: 0px
+            valign: top
+        content:
+        - id: 5120eec6-e0f9-459c-8f0f-4e314d5b5db7
+          title: Social
+          type: social-media-group
+          layout:
+            320px:
+              align: center
+              icon-size: 32px
+              icon-spacing: 8px
+              width: 100%
+            default:
+              align: right
+              icon-filter: colored
+              icon-form: squared
+              icon-size: 32px
+              icon-spacing: 8px
+              icons: update
+              padding-bottom: 2px
+              width: 100%
+          content:
+          - id: f1923658-c496-4a20-a4ca-ae6e2f395b8b
+            role: facebook
+            src: https://creative-assets.mailinblue.com/editor/social-icons/squared_colored/facebook_32px.png
+            title: facebook-media
+            type: social-media
+            layout:
+              320px:
+                icon-spacing: 8px
+              default:
+                padding-bottom: 5px
+                padding-top: 5px
+                title: facebook-media
+            content:
+              href: https://www.facebook.com/michelintruckfly/
+              src: https://creative-assets.mailinblue.com/editor/social-icons/squared_colored/facebook_32px.png
+          - id: 18c9ae21-733f-4679-beb3-8ce62e2ec94b
+            role: linkedin
+            src: https://creative-assets.mailinblue.com/editor/social-icons/squared_colored/linkedin_32px.png
+            title: linkedin-media
+            type: social-media
+            layout:
+              320px:
+                icon-spacing: 8px
+              default:
+                padding-bottom: 5px
+                padding-top: 5px
+                title: linkedin-media
+            content:
+              href: https://www.linkedin.com/company/truckfly/
+              src: https://creative-assets.mailinblue.com/editor/social-icons/squared_colored/linkedin_32px.png
+          - id: 54b5021d-9bbf-4eeb-a775-4cfc727a5573
+            role: instagram
+            title: instagram
+            type: social-media
+            layout:
+              320px:
+                icon-spacing: 8px
+              default:
+                padding-bottom: 5px
+                padding-top: 5px
+                title: instagram
+            content:
+              href: https://www.instagram.com/michelintruckfly/
+              src: https://creative-assets.mailinblue.com/editor/social-icons/squared_colored/instagram_32px.png
+    - align: top
+      dist: '12'
+      gutter: 0px
+      id: 06ce0f20-c415-487e-88b3-0faba4e49aab
+      moduleName: grid-row12
+      thumbnail: /assets/img/editor/grid_12.svg
+      title: B2B Footer multilangue clementine v2
+      type: grid-row
+      layout:
+        320px:
+          display: rows
+          padding-left: 0px
+          padding-right: 0px
+          width: 100%
+        default:
+          align: center
+          margin-top: 0px
+          padding-bottom: 0px
+          padding-top: 0px
+          removeMargin: true
+          valign: top
+          width: 100%
+      content:
+      - id: 198a2440-0de6-4291-8779-36f52504559b
+        imagelabel: Sélectionnez un type de contenu
+        isEmpty: false
+        label: Déposer du contenu ici
+        title: column 1
+        type: grid-column
+        layout:
+          320px: {}
+          default:
+            groupPadding: false
+            item-width: 26px
+            margin-top: 0px
+            padding-bottom: 0px
+            padding-left: 0px
+            padding-right: 0px
+            padding-top: 0px
+            removePadding: true
+            valign: top
+        content:
+        - condition: ( "FR" in contact.LANG )
+          id: 79d240fe-409f-476d-a70d-22dae73a52b8
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 0px
+              padding-bottom: 20px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 20px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>Un problème avec l&#39;application ou notre site web ?</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Contactez notre équipe support à cette adresse : <a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - condition: ( contact.LANG == "EN" ) or ( !contact.LANG ) or ( ( contact.LANG != "FR" ) and ( contact.LANG != "DE" ) and ( contact.LANG != "PL" ) and ( contact.LANG != "PT" ) and ( contact.LANG != "DE" ) and ( contact.LANG != "ES" ) and ( contact.LANG != "IT" ) and ( contact.LANG != "NL" ) )
+          id: d638e08f-d3c7-448a-b4bb-efa020c746a3
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 10px
+              padding-bottom: 0px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 0px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>Experimenting an issue with our app or website?</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Contact our support team : <a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - condition: ( "PT" in contact.LANG )
+          id: 3cb303b4-3f03-4311-9402-889a5ab801dc
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 0px
+              padding-bottom: 20px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 20px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>Tem um problema com a aplicação ou com o nosso site ?&nbsp;</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Contacte a nossa equipa de suporte neste endereço:&nbsp;<a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - condition: ( "PL" in contact.LANG )
+          id: 5629fd86-8edb-4b4e-9ad5-1e2cca231e57
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 0px
+              padding-bottom: 20px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 20px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>Masz problem z aplikacją lub naszą stroną internetową?</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Skontaktuj się z naszym zespołem wsparcia pod tym adresem:&nbsp; <a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - condition: ( "ES" in contact.LANG )
+          id: e9798e70-4c2d-44d6-ab24-66af5776f42b
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 0px
+              padding-bottom: 20px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 20px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>¿Tiene algún problema con la aplicación o con nuestro sitio web?</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Contacte con nuestro equipo de soporte en esta dirección:</p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - condition: ( "IT" in contact.LANG )
+          id: 0d19ac3f-476b-4110-982b-4d80c34ccad7
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 0px
+              padding-bottom: 20px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 20px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>Hai un problema con l’applicazione o con il nostro sito web</strong><strong>?</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Contatta il nostro team di supporto a questo indirizzo:</p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - condition: ( "NL" in contact.LANG )
+          id: 6cdc00e5-ae2f-4962-8d72-03302183faec
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 0px
+              padding-bottom: 20px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 20px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>Heeft u een probleem met de app of onze website?</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Neem contact op met ons supportteam via dit adres:</p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - condition: ( "DE" in contact.LANG )
+          id: 2602171b-2558-45e7-8781-3142009211ce
+          thumbnail: /assets/img/editor/element_text.svg
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              margin-top: 0px
+              padding-bottom: 20px
+              padding-left: 20px
+              padding-right: 20px
+              padding-top: 20px
+              text-align: left
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><strong>Haben Sie ein Problem mit der App oder unserer Website</strong><strong>?</strong></p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;">Kontaktieren Sie unser Support-Team unter dieser Adresse:</p><p style="color: rgb(59, 63, 68); font-family: arial, helvetica, sans-serif; font-size: 16px;"><a href="https://faq.truckfly.com/" target="_blank" style="color: rgb(0, 146, 255); text-decoration: underline;">https://faq.truckfly.com</a></p>'
+        - id: 4160eec8-e738-44be-ae27-bb24729521b2
+          label: Remplacer
+          title: Image
+          type: image
+          layout:
+            320px:
+              max-width: 320px
+              width: 100%
+            default:
+              align: center
+              border-radius: 0px
+              canvas-height: 141px
+              dynamic: false
+              embed: false
+              image-maxWidth: 590px
+              img-border-radius: 5px
+              imgSize: '33196'
+              opacity: 1
+              padding-bottom: 0px
+              padding-top: 0px
+              resizeEnable: false
+              type: absoluteLink
+              valign: top
+              width: 100%
+          content:
+            href: https://truckfly.com?utm_source=brevo&utm_medium=transactional_emails
+            src: https://img.mailinblue.com/4222425/images/content_library/original/69a16b265bc926e0109f3ba8.png
+        - condition: ( "FR" in contact.LANG )
+          id: 53203a28-6786-4b80-a85e-b17aceab1dc1
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Cet e-mail a été envoyé à {{ contact.EMAIL }}.&nbsp;</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="font-size: 11px;"><span style="font-size: 11px;">Se désinscrire</span></a></p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><br></p>'
+        - condition: ( "IT" in contact.LANG )
+          id: da701781-c559-47e8-a2ca-44f78f55c34a
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Questa e-mail è stata inviata a {{ contact.EMAIL }}.&nbsp;</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><span style="font-size: 11px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="color: rgb(0, 146, 255); text-decoration: underline;"><span style="font-size: 11px;">Annulla</span> l&#39;iscrizione</a></span></p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><br></p>'
+        - condition: ( "EN" in contact.LANG )
+          id: 619e5e57-1eff-4c08-9b84-639e80d0c8ee
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">This email was sent to {{ contact.EMAIL }}.</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="font-size: 11px;"><span style="font-size: 11px;">Unsubscribe</span></a><br>&nbsp;</p>'
+        - condition: ( contact.LANG == "ES" )
+          id: 05900951-41f1-43ce-8c44-f5485c1ceff8
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              groupPadding: false
+              margin-bottom: 0px
+              padding-bottom: 20px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Este correo electrónico fue enviado a {{ contact.EMAIL }}.</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="font-size: 11px;"><span style="font-size: 11px;">Darse de baja</span></a></p>'
+        - condition: ( contact.LANG == "PT" )
+          id: 22a05bbc-aed5-4dfc-b204-ffcd9b13b5d7
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              groupPadding: false
+              margin-bottom: 0px
+              padding-bottom: 20px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Este email foi enviado para {{ contact.EMAIL }}.&nbsp;</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="font-size: 11px;"><span style="font-size: 11px;">Cancelar subscrição</span></a></p>'
+        - condition: ( contact.LANG == "NL" )
+          id: 77117a42-5299-4b71-b975-96f971ccee2b
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              groupPadding: false
+              margin-bottom: 0px
+              padding-bottom: 20px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Deze e-mail is verzonden naar {{ contact.EMAIL }}.&nbsp;</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="font-size: 11px;"><span style="font-size: 11px;">Afmelden</span></a></p>'
+        - condition: ( contact.LANG == "DE" )
+          id: 2be4b1df-7a6a-4921-99d2-b197145d18fb
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              groupPadding: false
+              margin-bottom: 0px
+              padding-bottom: 20px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Diese E-Mail wurde an {{ contact.EMAIL }} gesendet.&nbsp;</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="font-size: 11px;"><span style="font-size: 11px;">Abmelden</span></a></p>'
+        - condition: ( contact.LANG == "PL" )
+          id: 01fad875-cfaa-4ccc-95e4-8aaca682d4b0
+          title: Texte
+          type: text
+          layout:
+            320px:
+              width: 100%
+            default:
+              align: left
+              background-color: '#f9fafc'
+              groupPadding: false
+              margin-bottom: 0px
+              padding-bottom: 20px
+              text-align: center
+              text-valign: top
+              valign: top
+              width: 100%
+          content: '<p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;">Ta wiadomość e-mail została wysłana na adres {{ contact.EMAIL }}.&nbsp;</p><p style="color: rgb(136, 136, 136); font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><a href="{{ unsubscribe }}" type="unsubscribeLink" target="_blank" rel="noopener noreferrer" style="font-size: 11px;"><span style="font-size: 11px;">Wypisz się</span></a></p>'
+media:
+  320px:
+    max-width: 600
+    min-width: 0
+styles:
+  default:
+    properties:
+      color: '#3b3f44'
+      font-family: arial,helvetica,sans-serif
+      font-size: 16px
+      line-height: '1.2'
+    title: Paragraph
+  default-button:
+    properties:
+      background-color: '#0092FF'
+      border-radius: 4px
+      border-width: 0px
+      color: '#ffffff'
+      font-family: arial,helvetica,sans-serif
+      font-size: 16px
+      remove-vml-button: optional
+      width: 50%
+    title: Button
+  default-heading1:
+    properties:
+      color: '#1F2D3D'
+      font-family: arial,helvetica,sans-serif
+      font-size: 36px
+    title: Heading 1
+  default-heading2:
+    properties:
+      color: '#1F2D3D'
+      font-family: arial,helvetica,sans-serif
+      font-size: 32px
+    title: Heading 2
+  default-heading3:
+    properties:
+      color: '#1F2D3D'
+      font-family: arial,helvetica,sans-serif
+      font-size: 24px
+    title: Heading 3
+  default-heading4:
+    properties:
+      color: '#1F2D3D'
+      font-family: arial,helvetica,sans-serif
+      font-size: 18px
+    title: Heading 4
+  default-link:
+    properties:
+      color: '#0092ff'
+      text-decoration: underline
+    title: Link
