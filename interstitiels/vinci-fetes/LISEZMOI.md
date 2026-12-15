@@ -107,3 +107,16 @@ La page de remerciement donne les bonnes réponses et rappelle les règles de s�
 - Côté Tally, les sources sont `interstitiel-noel-v2a` et `interstitiel-noel-v2b`.
 - Planche : `onesignal/v2/planche-versions-2.png`. Générateur : `onesignal/v2/generer-v2.py`.
 - Propositions de push qui ouvrent directement le quiz : `onesignal/v2/push-proposition.md`.
+
+## Version 3 (16/12) : la version retenue
+
+C'est la version finale validée, avec seulement deux changements :
+- le panneau flèche au-dessus du fourgon est retiré ;
+- le bloc offre et le bouton « Je participe au quiz » passent au-dessus du schéma.
+
+Fichiers :
+- code OneSignal : `onesignal/v3/noel-v3.html` (32 Ko) ;
+- aperçu : `onesignal/v3/apercu-v3.png` ;
+- générateur : `onesignal/v3/generer-v3.py`.
+
+Côté Tally, la source est `interstitiel-noel-v3`.
