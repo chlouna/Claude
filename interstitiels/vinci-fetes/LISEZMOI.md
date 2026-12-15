@@ -110,9 +110,11 @@ La page de remerciement donne les bonnes réponses et rappelle les règles de s�
 
 ## Version 3 (16/12) : la version retenue
 
-C'est la version finale validée, avec seulement deux changements :
+C'est la version finale validée, avec quelques changements :
 - le panneau flèche au-dessus du fourgon est retiré ;
-- le bloc offre et le bouton « Je participe au quiz » passent au-dessus du schéma.
+- le bloc offre et le bouton « Je participe au quiz » passent au-dessus du schéma ;
+- l'accroche « Pour leur sécurité et la tienne… » descend en bas, au-dessus de « Plus tard » : on lit d'abord « Réservé aux 1 000 premiers » et l'offre ;
+- les flocons qui passaient sur le texte sont retirés.
 
 Fichiers :
 - code OneSignal : `onesignal/v3/noel-v3.html` (32 Ko) ;

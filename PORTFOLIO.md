@@ -25,7 +25,7 @@ Chaque dossier contient aussi les sources pour régénérer les fichiers.
 - **Itérations :** brief VINCI intégré (pictogramme corridor, amende de 135 €, règles de sécurité), textes non genrés, patrouilleurs mis en avant, quiz allégé.
 - **Version finale (retours VINCI) :** le schéma du corridor de sécurité devient le visuel central, sans personnages ; accroche valable toute l'année. Visuel : `interstitiels/vinci-fetes/png/vfin-finale-corridor.png`
 - **Relance (15/12) :** 14 réponses, objectif 800. Deux versions 2 de l'interstitiel à tester en A/B : CTA remonté, fausse question retirée, visuel allégé. Plus des propositions de push qui ouvrent directement le quiz. Planche : `interstitiels/vinci-fetes/onesignal/v2/planche-versions-2.png`
-- **Version 3 (16/12) :** version finale gardée, flèche au-dessus du fourgon retirée, CTA remonté au-dessus du schéma. Aperçu : `interstitiels/vinci-fetes/onesignal/v3/apercu-v3.png`
+- **Version 3 (16/12) :** version finale gardée, flèche au-dessus du fourgon retirée, CTA remonté au-dessus du schéma, accroche sécurité déplacée en bas. Aperçu : `interstitiels/vinci-fetes/onesignal/v3/apercu-v3.png`
 - **Livrables :**
   - Présentation client : `interstitiels/vinci-fetes/presentation/Truckfly-VINCI-operation-fetes.pdf`
   - Propositions d'interstitiel : `interstitiels/vinci-fetes/creatives/Truckfly-VINCI-nouvelles-pistes.pdf`
