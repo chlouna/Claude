@@ -24,6 +24,7 @@ Chaque dossier contient aussi les sources pour régénérer les fichiers.
 - **Ce que j'ai fait :** pistes créatives d'interstitiel, illustrations (patrouilleurs, fourgon de patrouille, corridor de sécurité), quiz Tally en 3 questions, parcours en 4 écrans, code de l'in-app message OneSignal, présentation client, vidéo de simulation du parcours.
 - **Itérations :** brief VINCI intégré (pictogramme corridor, amende de 135 €, règles de sécurité), textes non genrés, patrouilleurs mis en avant, quiz allégé.
 - **Version finale (retours VINCI) :** le schéma du corridor de sécurité devient le visuel central, sans personnages ; accroche valable toute l'année. Visuel : `interstitiels/vinci-fetes/png/vfin-finale-corridor.png`
+- **Relance (15/12) :** 14 réponses, objectif 800. Deux versions 2 de l'interstitiel à tester en A/B : CTA remonté, fausse question retirée, visuel allégé. Plus des propositions de push qui ouvrent directement le quiz. Planche : `interstitiels/vinci-fetes/onesignal/v2/planche-versions-2.png`
 - **Livrables :**
   - Présentation client : `interstitiels/vinci-fetes/presentation/Truckfly-VINCI-operation-fetes.pdf`
   - Propositions d'interstitiel : `interstitiels/vinci-fetes/creatives/Truckfly-VINCI-nouvelles-pistes.pdf`

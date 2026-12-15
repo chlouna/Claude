@@ -94,3 +94,16 @@ La page de remerciement donne les bonnes réponses et rappelle les règles de s�
 - Date de fin de l'offre si VINCI en veut une en plus de la limite des 1000 premiers.
 - Mentions légales du jeu (règlement, RGPD) : une mention courte est en place sous le consentement, le règlement et la politique de confidentialité restent à ajouter.
 - Publier le formulaire Tally (le code OneSignal pointe déjà vers https://tally.so/r/q5L7Y2).
+
+## Relance du 15/12 : versions 2 de l'interstitiel
+
+14 réponses au 15/12 et un objectif de 800 : on refait l'interstitiel pour le tester.
+- Le bouton « Je participe » est remonté juste sous le titre.
+- La fausse question « Je ralentis · Je change de voie », qui avait l'air cliquable, est retirée.
+- Le visuel est allégé : plus de guirlande ni de flocons, et un tap sur le schéma ouvre aussi le quiz.
+- Deux versions à tester l'une contre l'autre :
+  - Version A, `onesignal/v2/noel-v2a.html` : le bouton en haut, le schéma en dessous ;
+  - Version B, `onesignal/v2/noel-v2b.html` : une carte compacte.
+- Côté Tally, les sources sont `interstitiel-noel-v2a` et `interstitiel-noel-v2b`.
+- Planche : `onesignal/v2/planche-versions-2.png`. Générateur : `onesignal/v2/generer-v2.py`.
+- Propositions de push qui ouvrent directement le quiz : `onesignal/v2/push-proposition.md`.
