@@ -106,13 +106,19 @@ padding: 64px 16px 30px; background: radial-gradient(120% 70% at 50% 0%, #10287f
 .fige *, .fige *::before { animation: none !important; }
 /* Version 3 : offre et CTA remontés */
 .offre { align-self: stretch; display: flex; flex-direction: column; margin-top: 14px; }
-.accroche-bas { font-size: 13.5px; font-weight: 600; line-height: 1.35; color: #fff; text-align: center; margin-bottom: 4px; }
+.corridor-xl { flex: none; padding-bottom: 0; }
+.corridor-xl .picto-xl { height: 210px; }
+.zone-accroche { flex: 1 0 auto; min-height: 40px; display: flex; align-items: center; justify-content: center; align-self: stretch; }
+.accroche-bas { font-size: 13.5px; font-weight: 600; line-height: 1.35; color: #fff; text-align: center; margin: 0 -8px; }
 .v-plein { gap: 6px; padding-top: 58px; }
 .bas { padding-top: 0; }
 .guirlande-fin { height: 34px; margin-top: 2px; }
 .picto-xl { max-height: 210px; }
 .c-gestes-xl span { white-space: nowrap; }
-@media (max-height: 760px) { .offre { margin-top: 8px; } .accroche-bas { font-size: 12.5px; } .offre .cta { margin-top: 10px; } .picto-xl { min-height: 110px; } .c-titre-xl { font-size: 14px; } .c-gestes-xl { font-size: 15px; gap: 10px; } .c-gestes-xl span + span::before { margin-right: 10px; } .corridor-xl { gap: 6px; padding-bottom: 8px; } .guirlande-fin { height: 26px; } }
+@media (max-height: 760px) { .offre { margin-top: 8px; } .corridor-xl { flex: none; padding-bottom: 0; }
+.corridor-xl .picto-xl { height: 210px; }
+.zone-accroche { flex: 1 0 auto; min-height: 40px; display: flex; align-items: center; justify-content: center; align-self: stretch; }
+.accroche-bas { font-size: 12.5px; } .corridor-xl .picto-xl { height: 120px; min-height: 0; } .offre .cta { margin-top: 10px; } .picto-xl { min-height: 110px; } .c-titre-xl { font-size: 14px; } .c-gestes-xl { font-size: 15px; gap: 10px; } .c-gestes-xl span + span::before { margin-right: 10px; } .corridor-xl { gap: 6px; padding-bottom: 8px; } .guirlande-fin { height: 26px; } }
 /* ---------- Ajustements pour l'in-app message OneSignal ---------- */
 html, body { height: 100%; background: transparent; }
 body { font-family: "Inter", system-ui, sans-serif; display: flex; align-items: center; justify-content: center; padding: 16px; }
@@ -233,8 +239,9 @@ button.cta { font-size: 16px; padding: 0 10px; white-space: nowrap; }
 <p class="c-titre-xl">À l'approche d'un véhicule d'intervention&nbsp;:</p>
 <p class="c-gestes-xl"><span>JE RALENTIS</span><span>JE CHANGE DE VOIE</span></p>
 </div>
+<div class="zone-accroche"><p class="accroche-bas entre" style="--d:.05s">Pour leur sécurité et la tienne, protège les équipes de patrouille.</p></div>
 </div>
-<div class="bas"><p class="accroche-bas entre" style="--d:.05s">Pour leur sécurité et la tienne, protège les équipes de patrouille.</p><button class="plus-tard" id="later" data-onesignal-unique-label="noel-later">Plus tard</button></div>
+<div class="bas"><button class="plus-tard" id="later" data-onesignal-unique-label="noel-later">Plus tard</button></div>
 </section>
 <script>
 // Lien public du quiz Tally (à publier avant diffusion)
